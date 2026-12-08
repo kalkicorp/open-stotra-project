@@ -32,7 +32,9 @@ SINGLE_ALLOWED = set(SINGLE_REQUIRED) | {"tags"}
 BUNDLE_META_REQUIRED = ["id", "deity", "category", "title", "author", "parts"]
 BUNDLE_META_ALLOWED = set(BUNDLE_META_REQUIRED) | {"tags"}
 VERSE_REQUIRED = ["vId", "text"]
-VERSE_ALLOWED = set(VERSE_REQUIRED) | {"label"}
+VERSE_ALLOWED = set(VERSE_REQUIRED) | {"label", "trans_hi"}
+# Categories whose content requires a per-verse Hindi translation (trans_hi).
+TRANS_HI_REQUIRED_CATEGORIES = {"Veda", "Suktam", "Kavacham", "Stotram"}
 VID_PATTERN = re.compile(r"^[a-z0-9][a-z0-9_]*$")
 
 errors = []
@@ -68,11 +70,15 @@ def rel(path):
     return os.path.relpath(path, ROOT)
 
 
-def validate_verses(path, verses, owner):
-    """owner: the file the verses logically belong to (bundle meta or itself)."""
+def validate_verses(path, verses, owner, category=None):
+    """owner: the file the verses logically belong to (bundle meta or itself).
+    category: the work's category, used for the trans_hi requirement."""
     if not isinstance(verses, list) or not verses:
         err(path, "'verses' must be a non-empty list")
         return
+    # trans_hi is required for new content in certain categories. Drafts are always
+    # 'new content'; content/ is grandfathered (legacy files without translations).
+    enforce_trans_hi = category in TRANS_HI_REQUIRED_CATEGORIES and "drafts" in rel(path).split(os.sep)[:1]
     for i, v in enumerate(verses):
         where = f"{rel(path)} verses[{i}]"
         if not isinstance(v, dict):
@@ -86,6 +92,10 @@ def validate_verses(path, verses, owner):
         if "label" in v:
             if not isinstance(v["label"], str) or not v["label"].strip():
                 warn(where, "'label' present but empty — omit the key entirely instead")
+        if "trans_hi" in v and (not isinstance(v["trans_hi"], str) or not v["trans_hi"].strip()):
+            err(where, "'trans_hi' present but empty — every verse needs a Hindi translation")
+        elif enforce_trans_hi and "trans_hi" not in v:
+            err(where, f"category '{category}' requires 'trans_hi' (Hindi translation) on every verse")
         for key in v:
             if key not in VERSE_ALLOWED:
                 warn(where, f"unknown field '{key}' in verse (allowed: {sorted(VERSE_ALLOWED)})")
@@ -140,7 +150,7 @@ def check_metadata(path, data, required, allowed, is_bundle):
     return ok
 
 
-def validate_part(path, bundle_dir):
+def validate_part(path, bundle_dir, category=None):
     data, e = load_yaml(path)
     if e is not None:
         return
@@ -151,7 +161,7 @@ def validate_part(path, bundle_dir):
         if key != "verses":
             warn(path, f"bundle part file should contain only 'verses' — unexpected key '{key}' "
                        f"(metadata belongs in _meta.yaml)")
-    validate_verses(path, data.get("verses"), bundle_dir)
+    validate_verses(path, data.get("verses"), bundle_dir, category=category)
 
 
 def validate_bundle(path, bundle_dir):
@@ -185,7 +195,7 @@ def validate_bundle(path, bundle_dir):
             err(where, f"part file '{fname}' not found next to _meta.yaml")
         else:
             bundle_parts.add(os.path.abspath(part_path))
-            validate_part(part_path, path)
+            validate_part(part_path, path, category=data.get("category"))
     # any yaml in the bundle dir not listed as a part
     for fname in sorted(os.listdir(bundle_dir)):
         if fname.endswith((".yaml", ".yml")) and fname != "_meta.yaml" and fname not in seen_files:
@@ -198,7 +208,7 @@ def validate_single(path):
         return
     if not check_metadata(path, data, SINGLE_REQUIRED, SINGLE_ALLOWED, False):
         return
-    validate_verses(path, data.get("verses"), path)
+    validate_verses(path, data.get("verses"), path, category=data.get("category"))
 
 
 def validate_data_dir(dirpath):

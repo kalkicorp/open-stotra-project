@@ -6,11 +6,13 @@ verification).
 
 ## To promote a draft into `content/`
 
-1. Verify every verse's Devanagari text against an authentic printed/online source
-   (e.g. Gita Press, Rig Veda / Devi Mahatmya editions, temple publications).
-2. Fix the file in place — keep `vId`s unchanged once promoted.
-3. Move the file to `content/` (folder placement is free — discovery is by field value).
-4. Run `python3 validate.py` (repo root) — must pass with 0 errors before promoting.
+1. **Verify every verse against THREE independent authoritative sources** (per AGENTS.md).
+   Record the sources as a comment at the top of the file before promoting.
+2. Verify/author the `trans_hi` Hindi translations against the same sources — the validator
+   enforces `trans_hi` on every verse of Veda/Suktam/Kavacham/Stotram content.
+3. Fix the file in place — keep `vId`s unchanged once promoted.
+4. Move the file to `content/` (folder placement is free — discovery is by field value).
+5. Run `python3 validate.py` (repo root) — must pass with 0 errors before promoting.
 
 ## Current drafts
 

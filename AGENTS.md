@@ -42,6 +42,26 @@ docs/          <- GitHub Pages site for the Manas app (not content)
    and mark verse text for human verification rather than guessing. Diacritics (Vedic
    stress marks etc.) must be preserved exactly as in the source.
 
+## Content selection & population rules
+
+1. **Three-source verification.** Every verse's text must be verified against **three
+   independent, authoritative sources** before the content ships (e.g. Gita Press editions,
+   a critical/scholarly edition for Vedic texts, a recognized temple or sampradaya
+   publication). Record the sources used as a comment at the top of the file. Never ship
+   text verified against fewer than three sources.
+2. **Pick what devotees actually read.** Prefer widely-used devotional content over obscure
+   texts. Coverage priority: content that appears in daily nitya-karma, festival calendars,
+   and common prayer books.
+3. **Keep works short.** A single work should be **no more than ~50 pages**. Reference
+   benchmark: the Hanuman Chalisa (43 verses) is a good target length for a typical work.
+   Longer liturgies (e.g. Aditya Hridayam, Kavachams, long stotrams) ship as excerpts of
+   the most-read sections, clearly labelled, or as bundles with labelled parts.
+4. **Hindi translations (`trans_hi`).** Every verse of content in the **Veda, Suktam,
+   Kavacham and Stotram** categories must carry a `verses[].trans_hi` field — a Hindi
+   translation of that verse. Hindi only; no other translation languages. Legacy content is
+   grandfathered, but new content is not (the validator enforces this for anything under
+   `drafts/`). Keep translations faithful and readable — prose Hindi, not literal word-gloss.
+
 ## Deity taxonomy conventions
 
 `deity` is a **user-facing tile**, not a theological classification — pick the name devotees
