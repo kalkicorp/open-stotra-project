@@ -34,6 +34,7 @@ Status legend:
 | श्री राधा चालीसा (40 चौपाई + 3 दोहा) | Radha | `Radha/radha_chalisa.yaml` | 🔶⚠ | bhaktitak.com — स्रोत पाठ में अनेक मुद्रण-दोष; शब्द-स्तर सुधार हेतु द्वितीय स्रोत अनिवार्य |
 | संतोषी माता आरती (13 खण्ड + ध्रुव) | Santoshi Maa | `Santoshi/santoshi_aarti.yaml` | 🔶 | bhaktitak.com — 2 more sources pending |
 | श्री संतोषी माता चालीसा (40 चौपाई + 2 दोहा) | Santoshi Maa | `Santoshi/santoshi_chalisa.yaml` | 🔶 | bhaktitak.com — 2 more sources pending |
+| (कोई Devanagari स्रोत नहीं) | Ayyappa | — | ⬜ | archive.org shastras-prayer-hymns-ayyappa केवल roman transliteration; mahakatha.com paywalled audio — AGENTS.md में exception दर्ज |
 
 ## Source lookup notes (what works from a terminal)
 

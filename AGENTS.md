@@ -122,3 +122,15 @@ Tier 1 deity gaps: **Krishna** (avatar-specific content), **Saraswati**, **Ganes
 exists, no content yet), **Durga** (tile exists, no content yet), **Brahma**, **Parvati/Sati**.
 Tier 2: Karthikeya/Murugan, Radha, Surya, Santoshi Maa, Ayyappa. Tier 3 (Vedic set): Agni,
 Indra, Vayu, Varuna, Yama, Kubera, Ashvini Kumaras, Chandra.
+
+### Per-deity coverage notes & exceptions
+
+- **Ayyappa** — no traditional **chalisa** exists in the chalisa genre; Ayyappa devotion is
+carried by Malayalam/Sanskrit stotras (Suprabatham, Harivarasanam, Mani Kanda Sthuthi,
+Ayyappa Kavacham). Omission of a chalisa for this tile is therefore deliberate. As of this
+writing no verified **Devanagari** text source is reachable from the standard lookup channels
+(archive.org scans are roman transliterations; mahakatha.com audio is paywalled); content
+stays out of `content/` until a Devanagari-attested source is found.
+- **Krishna tile** — mahamantra is live in `content/`; no widely-sung traditional "Krishna
+chalisa" is known — the Radha tile carries the श्री राधा चालीसा. Re-check when sourcing resumes.
+- **Saraswati** — श्री सरस्वती चालीसा (modern, widely sung) is drafted; ancient chalisa unknown.
