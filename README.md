@@ -18,7 +18,12 @@ images/
   categories/*.jpg
   deities/*.jpg
   logo.png           <- repo/project logo, unrelated to app content
+validate.py          <- schema/uniqueness/asset validator (also runs in CI)
 ```
+
+Run `python3 validate.py` locally before committing — it checks the YAML schema below,
+globally unique `id`/`vId`s, bundle integrity, `assets.yaml` cross-references and image paths.
+The same script runs on every push/PR via GitHub Actions (`.github/workflows/validate.yml`).
 Only files under `content/` are treated as text data. Directory structure there is purely
 organizational — consuming apps never infer `deity`/`category` from folder names, only from the
 fields inside each file (or a bundle's `_meta.yaml`), so reorganizing folders is always safe.
