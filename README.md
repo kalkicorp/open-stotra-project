@@ -2,7 +2,7 @@
 
 An open-source, highly structured YAML dataset of multi-lingual Hindu devotional texts, curated for typography-focused e-readers under a strict non-commercial license.
 
-
+Download App: https://kalkicorp.github.io/open-stotra-project/
 
 ## 📁 Repository Layout
 ```
