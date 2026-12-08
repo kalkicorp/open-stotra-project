@@ -20,6 +20,7 @@ Status legend:
 | श्री दुर्गा ध्यान श्लोक (सर्वमङ्गल) | Durga | **promoted** → `content/Stotram/sarva_mangala_mangalye.yaml` | ✅ | sa.wikisource श्रीसूक्तम् व.३१; sa.wikisource मार्कण्डेय पुराणम् 91.9; देवीभागवतपुराणम् 8.1 — श्रीसूक्तम् पाठ अपनाया, मार्कण्डेय विषमपाठ अभिलिखित |
 | जय अम्बे गौरी (दुर्गा आरती, 13 चरण + ध्रुव) | Durga | **promoted** → `content/Aarti/durga_jay_ambe_gauri_aarti.yaml` | ✅ | archive.org durga-maa-ki-aarti + devgolukr sangrah + sanatanbodh.in + skmjoshi/shivchalisa (union 37/39, 94%); विषमपाठ अभिलिखित |
 | श्री दुर्गा चालीसा (40 चौपाई + दोहा, देवीदास) | Durga | **promoted** → `content/Chalisa/durga_chalisa.yaml` | ✅ | bhaktitak.com + atishaytuli07 GitHub + sanatanbodh.in + sagarbhai.com; line-wise union 62/83 (75%); शेष benign भेद (हिरनाकुश/हिरणाकुश, ह्वै/हुई) — per-line normalisation से पुराने 50% आँकड़े नीचे आते थे |
+| श्री ललिता सहस्रनाम स्तोत्रम् (1000 नाम, 182 श्लोक) | Durga | **promoted** → `content/Sahasranama/lalita_sahasranama.yaml` | ✅ | sa.wikisource "श्रीललितासहस्रनामस्तोत्रम्" (primary, व.१-१८२ क्रमसम्बद्ध); बालतपाभाष्यम् (जयपुर 1997, archive.org esel-…) OCR-दूषित होने पर भी segment-exact 124/183 (67%+) पुष्ट; ओर्-विषमपाठ 13 head में अभिलिखित |
 | कृष्ण मन्त्र (महामन्त्र / कलिसन्तरण षोडश-नाम) | Krishna | **promoted** → `content/Stotram/krishna_mahamantra.yaml` | ✅ | sa.wikisource कलिसन्तरणोपनिषत् (क्रम-सहित); श्रीभक्तिचन्द्रिका सप्तमः पटलः व.२३–२६; भक्तिवेदान्त पाठ (archive.org) |
 | कृष्ण गायत्री | Krishna | `Krishna/krishna_gayatri.yaml` | ⬜ | wording varies across traditions — wikisource पर "कृष्णाय विद्महे वासुदेवाय धीमहि" नहीं मिला (पद्मpurाण 6.86 केवल बीज 'क्लीं कृष्णाय'); authoritative source pending |
 | श्री सरस्वती वंदना (नमस्तुभ्यं + या कुन्देन्दु + शुक्लां) | Saraswati | `Saraswati/saraswati_vandana.yaml` | 🔶 | या कुन्देन्दु ✅ 3-source (sa.wikisource सरस्वतीस्तोत्राणि; "सरस्वती स्तोत्र एवं पूजा पद्धति" 2009 archive.org; nilkanth01); शुक्लां ✅ 3-source (+ bhaktitak 2025/05 सरस्वती-वंदना पृष्ठ); केवल नमस्तुभ्यं वंदना 1-source — 2026-07-18 खोज निष्फल |
@@ -82,7 +83,7 @@ which are **opportunistic, not required**; the matrix below is the full picture.
 | Narayana | ✅ | ✅ | ✅ | — | — | — | (ref)✅ | ✅ | — |
 | Krishna | ✅ | ✅ | ✅ | — | — | — | — | — | — |
 | Lakshmi | ✅ | ✅ | ✅ | — | — | — | — | — | — |
-| Durga | ✅ | ✅ | ✅ | — | — | — | — | — | — |
+| Durga | ✅ | ✅ | ✅ | — | — | — | ✅ | — | — |
 | Saraswati | ✅ | ✅ | (d)🔶 | — | — | — | — | — | — |
 | Parvati | ✅ | ✅ | ✅ | — | — | — | — | — | — |
 | Surya | ✅ | (d)🔶 | ✅ | — | — | — | — | — | — |
@@ -93,15 +94,11 @@ which are **opportunistic, not required**; the matrix below is the full picture.
 | Ayyappa | — (exception, AGENTS.md) | — | — | — | — | — | — | — | — |
 | Vedas | — | — | — | — | — | — | — | — | ✅ bundle |
 
-### Lalita Sahasranama lead (Durga tile stotra gap)
+### Lalita Sahasranama — RESOLVED (2026-12)
 
-Promising but **not yet extracted** — revisit:
-- sa.wikisource "श्रीललितासहस्रनामस्तोत्रम् (सौभाग्यभास्करव्याख्यासहितम्)" — root text is
-  clean but interleaved with भाष्य prose; verse markers unreliable beyond ~v262.
-- archive.org prints (all with `_djvu.txt`): `jiXe_lalita-sahasranama-1938-pandurang-javji-mumbai`,
-  `esel-shree-lalita-sahasranama-stotram-balatapa-bhashya-` (1997, 323 KB),
-  `lalita-sahasranama-with-commentary-saubhagya-bhaskara-1927-ved-mandir-nirnay-sagar-press`,
-  `lalita-sahasranama-with-bhaskar-rai-commentary-1925-ananta-sastry` — numbering chains
-  incomplete (best: 415/1000 verse numbers present); usable only as fuzzy corroboration.
-- Next attempt: a clean printed sangrah scan, or extract root text from esel 1997 book
-  section-by-section around known verse anchors.
+Promoted to `content/Sahasranama/lalita_sahasranama.yaml` (Durga tile). The plain
+sa.wikisource page "श्रीललितासहस्रनामस्तोत्रम्" (NOT the सौभाग्यभास्कर commentary page whose
+markers were unreliable) turned out to carry the clean, complete root text व.१-१८२ —
+no extraction gymnastics needed. Corroborated against the 1997 बालतपाभाष्यम् print
+(esel-… archive.org scan) at 67%+ segment-exact despite its heavy OCR corruption;
+व.१८१-१८२ anchors agree verbatim. 13 ओर्-variant notes recorded in the file header.
