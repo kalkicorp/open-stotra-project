@@ -135,3 +135,11 @@ stays out of `content/` until a Devanagari-attested source is found.
 exists and is drafted (`drafts/Krishna/krishna_chalisa.yaml`, 🔶 single source); the earlier
 note claiming no Krishna chalisa genre exists was wrong — corrected after sourcing.
 - **Saraswati** — श्री सरस्वती चालीसा (modern, widely sung) is drafted; ancient chalisa unknown.
+- **Santoshi Maa** — no classical stotra or Vedic mantra exists: Santoshi Mata is a modern folk
+  deity (1970s–80s), her corpus is the aarti + chalisa only. A "श्री संकटा अष्टकम" on
+  bhaktitak.com was inspected and rejected (Hindi-prose-corrupted text, glyph damage). Tile ships
+  aarti + chalisa; the ≥1 stotra rule is waived for this tile only.
+- **Brahma** — no aarti/chalisa sung tradition exists for Brahma (no temple-worship liturgy);
+  tile carries the Brahma-dhyan draft (⚠ unverified, not promotable yet).
+- **Kartikeya** — aarti/chalisa genres not attested in any consulted source yet; tile carries the
+  Kartikeya-Gayatri draft (⬜ unattested). Re-check when sourcing resumes.
