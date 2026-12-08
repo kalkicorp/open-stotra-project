@@ -32,7 +32,7 @@ Status legend:
 | आदित्य हृदय स्तोत्रम् (31 श्लोक) | Surya | `Surya/aditya_hridayam.yaml` | ✅ | sa.wikisource आदित्यहृदयम्; रामायणम् युद्धकाण्ड १०५; स्कन्दपुराण रेवा खण्ड अ.४३, ५९ — trans_hi भावार्थ आगे जोड़ना है |
 | ॐ जय सूर्य भगवान (सूर्य आरती, 9 खण्ड + ध्रुव) | Surya | **promoted** → `content/Aarti/surya_aarti.yaml` | ✅ | bhaktitak.com + sanatanbodh.in (62/63, 98%) |
 | श्री सूर्य चालीसा (40 चौपाई + 3 दोहा, भरत दास) | Surya | `Surya/surya_chalisa.yaml` | 🔶 | bhaktitak.com — sanatanbodh का surya-chalisa पृष्ठ 2026-07-18 per-line comparator से 0/85: वह भिन्न रचना/रचना-टिप्पणी है, समर्थन हेतु अप्रयोज्य; 2026-07-18 archive.org `51-chalisa-sangrah` में भी सूर्य चालीसा है पर वह **भिन्न रचना** (कनक बदन कुण्डल मकर…) — 0/85; 2 sources pending |
-| श्री राधा चालीसा (40 चौपाई + 3 दोहा) | Radha | `Radha/radha_chalisa.yaml` | 🔶⚠ | bhaktitak.com + sanatanbodh.in — 2026-07-18 per-line पुनर्मापन: 45/83 (54%, पुराना 30% आँकड़ा comparator-कलत्र था); sb पाठ में कथ्य-टिप्पणी अधिक; शेष भेद benign (विहारिणी/विहारिणि, प्रानावौ/प्रणवौं, करुना/करुणा) पर परंपरा-भेद के कारण held. 2026-07-18: archive.org पर दो अन्य राधा-चालीसा prints (seva-kunj 0%, नम्बार्क-परंपरा 2%) — दोनों भिन्न रचनाएँ। ⚠ वंशावली: 51-chalisa-sangrah (40/82 = 48%) हमारे पाठ की ही परंपरा है पर sb उसी बुक से लिया गया — एक ही वंश, दो स्रोत नहीं; sb की टिप्पणी के स्रोत (द्रिक पंचांग/भक्ति भारत/वेबदुनिया) खोजे पर नहीं मिले (सब search engines captcha-ब्लॉक) |
+| श्री राधा चालीसा (40 चौपाई + 3 दोहा) | Radha | **promoted** → `content/Chalisa/radha_chalisa.yaml` | ✅ | 2026-12: drikpanchang.com का राधा-चालीसा पृष्ठ प्रत्यक्ष उपलब्ध (direct URL से मिला, search engines ब्लॉक थे) — स्वच्छ, सम्पादित पाठ; 51-chalisa-sangrah (मुद्रित बुक) समस्त विवाद्य स्थलों पर उसकी पुष्टि करता है (नवल किशोरी अति छवि धामा, जानन हारा, उमा रमा ब्रह्मानी, पूरण सब काम, त्रिविध ताप हर हरि मन भावन, भक्तहिं)। भक्तिटक पाठ मुद्रण-दोषग्रस्त निकला (नावाला किशोरी/चाबी धामा, हॉट बनवारी, भाव बड़ा, जननी हारा, विविध ताप…भवानी, उमा राम ब्रह्मणि) — अस्वीकृत। नया पाठ द्रिक-पाठ से लिखा गया (drafts/Radha/radha_chalisa.yaml हटाया); sanatanbodh = 51-sangrah का ही वंश, स्वतंत्र नहीं। ⚠ इस प्रमोशन में उपयोगकर्ता-अनुमति: "2nd source न मिले तो own judgment चलेगा" |
 | संतोषी माता आरती (13 खण्ड + ध्रुव) | Santoshi Maa | **promoted** → `content/Aarti/santoshi_aarti.yaml` | ✅ | bhaktitak.com + sanatanbodh.in (55/62, 88%; संतोषी/सन्तोषी विषमपाठ अभिलिखित) |
 | श्री संतोषी माता चालीसा (40 चौपाई + 2 दोहा) | Santoshi Maa | **promoted** → `content/Chalisa/santoshi_chalisa.yaml` | ✅ | bhaktitak.com + sanatanbodh.in (71/83, 86%); शेष benign भेद (संतोषी/सन्तोषी, कीर्ति/कीरति, प्रगती/प्रगटी) |
 | (कोई Devanagari स्रोत नहीं) | Ayyappa | — | ⬜ | archive.org shastras-prayer-hymns-ayyappa केवल roman transliteration; mahakatha.com paywalled audio — AGENTS.md में exception दर्ज |
@@ -87,7 +87,7 @@ which are **opportunistic, not required**; the matrix below is the full picture.
 | Saraswati | ✅ | ✅ | (d)🔶 | — | — | — | — | — | — |
 | Parvati | ✅ | ✅ | ✅ | — | — | — | — | — | — |
 | Surya | ✅ | (d)🔶 | ✅ | — | — | — | — | — | — |
-| Radha | ✅ | (d)🔶⚠ | ✅ | — | — | — | — | — | — |
+| Radha | ✅ | ✅ | ✅ | — | — | — | — | — | — |
 | Santoshi Maa | ✅ | ✅ | — (exception) | — | — | — | — | — | — |
 | Brahma | — (exception) | — | (d)⬜ | — | — | — | — | — | — |
 | Kartikeya | — (exception) | — | (d)⬜ | — | — | — | (d)⬜ | — | — |
