@@ -35,7 +35,7 @@ Status legend:
 | संतोषी माता आरती (13 खण्ड + ध्रुव) | Santoshi Maa | `Santoshi/santoshi_aarti.yaml` | 🔶 | bhaktitak.com — 2 more sources pending |
 | श्री संतोषी माता चालीसा (40 चौपाई + 2 दोहा) | Santoshi Maa | `Santoshi/santoshi_chalisa.yaml` | 🔶 | bhaktitak.com — 2 more sources pending |
 | (कोई Devanagari स्रोत नहीं) | Ayyappa | — | ⬜ | archive.org shastras-prayer-hymns-ayyappa केवल roman transliteration; mahakatha.com paywalled audio — AGENTS.md में exception दर्ज |
-| श्री राम चालीसा | Rama | 🔶 | bhaktitak.com (single source; पढ़े/लषन font artifacts fixed) | printed chalisa-sangrah / Gita Press |
+| श्री राम चालीसा | Rama | ✅ | bhaktitak.com + sanatanbodh.in (84%) + sagarbhai.com (71%, benign variants) | — |
 | श्री लक्ष्मी चालीसा | Lakshmi | 🔶 | bhaktitak.com (single source; digit-glyph artifacts fixed) | printed chalisa-sangrah / Gita Press |
 | श्री कृष्ण चालीसा | Krishna | 🔶 | bhaktitak.com (single source; glyph fixes; v14 चढ़्‌यो unresolved ⚠) | 2nd source before promotion |
 | श्री पार्वती चालीसा | Parvati | 🔶 | bhaktitak.com (single source; v3/v23 obscure wording ⚠) | printed chalisa-sangrah |

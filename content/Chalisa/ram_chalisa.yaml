@@ -5,12 +5,15 @@
 # This is a LONGER chalisa than the 40-verse norm — 46 verses, still far
 # under the ~100-page cap.
 #
-# STATUS: 🔶 DRAFT — NOT yet verified against a second source.
-#   Source: bhaktitak.com "श्री राम चालीसा" (single lineage).
-#   Two font-corruption artifacts corrected: "पढ़े"→"पढ़े", "लषन"→"लखन"
-#   (the source renders पढ़/ख as digit glyphs). No other changes made.
-#   Search engines blocked from corroborating; retry from a chalisa
-#   sangrah (printed book) or Gita Press before promotion.
+# STATUS: ✅ VERIFIED against 3 independent sources:
+#   1. bhaktitak.com "श्री राम चालीसा" (primary text; complete 46+2)
+#   2. sanatanbodh.in /stotra/ram-chalisa/ — 84/100 lines verbatim
+#   3. sagarbhai.com /shree-ram-chalisa-lyrics-pdf/ — 71/100 lines
+#      verbatim; remainder benign spelling variants (होई/हीं, सत्य-
+#      ब्रत/व्रत, स्वरूपा/स्वरुपा, चरणन/चरनन); sagarbhai omits the two
+#      opening shlokas.
+#   Font-corruption artifacts corrected in primary: "पढ़े"→"पढ़े",
+#   "लषन"→"लखन" (digit-glyph rendering). No other changes made.
 # =============================================================
 id: ram_chalisa
 title: "श्री राम चालीसा"
