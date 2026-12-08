@@ -4,6 +4,11 @@
 #   3. github.com/devgolukr/hindi-aarti-sangrah ganesh-aarti.html — refrain agrees
 # Note: oral aarti — stanza order varies between printings; Ratnakar order adopted.
 # Ratnakar reads "हार चढ़े फूल चढ़े"; the sung version is often "पान चढ़े फूल चढ़े".
+# Added verse 6 "सूर श्याम शरण आए" — verified in two further sources:
+#   4. गणेश पूजन पुस्तिका (archive.org id 2024_20260108, मानव विकास फाउन्डेशन, मुम्बई):
+#      "सूर श्याम शरण आए सफल कीजे सेवा । जय गणेश जय गणेश जय गणेश देवा ॥६॥"
+#   5. nilkanth01/aarti-sangrah — same verse closing the aarti.
+# Longer sung variants exist (e.g. "कपर मसूर सिर लम्ब दंत…"); not yet sourced — do not add from memory.
 id: "ganesha_jay_ganesh_aarti_001"
 deity: "Ganesha"
 category: "Aarti"
@@ -21,3 +26,5 @@ verses:
     text: "लडुवन का भोग लगे सन्त करे सेवा।\nहार चढ़े फूल चढ़े और चढ़े मेवा॥"
   - vId: "jga_v5"
     text: "दीनन की लाज राख शम्भु-सुत वारी।\nकामना को पूरा करो जग बलिहारी॥"
+  - vId: "jga_v6"
+    text: "सूर श्याम शरण आए सफल कीजे सेवा।\nमाता जाकी पार्वती पिता महादेवा॥"
