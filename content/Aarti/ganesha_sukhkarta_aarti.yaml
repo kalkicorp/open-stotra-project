@@ -1,10 +1,18 @@
 # सुखकर्ता दुःखहर्ता आरती (मराठी) — refrain: "जय देव जय देव जय मंगलमूर्ती"
-# समर्थ स्वामी श्रीरामदासजी — VERIFIED against 3 sources (2026-12-08):
-#   1. गणेश स्तोत्र रत्नाकर (print, archive.org id 2024_20240920), आरती (५) [मराठीमें], पृ. २८४ — full text, attributed (समर्थ स्वामी श्रीरामदासजी)
-#   2. निवडक गणपती आरती / आरती संग्रह (archive.org id 20240909_20240909_1935) — text agrees
-#   3. github.com/nilkanth01/aarti-sangrah content.json — "सुखकर्ता दुःखहर्ता" (मराठी, समर्थ रामदास); agrees
-# Note: first aarti sung at Ganeshotsav per tradition. Minor spelling variants across
-# printings (उटी/उटि, मुक्ताफळांची/मुक्ताफलांची); Ratnakar orthography adopted.
+# समर्थ श्री रामदास स्वामी — canonical text per product owner (mahakatha.com), 2026-12-08.
+# VERIFIED against multiple sources (2026-12-08):
+#   1. mahakatha.com/mantras/ganesha/sukhkarta-dukhharta-mantra/ — CANONICAL text used here
+#   2. गणेश स्तोत्र रत्नाकर (print, archive.org id 2024_20240920), आरती (५) [मराठीमें], पृ. २८४,
+#      attributed (समर्थ स्वामी श्रीरामदासजी)
+#   3. निवडक गणपती आरती / आरती संग्रह (archive.org id 20240909_20240909_1935)
+#   4. गणेश पूजन पुस्तिका, मानव विकास फाउन्डेशन (archive.org id 2024_20260108) — आरती-1 section
+#   5. github.com/nilkanth01/aarti-sangrah — agrees
+# Variant notes (oral aarti — all attested above):
+#   - mahakatha refrain adds "ओ श्री मंगलमूर्ती!" line; Ratnakar prints only two refrain lines
+#   - "हिरे जडित मुकुट" (canonical) vs "हिरेजडित मुकुट" (Ratnakar)
+#   - "संकटी पावावे निर्वाणी रक्षावे" (canonical) vs "पावावें/रक्षावें" (Ratnakar)
+#   - first aarti sung at Ganeshotsav per tradition.
+# Refrain repeats after every stanza, as sung — repetitions get their own vIds.
 id: "ganesha_sukhkarta_aarti_001"
 deity: "Ganesha"
 category: "Aarti"
@@ -13,10 +21,20 @@ author: "समर्थ श्री रामदास स्वामी"
 tags: ["ganesha aarti", "sukhkarta dukhharta", "jay dev jay dev jay mangalmurti", "marathi aarti"]
 verses:
   - vId: "sda_v1"
-    text: "जय देव जय देव जय मंगलमूर्ती।\nदर्शनमात्रे मनःकामना पुरती॥ ध्रु०॥"
+    label: "ध्रुव"
+    text: "जय देव जय देव जय मंगलमूर्ती।\nओ श्री मंगलमूर्ती!\nदर्शनमात्रे मनकामना पुरती॥"
   - vId: "sda_v2"
     text: "सुखकर्ता दुःखहर्ता वार्ता विघ्नाची।\nनुरवी पुरवी प्रेम कृपा जयाची।\nसर्वांगी सुन्दर उटी शेंदुराची।\nकण्ठी झळके माळ मुक्ताफळांची॥ १॥"
+  - vId: "sda_r2"
+    label: "ध्रुव"
+    text: "जय देव जय देव जय मंगलमूर्ती।\nओ श्री मंगलमूर्ती!\nदर्शनमात्रे मनकामना पुरती॥"
   - vId: "sda_v3"
-    text: "रत्नखचित फरा तुज गौरीकुमरा।\nचन्दनाची उटी कुंकुमकेशरा।\nहिरेजडित मुकुट शोभतो बरा।\nरुणझुणती नूपुरे चरणी घागरिया॥ २॥"
+    text: "रत्नखचित फरा तुज गौरीकुमरा।\nचन्दनाची उटी कुंकुमकेशरा।\nहिरे जडित मुकुट शोभतो बरा।\nरुणझुणती नूपुरे चरणी घागरिया॥ २॥"
+  - vId: "sda_r3"
+    label: "ध्रुव"
+    text: "जय देव जय देव जय मंगलमूर्ती।\nओ श्री मंगलमूर्ती!\nदर्शनमात्रे मनकामना पुरती॥"
   - vId: "sda_v4"
     text: "लम्बोदर पीताम्बर फणिवरबन्धना।\nसरळ सोंड वक्रतुण्ड त्रिनयना।\nदास रामाचा वाट पाहे सदना।\nसंकटी पावावे निर्वाणी रक्षावे सुरवरवंदना॥ ३॥"
+  - vId: "sda_r4"
+    label: "ध्रुव"
+    text: "जय देव जय देव जय मंगलमूर्ती।\nओ श्री मंगलमूर्ती!\nदर्शनमात्रे मनकामना पुरती॥"
