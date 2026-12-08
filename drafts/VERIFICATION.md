@@ -39,6 +39,11 @@ Status legend:
 | श्री लक्ष्मी चालीसा | Lakshmi | 🔶 | bhaktitak.com (single source; digit-glyph artifacts fixed) | printed chalisa-sangrah / Gita Press |
 | श्री कृष्ण चालीसा | Krishna | 🔶 | bhaktitak.com (single source; glyph fixes; v14 चढ़्‌यो unresolved ⚠) | 2nd source before promotion |
 | श्री पार्वती चालीसा | Parvati | 🔶 | bhaktitak.com (single source; v3/v23 obscure wording ⚠) | printed chalisa-sangrah |
+| आरती श्री वृषभानुसुता की | Radha | 🔶 | bhaktitak.com (single source; v3 "मोहन मोहन" flagged) | 2nd source |
+| ॐ जय पार्वती माता | Parvati | 🔶 | bhaktitak.com (single source) | devgolukr sangrah / printed |
+| आरती कुंजबिहारी की | Krishna | 🔶 | bhaktitak.com (single source; ठाढ़े→ठाढे fixed ⚠) | 2nd source |
+| श्री रामचन्द्र कृपालु भजु मन | Rama | 🔶 | bhaktitak.com (single source; v2/सोरठा flagged) | 2nd source |
+| श्री विष्णु चालीसा | Narayana | 🔶 | bhaktitak.com (single source; v6/v22/v26 flagged) | printed chalisa-sangrah |
 
 ## Source lookup notes (what works from a terminal)
 

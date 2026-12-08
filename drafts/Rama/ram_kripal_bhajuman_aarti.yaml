@@ -1,0 +1,61 @@
+# =============================================================
+# RAM AARTI (श्री रामचन्द्र जी की आरती) — "श्री रामचन्द्र कृपालु भजु मन"
+# Classic five-Sloka + Hindi-verse aarti bearing Tulsi's signature
+# (verse 5: "इति वदति तुलसीदास"). Widely sung in Rama temples.
+#
+# STATUS: 🔶 DRAFT — NOT yet verified against a second source.
+#   Source: bhaktitak.com "श्री रामचन्द्र जी की आरती" (single lineage).
+#   Source page hard-wraps lines mid-verse; rejoined here (spacing-only
+#   fix, e.g. "कंज मुख / कर / कंज पद" → "कंज मुख कर कंज पद").
+#   ⚠ व2 "नोमि जनक सुतावरं" and the सोरठा closing "फरकन लगे" are kept
+#   as printed; both need second-source confirmation before promotion.
+# =============================================================
+id: ram_kripal_bhajuman_aarti
+title: "श्री रामचन्द्र कृपालु भजु मन"
+deity: "Rama"
+category: "Aarti"
+author: "तुलसीदास (as per verse 5)"
+tags: ["ram-aarti", "kripal-bhajuman", "sanskrit-hindi"]
+verses:
+  - vId: "ram_a_d1"
+    label: "दोहा १"
+    text: |
+      श्री रामचन्द्र कृपालु भजु मन।
+      हरण भवभय दारुणं।
+      नव कंज लोचन कंज मुख कर कंज पद कंजारुणं॥
+  - vId: "ram_a_d2"
+    label: "दोहा २"
+    text: |
+      कन्दर्प अगणित अमित छवि।
+      नव नील नीरद सुन्दरं।
+      पटपीत मानहुँ तडित रुचि शुचि नोमि जनक सुतावरं॥
+  - vId: "ram_a_d3"
+    label: "दोहा ३"
+    text: |
+      भजु दीनबन्धु दिनेश दानव दैत्य वंश निकन्दनं।
+      रघुनन्द आनन्द कन्द कोशल चन्द दशरथ नन्दनं॥
+  - vId: "ram_a_d4"
+    label: "दोहा ४"
+    text: |
+      शिर मुकुट कुंडल तिलक चारु उदारु अङ्ग विभूषणं।
+      आजानु भुज शर चाप धर संग्राम जित खरदूषणं॥
+  - vId: "ram_a_d5"
+    label: "दोहा ५"
+    text: |
+      इति वदति तुलसीदास शंकर शेष मुनि मन रंजनं।
+      मम् हृदय कंज निवास कुरु कामादि खलदल गंजनं॥
+  - vId: "ram_a_v6"
+    label: "६"
+    text: |
+      मन जाहि राच्यो मिलहि सो वर सहज सुन्दर सांवरो।
+      करुणा निधान सुजान शील स्नेह जानत रावरो॥
+  - vId: "ram_a_v7"
+    label: "७"
+    text: |
+      एहि भांति गौरी असीस सुन सिय सहित हिय हरषित अली।
+      तुलसी भवानिहि पूजी पुनि-पुनि मुदित मन मन्दिर चली॥
+  - vId: "ram_a_sortha"
+    label: "सोरठा"
+    text: |
+      जानी गौरी अनुकूल सिय हिय हरषु न जाइ कहि।
+      मंजुल मंगल मूल वाम अंग फरकन लगे॥

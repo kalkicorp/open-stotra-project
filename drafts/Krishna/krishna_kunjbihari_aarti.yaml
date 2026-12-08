@@ -1,0 +1,113 @@
+# =============================================================
+# KRISHNA AARTI (आरती कुंजबिहारी की) — "आरती कुंजबिहारी की, श्री गिरिधर
+# कृष्ण मुरारी की" — the Hariharan-famous Krishna aarti.
+#
+# STATUS: 🔶 DRAFT — NOT yet verified against a second source.
+#   Source: bhaktitak.com "आरती कुंजबिहारी की" (single lineage).
+#   Structure as printed: ध्रुव couplet lines open and close each
+#   खण्ड; the closing couplet triple-repeat is preserved.
+#   Glyph fix: "ठाढ़े"→"ठाढे" (Braj for "standing"; digit-glyph artifact).
+#   ⚠ "लतन में ठाढे बनमाली" reading of v2 needs 2nd-source confirmation.
+# =============================================================
+id: krishna_kunjbihari_aarti
+title: "आरती कुंजबिहारी की"
+deity: "Krishna"
+category: "Aarti"
+author: "Traditional"
+tags: ["krishna-aarti", "kunj-bihari", "girdhar-murari", "hindhi"]
+verses:
+  - vId: "kri_a_dhruv"
+    label: "ध्रुव (आरंभ)"
+    text: |
+      आरती कुंजबिहारी की,
+      श्री गिरिधर कृष्ण मुरारी की॥
+  - vId: "kri_a_1"
+    label: "१"
+    text: |
+      गले में बैजंती माला,
+      बजावै मुरली मधुर बाला।
+      श्रवण में कुण्डल झलकाला,
+      नंद के आनंद नंदलाला।
+  - vId: "kri_a_2"
+    label: "२"
+    text: |
+      गगन सम अंग कांति काली,
+      राधिका चमक रही आली,
+      लतन में ठाढे बनमाली।
+  - vId: "kri_a_3"
+    label: "३"
+    text: |
+      भ्रमर सी अलक, कस्तूरी तिलक,
+      चंद्र सी झलक;
+      ललित छवि श्यामा प्यारी की॥
+      श्री गिरिधर कृष्ण मुरारी की...
+  - vId: "kri_a_dhruv_1"
+    label: "ध्रुव"
+    text: |
+      आरती कुंजबिहारी की,
+      श्री गिरिधर कृष्ण मुरारी की॥
+  - vId: "kri_a_4"
+    label: "४"
+    text: |
+      कनकमय मोर मुकुट बिलसै,
+      देवता दरसन को तरसैं,
+      गगन सों सुमन रासि बरसै।
+      बजे मुरचंग, मधुर मिरदंग,
+      ग्वालिन संग;
+  - vId: "kri_a_5"
+    label: "५"
+    text: |
+      अतुल रति गोप कुमारी की॥
+      श्री गिरिधर कृष्णमुरारी की...
+  - vId: "kri_a_dhruv_2"
+    label: "ध्रुव"
+    text: |
+      आरती कुंजबिहारी की,
+      श्री गिरिधर कृष्ण मुरारी की॥
+  - vId: "kri_a_6"
+    label: "६"
+    text: |
+      जहां ते प्रकट भई गंगा,
+      सकल मन हारिणि श्री गंगा,
+      स्मरन ते होत मोह भंगा।
+      बसी शिव शीश, जटा के बीच,
+      हरै अघ कीच;
+  - vId: "kri_a_7"
+    label: "७"
+    text: |
+      चरन छवि श्रीबनवारी की॥
+      श्री गिरिधर कृष्णमुरारी की...
+  - vId: "kri_a_dhruv_3"
+    label: "ध्रुव"
+    text: |
+      आरती कुंजबिहारी की,
+      श्री गिरिधर कृष्ण मुरारी की॥
+  - vId: "kri_a_8"
+    label: "८"
+    text: |
+      चमकती उज्ज्वल तट रेनू,
+      बज रही वृंदावन बेनू,
+      चहुं दिसि गोपि ग्वाल धेनू।
+      हंसत मृदु मंद, चांदनी चंद,
+      कटत भव फंद;
+  - vId: "kri_a_9"
+    label: "९"
+    text: |
+      टेर सुन दीन दुखारी की।
+
+      श्री गिरिधर कृष्णमुरारी की...
+  - vId: "kri_a_dhruv_4"
+    label: "ध्रुव"
+    text: |
+      आरती कुंजबिहारी की,
+      श्री गिरिधर कृष्ण मुरारी की॥
+  - vId: "kri_a_closing_1"
+    label: "समापन दोहराव १"
+    text: |
+      आरती कुंजबिहारी की,
+      श्री गिरिधर कृष्ण मुरारी की॥
+  - vId: "kri_a_closing_2"
+    label: "समापन दोहराव २"
+    text: |
+      आरती कुंजबिहारी की,
+      श्री गिरिधर कृष्ण मुरारी की॥

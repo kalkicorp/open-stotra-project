@@ -1,0 +1,108 @@
+# =============================================================
+# PARVATI AARTI (ॐ जय पार्वती माता)
+# Note the closing stanza carries the author line "श्री प्रताप आरती मैया
+# की जो कोई गाता" — traditionally sung aarti; author recorded as the
+# sigraph names Pratab, full attribution unconfirmed.
+#
+# STATUS: 🔶 DRAFT — NOT yet verified against a second source.
+#   Source: bhaktitak.com "ॐ जय पार्वती माता" (single lineage).
+#   Refrain "॥ जय पार्वती माता ॥" repetitions preserved after every
+#   verse exactly as sung, including the closing repeat of verse 1.
+# =============================================================
+id: parvati_om_jay_parvati_aarti
+title: "ॐ जय पार्वती माता"
+deity: "Parvati"
+category: "Aarti"
+author: "Traditional"
+tags: ["parvati-aarti", "jay-parvati-mata", "hindhi"]
+verses:
+  - vId: "par_a_1"
+    label: "१"
+    text: |
+      जय पार्वती माता,
+      जय पार्वती माता।
+      ब्रह्म सनातन देवी,
+      शुभ फल की दाता॥
+  - vId: "par_a_dhruv_1"
+    label: "ध्रुव"
+    text: "॥ जय पार्वती माता ॥"
+  - vId: "par_a_2"
+    label: "२"
+    text: |
+      अरिकुल पद्म विनाशिनि,
+      जय सेवक त्राता।
+      जग जीवन जगदंबा,
+      हरिहर गुण गाता॥
+  - vId: "par_a_dhruv_2"
+    label: "ध्रुव"
+    text: "॥ जय पार्वती माता ॥"
+  - vId: "par_a_3"
+    label: "३"
+    text: |
+      सिंह को वाहन साजे,
+      कुण्डल हैं साथा।
+      देव बंधु जस गावत,
+      नृत्य करत ताथा॥
+  - vId: "par_a_dhruv_3"
+    label: "ध्रुव"
+    text: "॥ जय पार्वती माता ॥"
+  - vId: "par_a_4"
+    label: "४"
+    text: |
+      सतयुग रूपशील अतिसुन्दर,
+      नाम सती कहलाता।
+      हेमांचल घर जन्मी,
+      सखियन संग राता॥
+  - vId: "par_a_dhruv_4"
+    label: "ध्रुव"
+    text: "॥ जय पार्वती माता ॥"
+  - vId: "par_a_5"
+    label: "५"
+    text: |
+      शुम्भ-निशुम्भ विदारे,
+      हेमांचल स्थाता।
+      सहस्त्र भुजा तनु धरि के,
+      चक्र लियो हाथा॥
+  - vId: "par_a_dhruv_5"
+    label: "ध्रुव"
+    text: "॥ जय पार्वती माता ॥"
+  - vId: "par_a_6"
+    label: "६"
+    text: |
+      सृष्टि रूप तूही जननी,
+      शिवसंग रंगराता।
+      नन्दी भृंगी बीन लही है,
+      हाथन मद माता॥
+  - vId: "par_a_dhruv_6"
+    label: "ध्रुव"
+    text: "॥ जय पार्वती माता ॥"
+  - vId: "par_a_7"
+    label: "७"
+    text: |
+      देवन अरज करत,
+      तव चित को लाता।
+      गावत दे दे ताली,
+      मन में रंगराता॥
+  - vId: "par_a_dhruv_7"
+    label: "ध्रुव"
+    text: "॥ जय पार्वती माता ॥"
+  - vId: "par_a_8"
+    label: "८"
+    text: |
+      श्री प्रताप आरती मैया की,
+      जो कोई गाता।
+      सदासुखी नित रहता,
+      सुख सम्पत्ति पाता॥
+  - vId: "par_a_dhruv_8"
+    label: "ध्रुव"
+    text: "॥ जय पार्वती माता ॥"
+  - vId: "par_a_9"
+    label: "९ (समापन दोहराव)"
+    text: |
+      जय पार्वती माता,
+      जय पार्वती माता।
+      ब्रह्म सनातन देवी,
+      शुभ फल की दाता॥
+  - vId: "par_a_dhruv_9"
+    label: "ध्रुव"
+    text: "॥ जय पार्वती माता ॥"

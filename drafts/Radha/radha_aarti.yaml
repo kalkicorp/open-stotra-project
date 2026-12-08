@@ -1,0 +1,68 @@
+# =============================================================
+# RADHA AARTI (राधा रानी की आरती) — "आरती श्री वृषभानुसुता की"
+# Sung on Radhashtami, Janmashtami, Sharad Purnima, Kartik, and daily at
+# Vrindavan/Barsana temples.
+#
+# STATUS: 🔶 DRAFT — NOT yet verified against a second source.
+#   Source: bhaktitak.com "आरती श्री वृषभानुसुता की" (single lineage).
+#   Refrain repetitions preserved as sung.
+#   ⚠ Stanza 2 prints "मुनि मन मोहन मोहन मोहनि" — the doubled "मोहन मोहन"
+#   may be a source typo; kept as printed pending a second source.
+# =============================================================
+id: radha_vrishbhanusuta_aarti
+title: "आरती श्री वृषभानुसुता की"
+deity: "Radha"
+category: "Aarti"
+author: "Traditional"
+tags: ["radha-aarti", "vrishbhanusuta", "hindhi", "radhashtami"]
+verses:
+  - vId: "rad_a_1"
+    label: "१"
+    text: |
+      आरती श्री वृषभानुसुता की,
+      मंजुल मूर्ति मोहन ममता की॥
+  - vId: "rad_a_2"
+    label: "२"
+    text: |
+      त्रिविध तापयुत संसृति नाशिनि,
+      विमल विवेकविराग विकासिनि।
+      पावन प्रभु पद प्रीति प्रकाशिनि,
+      सुन्दरतम छवि सुन्दरता की॥
+  - vId: "rad_a_dhruv_1"
+    label: "ध्रुव"
+    text: "आरती श्री वृषभानुसुता की..॥"
+  - vId: "rad_a_3"
+    label: "३"
+    text: |
+      मुनि मन मोहन मोहन मोहनि,
+      मधुर मनोहर मूरति सोहनि।
+      अविरलप्रेम अमिय रस दोहनि,
+      प्रिय अति सदा सखी ललिता की॥
+  - vId: "rad_a_dhruv_2"
+    label: "ध्रुव"
+    text: "आरती श्री वृषभानुसुता की..॥"
+  - vId: "rad_a_4"
+    label: "४"
+    text: |
+      संतत सेव्य सत मुनि जनकी,
+      आकर अमित दिव्यगुन गनकी।
+      आकर्षिणी कृष्ण तन मनकी,
+      अति अमूल्य सम्पति समता की॥
+  - vId: "rad_a_dhruv_3"
+    label: "ध्रुव"
+    text: "आरती श्री वृषभानुसुता की..॥"
+  - vId: "rad_a_5"
+    label: "५"
+    text: |
+      कृष्णात्मिका, कृष्ण सहचारिणि,
+      चिन्मयवृन्दा विपिन विहारिणि।
+      जगजननि जग दुखनिवारिणि,
+      आदि अनादिशक्ति विभुता की॥
+  - vId: "rad_a_dhruv_4"
+    label: "ध्रुव"
+    text: "आरती श्री वृषभानुसुता की..॥"
+  - vId: "rad_a_6"
+    label: "६"
+    text: |
+      आरती श्री वृषभानुसुता की,
+      मंजुल मूर्ति मोहन ममता की ॥
