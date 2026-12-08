@@ -5,7 +5,11 @@
 # विषमपाठ / Variant (6th chaupai, 2nd line):
 #   - devgolukr:  "धूम्र विलोचन नैना, नृप शिर काटी"
 #   - archive.org OCR: "धूम्र विलोचन नैना, निशिदिन मदमाती" (OCR-दोष की संभावना)
-# नीचे devgolukr का पाठ अपनाया गया; विषमपाठ अभिलिखित। तीसरे स्वतंत्र स्रोत तक 🔶।
+#   3. sanatanbodh.in /stotra/durga-aarti/ — संयुक्त कवरेज 33/39
+#   4. github.com/skmjoshi/shivchalisa (durga-aarti.ts) — 28/39 यथावत्,
+#      शेष benign वर्तनी-भेद (राजै/राजत, साजै/साजत)
+# नीचे devgolukr का पाठ अपनाया गया; विषमपाठ अभिलिखित।
+# STATUS: ✅ VERIFIED — 4 स्वतंत्र स्रोत
 id: "durga_aarti_jay_ambe_gauri_001"
 deity: "Durga"
 category: "Aarti"

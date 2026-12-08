@@ -2,12 +2,14 @@
 # KRISHNA AARTI (आरती कुंजबिहारी की) — "आरती कुंजबिहारी की, श्री गिरिधर
 # कृष्ण मुरारी की" — the Hariharan-famous Krishna aarti.
 #
-# STATUS: 🔶 DRAFT — NOT yet verified against a second source.
-#   Source: bhaktitak.com "आरती कुंजबिहारी की" (single lineage).
+# STATUS: ✅ VERIFIED — 2 independent sources:
+#   1. bhaktitak.com "आरती कुंजबिहारी की" (primary).
+#   2. sagarbhai.com /aarti-kunj-bihari-ki-hindi-lyrics/ — 40/42 lines
+#      verbatim (95%); both lineages carry the same "ठाढ़े" glyph artifact
+#      at "लतन में ठाढे बनमाली", confirming the ठाढे reading of v2.
 #   Structure as printed: ध्रुव couplet lines open and close each
 #   खण्ड; the closing couplet triple-repeat is preserved.
 #   Glyph fix: "ठाढ़े"→"ठाढे" (Braj for "standing"; digit-glyph artifact).
-#   ⚠ "लतन में ठाढे बनमाली" reading of v2 needs 2nd-source confirmation.
 # =============================================================
 id: krishna_kunjbihari_aarti
 title: "आरती कुंजबिहारी की"
