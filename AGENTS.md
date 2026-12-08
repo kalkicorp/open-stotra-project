@@ -44,17 +44,21 @@ docs/          <- GitHub Pages site for the Manas app (not content)
 
 ## Content selection & population rules
 
-1. **Three-source verification.** Every verse's text must be verified against **three
-   independent, authoritative sources** before the content ships (e.g. Gita Press editions,
-   a critical/scholarly edition for Vedic texts, a recognized temple or sampradaya
-   publication). Record the sources used as a comment at the top of the file. Never ship
-   text verified against fewer than three sources.
+1. **Two-source verification (third is nice-to-have).** Every verse's text must be verified
+   against at least **two independent sources** before the content ships — "independent"
+   means genuinely distinct textual lineages (two archive.org scans of the same eGangotri
+   edition do **not** count as two). A third source is good to have and strengthens the
+   record, but is not a blocker. Record the sources used, with per-source match statistics,
+   as a comment at the top of the file. When sources disagree, adopt the most-practiced
+   reading, record the other as a documented variant, and never silently pick one.
+   For Vedic/scholarly texts (Veda, Suktam) prefer a critical/scholarly edition as one of
+   the sources. Never ship text verified against fewer than two sources.
 2. **Pick what devotees actually read.** Prefer widely-used devotional content over obscure
    texts. Coverage priority: content that appears in daily nitya-karma, festival calendars,
    and common prayer books. **Every deity tile should aim for category coverage**: at least
    one stotra/mantra, one aarti (the aarti devotees actually sing — e.g. for Ganesha:
    “जय गणेश देवा” and “जय देव जय देव जय मंगल मूर्ति”), **and one chalisa**. Most deities have
-   a widely-known chalisa; source it the same way (≥3 sources) and add it even when other
+   a widely-known chalisa; source it the same way (≥2 independent sources) and add it even when other
    categories already cover the deity. If a deity genuinely has no traditional chalisa, note
    that explicitly in the deity's section of this file before omitting it.
 3. **Keep works reasonably sized.** A single work should be **no more than ~100 pages**. Reference

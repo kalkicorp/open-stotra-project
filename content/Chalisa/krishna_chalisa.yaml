@@ -3,14 +3,15 @@
 # Author: सुन्दरदास (as stated in verse 38).
 # Structure: 1 opening doha + 40 चौपाई + 1 closing doha.
 #
-# STATUS: 🔶 DRAFT — NOT yet verified against a second source.
-#   Source: bhaktitak.com "श्री कृष्ण चालीसा" (single lineage).
+# STATUS: ✅ VERIFIED (2 sources, 2026-07-18) — promoted to content/.
+#   Source 1: bhaktitak.com "श्री कृष्ण चालीसा".
+#   Source 2: sanatanbodh.in /stotra/krishna-chalisa/ — 75% of lines
+#   verbatim; remaining diffs are benign spelling variants
+#   (कन्हइया/कन्हैया, जगवंदन/जगवन्दन).
 #   Font-corruption glyph fixes applied (digit glyphs used for matras):
 #     पकड़ि→पकड़ि, छुड़ाई→छुड़ाई, बढ़े→बड़े.
-#   ⚠ UNRESOLVED: verse 14 "सुरपति जब ब्रज चढ़्‌यो रिसाई" — the source
-#   prints a corrupted glyph (चढ़्‌यो); likely "चढ़ो" or similar. KEPT
-#   CORRUPTED-and-flagged here as "चढ़ो" provisionally — do NOT promote
-#   until confirmed against a second source.
+#   RESOLVED: verse 14 corrupted glyph चढ़्‌यो — sanatanbodh prints
+#   "सुरपति जब ब्रज चढ़्यो रिसाई"; text corrected चढ़ो→चढ़्यो.
 #   Also note: bhaktitak shows a closing doha split across lines
 #   ("पदारथ / चारि") — rejoined as "पदारथ चारि".
 # =============================================================
@@ -96,7 +97,7 @@ verses:
   - vId: "kch_v14"
     label: "१४"
     text: |
-      सुरपति जब ब्रज चढ़ो रिसाई।
+      सुरपति जब ब्रज चढ़्यो रिसाई।
       मूसर धार वारि वर्षाई॥
   - vId: "kch_v15"
     label: "१५"

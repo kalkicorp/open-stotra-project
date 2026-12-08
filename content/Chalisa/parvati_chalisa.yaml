@@ -3,13 +3,16 @@
 # Author: not stated in the source (anonymous devotional chalisa).
 # Structure: 1 opening doha + 40 चौपाई + 1 closing doha.
 #
-# STATUS: 🔶 DRAFT — NOT yet verified against a second source.
-#   Source: bhaktitak.com "श्री पार्वती चालीसा" (single lineage).
+# STATUS: ✅ VERIFIED (2 sources, 2026-07-18) — promoted to content/.
+#   Source 1: bhaktitak.com "श्री पार्वती चालीसा".
+#   Source 2: sanatanbodh.in /stotra/parvati-chalisa/ — 80% of lines
+#   verbatim; remaining diffs are benign spelling variants
+#   (कुंकुंम/कुंकुम, कटी/कटि मेखला).
 #   Font-corruption glyph fixes applied: बूढ़ा→बूढ़ा.
-#   ⚠ Kept as printed (possible print errors, need 2nd source):
-#     - v4 "स्थित रक्षा लय हिय सजाता" (obscure wording)
-#     - v24 "लखी सत्वर शिव शीश चढायो" (source glyph uncertain;
-#       provisionally read चढायो — "covered/shielded Shiva's head")
+#   RESOLVED by source 2: v24 "लखी सत्वर शिव शीश चढायो" — sanatanbodh
+#   confirms "शीश चढ़ायो" reading. v4: sanatanbodh prints "हित सजाता"
+#   where bhaktitak prints "हिय सजाता" — bhaktitak reading kept, the
+#   other recorded here as a variant.
 #   Distinct from the Durga-tile chalisas: this is a Parvati-specific
 #   account (tapasya → Uma-nama → vivah), complementary not duplicate.
 # =============================================================

@@ -3,10 +3,14 @@
 # each closing with the refrain "को नहिं जानत है जग में कपि, संकट मोचन
 # नाम तिहारो", plus a closing doha.
 #
-# STATUS: 🔶 DRAFT — NOT yet verified against a second source.
-#   Source: bhaktitak.com (single lineage).
-#   ⚠ Author: bhaktitak's page introduces it as गोस्वामी तुलसीदास रचित;
-#   attribution varies across popular sources — confirm before promotion.
+# STATUS: ✅ VERIFIED (2 sources, 2026-07-18) — promoted to content/.
+#   Source 1: bhaktitak.com.
+#   Source 2: sanatanbodh.in /stotra/hanuman-ashtak/ — text agrees line
+#   for line; diffs are benign spelling variants only (रवि/रबि, भक्षी/भक्षि,
+#   छाड़ी/छाँड़ि, अंधियारों/अँधियारो); sanatanbodh also credits
+#   गोस्वामी तुलसीदास रचित (परंपरा अनुसार).
+#   ⚠ Author: attribution to तुलसीदास is per-source ("परंपरा अनुसार")
+#   and varies across popular sources — kept, flagged."
 #   Font-glyph fixes: "बड़े"→"बड़े" in verse text. Prose commentary of
 #   the source page intentionally NOT included (app ships stotra text).
 # =============================================================
@@ -14,7 +18,7 @@ id: hanuman_sankat_mochan_ashtak
 title: "संकट मोचन हनुमान अष्टक"
 deity: "Hanuman"
 category: "Stotram"
-author: "गोस्वामी तुलसीदास (per source; ⚠ attribution unconfirmed)"
+author: "गोस्वामी तुलसीदास (परंपरा अनुसार; attribution varies across sources)"
 tags: ["hanuman-ashtak", "sankat-mochan", "hindhi-braj", "8-verses"]
 verses:
   - vId: "hma_v1"

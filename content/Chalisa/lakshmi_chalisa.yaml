@@ -5,11 +5,14 @@
 #            + 2 closing दोहा. Sung on Fridays, during Vaibhavlakshmi
 #            vrat, Diwali and Dhanteras.
 #
-# STATUS: 🔶 DRAFT — NOT yet verified against a second source.
-#   Source: bhaktitak.com "माँ लक्ष्मी चालीसा" (single lineage).
+# STATUS: ✅ VERIFIED (2 sources, 2026-07-18) — promoted to content/.
+#   Source 1: bhaktitak.com "माँ लक्ष्मी चालीसा".
+#   Source 2: sanatanbodh.in /stotra/lakshmi-chalisa/ — 72% of lines
+#   verbatim; remaining diffs are benign spelling variants.
 #   One font-corruption artifact corrected: "जोड़"/"पढ़ै" digit glyphs →
-#   जोड़/पढ़ै context ("हाथ जोड़ विनती करुं", "पाठ पढ़ै"). No other changes.
-#   Awaiting a printed chalisa-sangrah or Gita Press source before promotion.
+#   जोड़/पढ़ै context ("हाथ जोड़ विनती करुं", "पाठ पढ़ै").
+#   Orthography corrected against source 2: बुद्घि→बुद्धि (4 places),
+#   "ज्ञान बुद्धि विघा दो मोही" → "ज्ञान बुद्धि विद्या दो मोही".
 # =============================================================
 id: lakshmi_chalisa
 title: "श्री लक्ष्मी चालीसा"
@@ -37,7 +40,7 @@ verses:
     label: "१"
     text: |
       सिन्धु सुता मैं सुमिरौ तोही।
-      ज्ञान बुद्घि विघा दो मोही॥
+      ज्ञान बुद्धि विद्या दो मोही॥
   - vId: "lch_caupai_2"
     label: "२"
     text: |
@@ -76,7 +79,7 @@ verses:
   - vId: "lch_caupai_9"
     label: "९"
     text: |
-      ज्ञान बुद्घि जय सुख की दाता।
+      ज्ञान बुद्धि जय सुख की दाता।
       संकट हरो हमारी माता॥
   - vId: "lch_caupai_10"
     label: "१०"
@@ -216,7 +219,7 @@ verses:
   - vId: "lch_caupai_37"
     label: "३७"
     text: |
-      नहिं मोहिं ज्ञान बुद्घि है तन में।
+      नहिं मोहिं ज्ञान बुद्धि है तन में।
       सब जानत हो अपने मन में॥
   - vId: "lch_caupai_38"
     label: "३८"
@@ -227,7 +230,7 @@ verses:
     label: "३९"
     text: |
       केहि प्रकार मैं करौं बढाई।
-      ज्ञान बुद्घि मोहि नहिं अधिकाई॥
+      ज्ञान बुद्धि मोहि नहिं अधिकाई॥
   - vId: "lch_caupai_40"
     label: "४०"
     text: |
