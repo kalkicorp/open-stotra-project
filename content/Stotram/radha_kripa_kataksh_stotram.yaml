@@ -3,11 +3,21 @@
 # From ऊर्ध्वाम्नाय तंत्र (Śiva–Pārvati saṃvāda); Śiva praises Rādhā and
 # asks when she will glance at him with grace (कृपाकटाक्ष).
 #
-# STATUS: 🔶 DRAFT — NOT yet verified against a second source.
-#   Source: bhaktitak.com (single lineage).
-#   Source page's soft hyphens (–) inside compounds normalized to
-#   non-breaking spacing (cosmetic only). "करिष्यसीह" is the source's
-#   printing of भवभावी sandhi "करिष्यसि"; kept as printed.
+# STATUS: ✅ VERIFIED (2026-07-18) — दो स्वतंत्र स्रोत:
+#   1. bhaktitak.com (मूल lineage; soft hyphens (–) compounds के अंदर
+#      non-breaking spacing में normalize किए गए — केवल सौंदर्य)।
+#   2. "Sri Radha Kripa Kataksha Stava Raj" (ISKCON, Kusakratha dasa;
+#      archive.org: sri-radha-kripa-kataksha-stava-raj) — romanized पाठ;
+#      consonant-skeleton comparator से 44/52 रेखाएँ (84%); शेष 8 में
+#      स्रोत की ही OCR/लेखन-त्रुटियाँ ("drganta", "harmsa-varmSa",
+#      "santatarh") अथवा दो benign विषमपाठ अभिलिखित।
+#   3. (सहायक) श्री राधा कृपा कटाक्ष स्तवराजम्, विश्वनाथ चक्रवर्ती
+#      "सारार्थदर्शिनी" टीका-पाठ, कृष्णदास बाबा, मथुरा 1967 (eGangotri
+#      scan; archive.org: vubi_shri-radha-kripa-kataksha-stavraj-...) —
+#      श्लोक देवनागरी में उद्धृत; "कदा करिष्यसीह मां कृपाकटाक्षभाजनम्"
+#      यहाँ दृष्टि-सत्यापित।
+#   विषमपाठ: व.3 प्रतीत/प्रतीति; व.7 मोहिनाश्रिते/मोहननाश्रिते।
+#   "करिष्यसीह" स्रोतों का संध-पाठ है; यथा-मुद्रण रखा गया।
 # =============================================================
 id: radha_kripa_kataksh_stotram
 title: "श्री राधा कृपा कटाक्ष स्तोत्र"

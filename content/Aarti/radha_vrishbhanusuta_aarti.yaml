@@ -3,11 +3,15 @@
 # Sung on Radhashtami, Janmashtami, Sharad Purnima, Kartik, and daily at
 # Vrindavan/Barsana temples.
 #
-# STATUS: 🔶 DRAFT — NOT yet verified against a second source.
-#   Source: bhaktitak.com "आरती श्री वृषभानुसुता की" (single lineage).
+# STATUS: ✅ VERIFIED (2026-07-18) — दो स्वतंत्र स्रोत:
+#   1. bhaktitak.com "आरती श्री वृषभानुसुता की" (मूल lineage)।
+#   2. आरती संग्रह (archive.org: 0153-aarti-sangrah_202210, पृ. ४१) —
+#      line comparator 20/23 (86%); शेष 3 benign (मंजुल/मंजु, छवि/छबि,
+#      जगजननि/जगज्जननि)।
 #   Refrain repetitions preserved as sung.
-#   ⚠ Stanza 2 prints "मुनि मन मोहन मोहन मोहनि" — the doubled "मोहन मोहन"
-#   may be a source typo; kept as printed pending a second source.
+#   ✓ Stanza 3 "मुनि मन मोहन मोहन मोहनि" — द्विगुणित "मोहन मोहन" दोनों
+#   स्रोतों में मुद्रित; earlier का संशय अस्वीकृत, पाठ यथावत्।
+#   विषमपाठ अभिलिखित: मंजुल/मंजु, छवि/छबि, सत/सत-मुनि जनकी।
 # =============================================================
 id: radha_vrishbhanusuta_aarti
 title: "आरती श्री वृषभानुसुता की"
