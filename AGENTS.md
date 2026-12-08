@@ -59,10 +59,7 @@ docs/          <- GitHub Pages site for the Manas app (not content)
    benchmark: the Hanuman Chalisa (43 verses) is a good target length for a typical work.
    Longer liturgies (e.g. Aditya Hridayam, Kavachams, long stotrams) ship as excerpts of
    the most-read sections, clearly labelled, or as bundles with labelled parts.
-4. **Keep aarti structure intact.** Where an aarti is sung with a repeating refrain
-   (ध्रुव), include every refrain repetition as its own verse entry (own `vId`, `label: "ध्रुव"`) —
-   never collapse or omit them. When a canonical source page is given by the product owner,
-   adopt its text and structure and record corroborating variants as comments.
+4. **Keep aarti structure intact.** See the Aarti rules below.
 5. **Hindi translations (`trans_hi`).** Optional in every category, but when a `verses[].trans_hi`
    field is present it must be an accurate, non-empty Hindi translation — verified like the
    verse text itself. Hindi only; no other translation languages. Omit the key entirely rather
@@ -70,6 +67,20 @@ docs/          <- GitHub Pages site for the Manas app (not content)
    translations for the **Veda, Suktam, Kavacham and Stotram** categories — treat those as a
    curation priority, not a validator-enforced rule. Keep translations faithful and readable:
    prose Hindi, not literal word-gloss.
+
+### Aarti rules (apply to every `category: "Aarti"` file)
+
+1. **Never omit or collapse the refrain.** Aartis are sung with a repeating refrain (ध्रुव).
+   Include **every refrain repetition** as its own verse entry — its own `vId` (e.g. `jga_r2`,
+   `sda_r3`) and `label: "ध्रुव"` — in sung order. The app renders verses in array order, so the
+   YAML must mirror the sung form exactly.
+2. **Product-owner canonical source wins.** When the product owner supplies a reference page
+   (e.g. livehindustan.com, mahakatha.com), adopt its text, wording and structure verbatim.
+3. **Record variants, not just variants-of-truth.** Aartis are oral; spellings and stanza order
+   differ across printings. Pick one canonical text, note the attested variants of other
+   sources in the file-header comment, and cite all sources (≥3, per rule 1).
+4. **Language is kept as traditionally sung** (हिंदी / मराठी / etc.) — do not transliterate or
+   translate the sung text itself; `trans_hi` (if added) is an extra field, never a replacement.
 
 ## Deity taxonomy conventions
 
