@@ -20,11 +20,13 @@ Status legend:
 | श्री दुर्गा ध्यान श्लोक (सर्वमङ्गल) | Durga | `Durga/sarva_mangala_mangalye.yaml` | ✅ | sa.wikisource श्रीसूक्तम् व.३१; sa.wikisource मार्कण्डेय पुराणम् 91.9; देवीभागवतपुराणम् 8.1 — श्रीसूक्तम् पाठ अपनाया, मार्कण्डेय विषमपाठ अभिलिखित |
 | जय अम्बे गौरी (दुर्गा आरती, 13 चरण + ध्रुव) | Durga | `Durga/durga_jay_ambe_gauri_aarti.yaml` | 🔶 | archive.org durga-maa-ki-aarti (scan); devgolukr/hindi-aarti-sangrah (clean) — एक पंक्ति विषमपाठ अभिलिखित; 3rd source pending |
 | श्री दुर्गा चालीसा (40 चौपाई + दोहा, देवीदास) | Durga | `Durga/durga_chalisa.yaml` | 🔶 | bhaktitak.com (full); atishaytuli07/hanuman-durga-chalisa (matches); printed sangrah pending |
-| कृष्ण मन्त्र (महामन्त्र) | Krishna | `Krishna/krishna_mahamantra.yaml` | ⬜ | — |
-| कृष्ण गायत्री | Krishna | `Krishna/krishna_gayatri.yaml` | ⬜ | wording varies across traditions — verify carefully |
-| सरस्वती नमोस्तुभ्यम् | Saraswati | `Saraswati/saraswati_namosthuthe.yaml` | ⬜ | — |
+| कृष्ण मन्त्र (महामन्त्र / कलिसन्तरण षोडश-नाम) | Krishna | **promoted** → `content/Stotram/krishna_mahamantra.yaml` | ✅ | sa.wikisource कलिसन्तरणोपनिषत् (क्रम-सहित); श्रीभक्तिचन्द्रिका सप्तमः पटलः व.२३–२६; भक्तिवेदान्त पाठ (archive.org) |
+| कृष्ण गायत्री | Krishna | `Krishna/krishna_gayatri.yaml` | ⬜ | wording varies across traditions — wikisource पर "कृष्णाय विद्महे वासुदेवाय धीमहि" नहीं मिला (पद्मpurाण 6.86 केवल बीज 'क्लीं कृष्णाय'); authoritative source pending |
+| श्री सरस्वती वंदना (नमस्तुभ्यं + या कुन्देन्दु + शुक्लां) | Saraswati | `Saraswati/saraswati_vandana.yaml` | 🔶 | या कुन्देन्दु ✅ 3-source (sa.wikisource सरस्वतीस्तोत्राणि; "सरस्वती स्तोत्र एवं पूजा पद्धति" 2009 archive.org; nilkanth01); नमस्तुभ्यं वंदना 1-source; शुक्लां 2-source |
+| ॐ जय सरस्वती माता (सरस्वती आरती, 8 खण्ड + ध्रुव) | Saraswati | `Saraswati/saraswati_aarti.yaml` | 🔶 | bhaktitak.com — 2 more sources pending |
+| श्री सरस्वती चालीसा (39 चौपाई + 4 दोहा) | Saraswati | `Saraswati/saraswati_chalisa.yaml` | 🔶 | bhaktitak.com (full) — 2 more sources pending |
 | ब्रह्म ध्यान | Brahma | `Brahma/brahma_dhyan.yaml` | ⬜ | — |
-| शक्ति वन्दना | Parvati | `Parvati/parvati_shakti_vandana.yaml` | ⬜ | — |
+| शक्ति वन्दना (या देवी सर्वभूतेषु शक्तिरूपेण) | Parvati | `Parvati/parvati_shakti_vandana.yaml` | 🔶 | sa.wikisource चण्डीपाठः व.५-३४ (देवी कवच); मार्कण्डेय पुराणम् अ.८१–८५ (search hit); भगवद्गीता ज्ञानविज्ञानयोग (hit) — file-header update pending |
 | कार्तिकेय गायत्री | Kartikeya | `Kartikeya/kartikeya_gayatri.yaml` | ⬜ | ⚠ wording varies across traditions |
 
 ## Source lookup notes (what works from a terminal)
