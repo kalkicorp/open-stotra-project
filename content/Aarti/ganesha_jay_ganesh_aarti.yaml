@@ -1,14 +1,18 @@
-# जय गणेश आरती (हिंदी) — VERIFIED against 3 sources (2026-12-08):
-#   1. गणेश स्तोत्र रत्नाकर (print, archive.org id 2024_20240920), आरती (१), पृ. २८० — full text; used here as canonical
-#   2. github.com/nilkanth01/aarti-sangrah content.json — "जय गणेश जय गणेश देवा" (संत सूरदास, परंपरेनुसार); refrain + verses agree (stanza order varies)
-#   3. github.com/devgolukr/hindi-aarti-sangrah ganesh-aarti.html — refrain agrees
-# Note: oral aarti — stanza order varies between printings; Ratnakar order adopted.
-# Ratnakar reads "हार चढ़े फूल चढ़े"; the sung version is often "पान चढ़े फूल चढ़े".
-# Added verse 6 "सूर श्याम शरण आए" — verified in two further sources:
-#   4. गणेश पूजन पुस्तिका (archive.org id 2024_20260108, मानव विकास फाउन्डेशन, मुम्बई):
-#      "सूर श्याम शरण आए सफल कीजे सेवा । जय गणेश जय गणेश जय गणेश देवा ॥६॥"
-#   5. nilkanth01/aarti-sangrah — same verse closing the aarti.
-# Longer sung variants exist (e.g. "कपर मसूर सिर लम्ब दंत…"); not yet sourced — do not add from memory.
+# जय गणेश आरती (हिंदी) — canonical text per user (product owner), 2026-12-08.
+# VERIFIED against multiple sources (2026-12-08):
+#   1. livehindustan.com/astrology/god-ganesha/ganesh-ji-ki-aarti — CANONICAL text used here
+#   2. गणेश स्तोत्र रत्नाकर (print, archive.org id 2024_20240920), आरती (१), पृ. २८० — same aarti,
+#      reads "मस्तक सिन्दूर सोहे… मूसे की सवारी"; "कामना को पूरा करो जग बलिहारी"
+#   3. github.com/nilkanth01/aarti-sangrah — "माथे सिंदूर सोहे मूसे की सवारी"; "पान चढ़े…" order
+#   4. github.com/devgolukr/hindi-aarti-sangrah — refrain with identical punctuation
+#   5. गणेश पूजन पुस्तिका, मानव विकास फाउन्डेशन (archive.org id 2024_20260108) — "मस्तक सिंदूर सोहे"
+# Variant notes (oral aarti — all attested above):
+#   - "माथे पर तिलक सोहे" (canonical/LH) vs "मस्तक सिन्दूर सोहे" (Ratnakar)
+#   - "हार चढ़े" (canonical) vs "पान चढ़े" (sung variants)
+#   - "लड्डूवन" (canonical) vs "लडुवन" (Ratnakar)
+#   - "जाऊं बलिहारी" (canonical) vs "जग बलिहारी" (Ratnakar)
+#   - Some printed traditions add "सूर श्याम शरण आए सफल कीजे सेवा / माता जाकी पार्वती पिता महादेवा"
+#     as a closing verse (Ratnakar-family, verified 2026-12-08) — omitted here per canonical choice.
 id: "ganesha_jay_ganesh_aarti_001"
 deity: "Ganesha"
 category: "Aarti"
@@ -17,14 +21,12 @@ author: "परंपरागत (संत परंपरा)"
 tags: ["ganesha aarti", "jay ganesh deva", "ganpati aarti"]
 verses:
   - vId: "jga_v1"
-    text: "जय गणेश जय गणेश जय गणेश देवा।\nमाता जाकी पार्वती पिता महादेवा॥"
+    text: "जय गणेश, जय गणेश, जय गणेश देवा।\nमाता जाकी पार्वती, पिता महादेवा॥"
   - vId: "jga_v2"
-    text: "एकदन्त दयावन्त चार भुजा धारी।\nमस्तक सिन्दूर सोहे मूसे की सवारी॥"
+    text: "एकदन्त, दयावन्त, चार भुजा धारी।\nमाथे पर तिलक सोहे, मूषक की सवारी॥"
   - vId: "jga_v3"
-    text: "अन्धन को आँख देत कोढ़िन को काया।\nबाँझन को पुत्र देत निर्धन को माया॥"
+    text: "अंधन को आँख देत, कोढ़िन को काया।\nबाँझन को पुत्र देत, निर्धन को माया॥"
   - vId: "jga_v4"
-    text: "लडुवन का भोग लगे सन्त करे सेवा।\nहार चढ़े फूल चढ़े और चढ़े मेवा॥"
+    text: "हार चढ़े, फूल चढ़े और चढ़े मेवा।\nलड्डूवन का भोग लगे, संत करें सेवा॥"
   - vId: "jga_v5"
-    text: "दीनन की लाज राख शम्भु-सुत वारी।\nकामना को पूरा करो जग बलिहारी॥"
-  - vId: "jga_v6"
-    text: "सूर श्याम शरण आए सफल कीजे सेवा।\nमाता जाकी पार्वती पिता महादेवा॥"
+    text: "दीनन की लाज रखो, शम्भु सुतवारी।\nकामना को पूरा करो, जाऊं बलिहारी॥"
