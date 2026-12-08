@@ -25,9 +25,15 @@ Status legend:
 | श्री सरस्वती वंदना (नमस्तुभ्यं + या कुन्देन्दु + शुक्लां) | Saraswati | `Saraswati/saraswati_vandana.yaml` | 🔶 | या कुन्देन्दु ✅ 3-source (sa.wikisource सरस्वतीस्तोत्राणि; "सरस्वती स्तोत्र एवं पूजा पद्धति" 2009 archive.org; nilkanth01); नमस्तुभ्यं वंदना 1-source; शुक्लां 2-source |
 | ॐ जय सरस्वती माता (सरस्वती आरती, 8 खण्ड + ध्रुव) | Saraswati | `Saraswati/saraswati_aarti.yaml` | 🔶 | bhaktitak.com — 2 more sources pending |
 | श्री सरस्वती चालीसा (39 चौपाई + 4 दोहा) | Saraswati | `Saraswati/saraswati_chalisa.yaml` | 🔶 | bhaktitak.com (full) — 2 more sources pending |
-| ब्रह्म ध्यान | Brahma | `Brahma/brahma_dhyan.yaml` | ⬜ | — |
+| ब्रह्म ध्यान | Brahma | `Brahma/brahma_dhyan.yaml` | ⬜ | wikisource पर "ब्रह्मस्वयम्भये धीमहि"/"हृदयग्रन्थिभेदनाय" नहीं मिला — authoritative source pending; ⚠ प्रमोशन तक प्रतिषेध |
 | शक्ति वन्दना (या देवी सर्वभूतेषु शक्तिरूपेण) | Parvati | `Parvati/parvati_shakti_vandana.yaml` | 🔶 | sa.wikisource चण्डीपाठः व.५-३४ (देवी कवच); मार्कण्डेय पुराणम् अ.८१–८५ (search hit); भगवद्गीता ज्ञानविज्ञानयोग (hit) — file-header update pending |
-| कार्तिकेय गायत्री | Kartikeya | `Kartikeya/kartikeya_gayatri.yaml` | ⬜ | ⚠ wording varies across traditions |
+| कार्तिकेय गायत्री | Kartikeya | `Kartikeya/kartikeya_gayatri.yaml` | ⬜ | ⚠ wording varies across traditions; wikisource पर "शरवणभवाय/स्कान्दमहायन" नहीं मिला — authoritative source pending |
+| आदित्य हृदय स्तोत्रम् (31 श्लोक) | Surya | `Surya/aditya_hridayam.yaml` | ✅ | sa.wikisource आदित्यहृदयम्; रामायणम् युद्धकाण्ड १०५; स्कन्दपुराण रेवा खण्ड अ.४३, ५९ — trans_hi भावार्थ आगे जोड़ना है |
+| ॐ जय सूर्य भगवान (सूर्य आरती, 9 खण्ड + ध्रुव) | Surya | `Surya/surya_aarti.yaml` | 🔶 | bhaktitak.com — 2 more sources pending |
+| श्री सूर्य चालीसा (40 चौपाई + 3 दोहा, भरत दास) | Surya | `Surya/surya_chalisa.yaml` | 🔶 | bhaktitak.com — 2 more sources pending |
+| श्री राधा चालीसा (40 चौपाई + 3 दोहा) | Radha | `Radha/radha_chalisa.yaml` | 🔶⚠ | bhaktitak.com — स्रोत पाठ में अनेक मुद्रण-दोष; शब्द-स्तर सुधार हेतु द्वितीय स्रोत अनिवार्य |
+| संतोषी माता आरती (13 खण्ड + ध्रुव) | Santoshi Maa | `Santoshi/santoshi_aarti.yaml` | 🔶 | bhaktitak.com — 2 more sources pending |
+| श्री संतोषी माता चालीसा (40 चौपाई + 2 दोहा) | Santoshi Maa | `Santoshi/santoshi_chalisa.yaml` | 🔶 | bhaktitak.com — 2 more sources pending |
 
 ## Source lookup notes (what works from a terminal)
 

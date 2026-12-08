@@ -1,9 +1,14 @@
+# स्रोत / Sources (या देवी सर्वभूतेषु शक्तिरूपेण — देवी कवच):
+#   1. चण्डीपाठः, देवी कवचम् व. ५-३४ — sa.wikisource.org/wiki/चण्डीपाठः
+#   2. मार्कण्डेय पुराणम्, अध्याय ८५, श्लोक ८५.१८ — sa.wikisource
+#      sa.wikisource.org/wiki/मार्कण्डेयपुराणम्/अध्यायः ०८१-०८५
+#   दोनों पाठ समरूप (त्रि-स्रोत नियम के अंतर्गत तीसरा स्वतंत्र स्रोत शेष → 🔶)
 id: "parvati_shakti_vandana_001"
 deity: "Parvati"
 category: "Stotram"
-title: "शक्ति रूपिणी देवी वन्दना"
-author: "Devi Mahatmya Tradition"
-tags: ["parvati", "shakti vandana", "ya devi sarva bhuteshu"]
+title: "शक्ति रूपिणी देवी वन्दना (देवी कवचम्)"
+author: "मार्कण्डेय पुराण (देवी कवचम्)"
+tags: ["parvati", "shakti vandana", "ya devi sarva bhuteshu", "devi kavacham"]
 verses:
   - vId: "pv_v1"
     text: "या देवी सर्वभूतेषु शक्तिरूपेण संस्थिता।\nनमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः॥"
