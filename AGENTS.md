@@ -52,9 +52,11 @@ docs/          <- GitHub Pages site for the Manas app (not content)
 2. **Pick what devotees actually read.** Prefer widely-used devotional content over obscure
    texts. Coverage priority: content that appears in daily nitya-karma, festival calendars,
    and common prayer books. **Every deity tile should aim for category coverage**: at least
-   one stotra/mantra *and* one aarti (the aarti devotees actually sing — e.g. for Ganesha:
-   “जय गणेश देवा” and “जय देव जय देव जय मंगल मूर्ति”), plus a chalisa/stavan/bhajan where the
-   tradition has a widely-known one.
+   one stotra/mantra, one aarti (the aarti devotees actually sing — e.g. for Ganesha:
+   “जय गणेश देवा” and “जय देव जय देव जय मंगल मूर्ति”), **and one chalisa**. Most deities have
+   a widely-known chalisa; source it the same way (≥3 sources) and add it even when other
+   categories already cover the deity. If a deity genuinely has no traditional chalisa, note
+   that explicitly in the deity's section of this file before omitting it.
 3. **Keep works reasonably sized.** A single work should be **no more than ~100 pages**. Reference
    benchmark: the Hanuman Chalisa (43 verses) is a good target length for a typical work.
    Longer liturgies (e.g. Aditya Hridayam, Kavachams, long stotrams) ship as excerpts of
