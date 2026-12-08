@@ -1,0 +1,12 @@
+id: "kartikeya_gayatri_001"
+deity: "Kartikeya"
+category: "Stotram"
+title: "श्री कार्तिकेय गायत्री"
+author: "Vedic Tradition"
+tags: ["kartikeya gayatri", "subrahmanya", "skanda"]
+# ⚠ VERIFY BEFORE PROMOTING TO content/ — gayatri wording varies across
+# traditions (Saravanabhavaya / Saravanabhuta etc.). Confirm against an
+# authoritative source.
+verses:
+  - vId: "ktg_v1"
+    text: "ॐ शरवणभवाय विद्महे स्कान्दमहायन धीमहि।\nतन्नो स्कन्दः प्रचोदयात्॥"

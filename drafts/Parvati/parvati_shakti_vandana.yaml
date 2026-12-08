@@ -1,0 +1,9 @@
+id: "parvati_shakti_vandana_001"
+deity: "Parvati"
+category: "Stotram"
+title: "शक्ति रूपिणी देवी वन्दना"
+author: "Devi Mahatmya Tradition"
+tags: ["parvati", "shakti vandana", "ya devi sarva bhuteshu"]
+verses:
+  - vId: "pv_v1"
+    text: "या देवी सर्वभूतेषु शक्तिरूपेण संस्थिता।\nनमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः॥"

@@ -1,0 +1,9 @@
+id: "krishna_gayatri_001"
+deity: "Krishna"
+category: "Stotram"
+title: "श्री कृष्ण गायत्री"
+author: "Vedic Tradition"
+tags: ["krishna gayatri", "krishna mantra"]
+verses:
+  - vId: "kg_v1"
+    text: "कृष्णाय विद्महे वासुदेवाय धीमहि।\nतन्नो कृष्णः प्रचोदयात्॥"

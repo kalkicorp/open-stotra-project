@@ -1,0 +1,9 @@
+id: "brahma_dhyan_001"
+deity: "Brahma"
+category: "Stotram"
+title: "ब्रह्म ध्यान श्लोकः"
+author: "Traditional"
+tags: ["brahma dhyan", "hridaya granthi bhedanaya"]
+verses:
+  - vId: "bd_v1"
+    text: "हृदयग्रन्थिभेदनाय विद्महे ब्रह्मस्वयम्भये धीमहि।\nतन्नो ब्रह्मा प्रचोदयात्॥"

@@ -1,0 +1,9 @@
+id: "ganesha_vakratunda_001"
+deity: "Ganesha"
+category: "Stotram"
+title: "वक्रतुण्ड मन्त्र"
+author: "Traditional"
+tags: ["vakratunda", "ganesh mantra", "vighnaharta"]
+verses:
+  - vId: "vm_v1"
+    text: "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥"

@@ -1,0 +1,9 @@
+id: "krishna_mahamantra_001"
+deity: "Krishna"
+category: "Stotram"
+title: "श्री कृष्ण महामन्त्र"
+author: "Vedic Tradition"
+tags: ["mahamantra", "hare krishna", "krishna mantra", "maha mantra"]
+verses:
+  - vId: "km_v1"
+    text: "हरे कृष्ण हरे कृष्ण। कृष्ण कृष्ण हरे हरे।।\nहरे राम हरे राम। राम राम हरे हरे।।"
