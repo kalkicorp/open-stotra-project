@@ -46,6 +46,8 @@ Status legend:
 | श्री विष्णु चालीसा | Narayana | 🔶 | bhaktitak.com (single source; v6/v22/v26 flagged) | printed chalisa-sangrah |
 | लिङ्गाष्टकम् | Shiva | ✅ | sa.wikisource + bhaktitak.com + Stotraratnavali (archive.org) | — |
 | श्रीमहालक्ष्मी अष्टकम् | Lakshmi | ✅ | sa.wikisource + bhaktitak.com + Stotraratnavali (archive.org); रत्नावली "नमोऽस्तु ते" variant documented | — |
+| संकट मोचन हनुमान अष्टक | Hanuman | 🔶 | bhaktitak.com (single source; तुलसीदास attribution ⚠ unconfirmed) | 2nd source |
+| श्री राधा कृपा कटाक्ष स्तोत्र | Radha | 🔶 | bhaktitak.com (single source) | 2nd source |
 
 ## Source lookup notes (what works from a terminal)
 
