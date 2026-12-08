@@ -52,7 +52,7 @@ docs/          <- GitHub Pages site for the Manas app (not content)
 2. **Pick what devotees actually read.** Prefer widely-used devotional content over obscure
    texts. Coverage priority: content that appears in daily nitya-karma, festival calendars,
    and common prayer books.
-3. **Keep works short.** A single work should be **no more than ~50 pages**. Reference
+3. **Keep works reasonably sized.** A single work should be **no more than ~100 pages**. Reference
    benchmark: the Hanuman Chalisa (43 verses) is a good target length for a typical work.
    Longer liturgies (e.g. Aditya Hridayam, Kavachams, long stotrams) ship as excerpts of
    the most-read sections, clearly labelled, or as bundles with labelled parts.
