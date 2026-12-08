@@ -11,6 +11,12 @@
 #      basis नहीं। archive.org "hanumat-sahasranama-stotra" वही eGangotri
 #      scan है — स्वतंत्र स्रोत नहीं।)
 #   3. pending — printed sangrah / अन्य स्वतंत्र print चाहिए।
+#      2026-07-18 archive.org पुनः-ऑनलाइन पर खोज (तीन अतिरिक्त scans जाँचे):
+#      • etrf-hanumat-sahasranama-… — खाली (no text layer)।
+#      • kri-299-…-gita-press — वही दूषित eGangotri pamphlet-OCR (उपयोगी नहीं)।
+#      • zfzj-sri-anjaneya-sahasranama-mattu-stotragalu (ಕನ್ನಡ Lipi, Bengaluru) —
+#        वही परंपरा (व.21 यहाँ भी), पर पाठ-विषमपाठ (मारघ्नो/ಮೂರ್ತಿಃ) सह
+#        skeleton-coverage केवल 12% — word-level verification हेतु अप्रयोज्य।
 # =============================================================
 id: hanuman_anjaneya_sahasranama
 title: "श्री आञ्जनेय सहस्रनामस्तोत्रम्"
