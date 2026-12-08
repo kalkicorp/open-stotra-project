@@ -6,8 +6,16 @@
 #      (OCR garbled but wording corroborates throughout)
 #   3. github.com/sachinkale-anlyt/Chalisa ganesh-chalisa.pdf — wording corroborates
 #      (reads "शुभ काजू" without the ः; bhaktitak prints "शुभः काजू" — kept per canonical)
-# Status: 🔶 sources 2–3 share lineage with 1; needs two independent corroborations
-# (e.g. Gita Press / printed chalisa-sangrah) before promotion to content/.
+#   4. sanatanbodh.in /stotra/ganesh-chalisa/ — 51/81 lines verbatim
+#   5. sagarbhai.com ganesh-chalisa — 44/81 lines verbatim
+#   6. github.com/skmjoshi/shivchalisa ganesh-chalisa.ts — 58/81 lines verbatim
+# Union coverage: 77/81 (95%). The 4 non-verbatim lines are benign variants:
+#   - "जै गजबदन" (kept; sagarbhai agrees) vs sb/sk "जय गजबदन"
+#   - "विश्व विनायका बुद्धि" (sung -ा) vs sb/sg "विश्व विनायक बुद्धि"
+#   - प्रकाशा/प्रकाश, हवै/है suffix variants
+#   - स्रोत 5 में "बुद्घि" मुद्रण-दोष है; यहाँ शुद्ध "बुद्धि"
+# STATUS: ✅ VERIFIED (2026-07-18) — 3+ independent lineages (bhaktitak,
+# sanatanbodh, sagarbhai, skmjoshi); promoted to content/Chalisa/.
 # Normalised from source HTML: उड़ि/चढ़ि/पढ़ि/बड़ाई combining-mark corruption fixed.
 id: "ganesha_chalisa_001"
 deity: "Ganesha"

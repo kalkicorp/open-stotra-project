@@ -9,6 +9,14 @@
 #   fix, e.g. "कंज मुख / कर / कंज पद" → "कंज मुख कर कंज पद").
 #   ⚠ व2 "नोमि जनक सुतावरं" and the सोरठा closing "फरकन लगे" are kept
 #   as printed; both need second-source confirmation before promotion.
+#   SEARCHED 2026-07-18, no corroborating source found yet:
+#   github.com/chhandacharan34-glitch/Stotra-Verse.app carries a
+#   shri-ramchandra-kripalu.ts, but it is a DIFFERENT, Sanskritised
+#   5-sloka recension (अनुस्वार-युक्त, "नव नील नीरज", "जनक सुतावरम्") —
+#   corroborates that two lineages exist, not this text. sanatanbodh's
+#   /stotra/shri-ramchandra-kripalu/ matches only 27% of lines (its own
+#   recension difference). A true 2nd source for THIS singing text is
+#   still needed.
 # =============================================================
 id: ram_kripal_bhajuman_aarti
 title: "श्री रामचन्द्र कृपालु भजु मन"

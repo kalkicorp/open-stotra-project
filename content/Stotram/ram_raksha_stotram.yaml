@@ -3,17 +3,23 @@
 # 38 ślokas + ध्यानम् + विनियोगः + colophon. The classic Ram-kavach /
 # protection stotra.
 #
-# STATUS: 🔶 DRAFT — verified against 2 sources; third still needed.
+# STATUS: ✅ VERIFIED (3 sources, 2026-07-18) — promoted to content/Stotram/.
 #   1. sa.wikisource.org — page "श्री रामरक्षा स्तोत्र" (primary; text)
 #   2. bhaktitak.com — "श्री राम रक्षा स्तोत्रम् हिन्दी अर्थ सहित"
+#   3. github.com/chhandacharan34-glitch/Stotra-Verse.app
+#      lib/stotra-data/shri-ram-raksha-stotram.ts — independent print
+#      lineage; agrees with the adopted text nearly verbatim (residual
+#      diffs are spacing plus the source's own typos शृती/काकुत्सः/
+#      प्रबुद्धौ/दाशरथि श्शूरो — adopted text reads correctly).
 #   Wikisource OCR artifacts normalized against bhaktitak/standard text
 #   (spacing & conjuncts only): पातु-lines split (विद्यानिधिःपातु→… पातु),
 #   पापैर्भुक्तिं, सर्वसिद्धयः, प्रातः प्रबुद्धो, संनद्धः, श्रद्धयान्वितः,
 #   दासोऽस्म्यहम् (bhaktitak reading), मामुद्धर, सहस्त्रनामतत्तुल्यं,
 #   विनियोग restored ("स्तोत्रमन्त्रस्य", अनुष्टुप्, श्रीमद्हनुमान् कीलकम्).
 #   व3 reading "सासितूणधनुर्बाणपाणिं" joins the source's "सासीतूण धनुर्—".
-#   ⚠ व14 "वज्रपज्जरनामेदं" kept as wikisource prints — some editions
-#   print "वज्रपञ्जरनामेदं"; confirm at third source.
+#   व14 "वज्रपज्जरनामेदं" kept (wikisource + bhaktitak); source 3 prints
+#   "वज्रपञ्जरनामेदं" — recorded here as the documented variant.
+#   व4 भालं: source 3 prints "फालं (भालं)" — भालं adopted (matches 1–2).
 # =============================================================
 id: ram_raksha_stotram
 title: "श्री रामरक्षा स्तोत्र"
