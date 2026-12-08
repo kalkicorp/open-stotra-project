@@ -17,10 +17,12 @@ Status legend:
 | श्री गणपति नमस्कार | Ganesha | `Ganesha/ganesha_ganapati_namaskara.yaml` | ✅ | Ratnakar (text + its own Hindi trans_hi); livehindustan.com (व.२–३); sa.wikisource ब्रह्मवैवर्तपुराण गणपतिखण्ड ४४ |
 | श्री गणेश चालीसा (38 चौपाई + 3 दोहा) | Ganesha | `Ganesha/ganesh_chalisa.yaml` | 🔶 | bhaktitak.com (clean, canonical); archive.org print scan (same lineage); GitHub PDF corroboration — needs 2 independent sources before promotion |
 | सुखकर्ता दुःखहर्ता (आरती, जय देव जय देव जय मंगलमूर्ती) | Ganesha | **promoted** → `content/Aarti/ganesha_sukhkarta_aarti.yaml` | ✅ | गणेश स्तोत्र रत्नाकर आरती(५) पृ.२८४ (archive.org); निवडक गणपती आरती (archive.org 20240909); nilkanth01/aarti-sangrah |
+| श्री दुर्गा ध्यान श्लोक (सर्वमङ्गल) | Durga | `Durga/sarva_mangala_mangalye.yaml` | ✅ | sa.wikisource श्रीसूक्तम् व.३१; sa.wikisource मार्कण्डेय पुराणम् 91.9; देवीभागवतपुराणम् 8.1 — श्रीसूक्तम् पाठ अपनाया, मार्कण्डेय विषमपाठ अभिलिखित |
+| जय अम्बे गौरी (दुर्गा आरती, 13 चरण + ध्रुव) | Durga | `Durga/durga_jay_ambe_gauri_aarti.yaml` | 🔶 | archive.org durga-maa-ki-aarti (scan); devgolukr/hindi-aarti-sangrah (clean) — एक पंक्ति विषमपाठ अभिलिखित; 3rd source pending |
+| श्री दुर्गा चालीसा (40 चौपाई + दोहा, देवीदास) | Durga | `Durga/durga_chalisa.yaml` | 🔶 | bhaktitak.com (full); atishaytuli07/hanuman-durga-chalisa (matches); printed sangrah pending |
 | कृष्ण मन्त्र (महामन्त्र) | Krishna | `Krishna/krishna_mahamantra.yaml` | ⬜ | — |
 | कृष्ण गायत्री | Krishna | `Krishna/krishna_gayatri.yaml` | ⬜ | wording varies across traditions — verify carefully |
 | सरस्वती नमोस्तुभ्यम् | Saraswati | `Saraswati/saraswati_namosthuthe.yaml` | ⬜ | — |
-| सर्वमङ्गलम् ध्यान | Durga | `Durga/sarva_mangala_mangalye.yaml` | ⬜ | — |
 | ब्रह्म ध्यान | Brahma | `Brahma/brahma_dhyan.yaml` | ⬜ | — |
 | शक्ति वन्दना | Parvati | `Parvati/parvati_shakti_vandana.yaml` | ⬜ | — |
 | कार्तिकेय गायत्री | Kartikeya | `Kartikeya/kartikeya_gayatri.yaml` | ⬜ | ⚠ wording varies across traditions |
