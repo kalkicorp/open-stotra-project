@@ -54,7 +54,7 @@ verses:
 | `verses[].vId`   | yes      | **Immutable per verse.** Never regenerate or reuse it when correcting a verse's text — consuming apps key bookmarks off `vId`, not position, so changing it silently breaks a reader's saved place.                         |
 | `verses[].label` | no       | Optional caption shown above the verse (e.g. `"दोहा"`, `"चौपाई"`, or an English equivalent like `"Doha"` — script-agnostic, no separate English/Devanagari fields). Omit the key entirely when it doesn't apply to a verse. |
 | `verses[].text`  | yes      | Verse text. Use `\n` for an internal line break within one verse.                                                                                                                                                           |
-| `verses[].trans_hi` | yes*   | Hindi translation of the verse. **Required** for all new content in the Veda, Suktam, Kavacham and Stotram categories (legacy content is exempt for now). One per verse; Hindi only — no other translation languages. |
+| `verses[].trans_hi` | no     | Hindi translation of the verse. Optional in every category, but when present it must be accurate and non-empty (omit the key entirely otherwise). Hindi only — no other translation languages. The project itself commits to providing translations for the Veda, Suktam, Kavacham and Stotram categories. |
 
 ### Bundle directory (multi-file single work)
 A directory is a bundle when it contains a `_meta.yaml`:

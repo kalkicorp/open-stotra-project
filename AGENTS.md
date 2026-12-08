@@ -56,11 +56,13 @@ docs/          <- GitHub Pages site for the Manas app (not content)
    benchmark: the Hanuman Chalisa (43 verses) is a good target length for a typical work.
    Longer liturgies (e.g. Aditya Hridayam, Kavachams, long stotrams) ship as excerpts of
    the most-read sections, clearly labelled, or as bundles with labelled parts.
-4. **Hindi translations (`trans_hi`).** Every verse of content in the **Veda, Suktam,
-   Kavacham and Stotram** categories must carry a `verses[].trans_hi` field — a Hindi
-   translation of that verse. Hindi only; no other translation languages. Legacy content is
-   grandfathered, but new content is not (the validator enforces this for anything under
-   `drafts/`). Keep translations faithful and readable — prose Hindi, not literal word-gloss.
+4. **Hindi translations (`trans_hi`).** Optional in every category, but when a `verses[].trans_hi`
+   field is present it must be an accurate, non-empty Hindi translation — verified like the
+   verse text itself. Hindi only; no other translation languages. Omit the key entirely rather
+   than leaving it empty or guessing. The project (backend side) commits to providing
+   translations for the **Veda, Suktam, Kavacham and Stotram** categories — treat those as a
+   curation priority, not a validator-enforced rule. Keep translations faithful and readable:
+   prose Hindi, not literal word-gloss.
 
 ## Deity taxonomy conventions
 
