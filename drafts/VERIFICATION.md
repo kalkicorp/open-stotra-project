@@ -11,10 +11,10 @@ Status legend:
 
 | Work | Deity | File | Status | Sources |
 |---|---|---|---|---|
-| वक्रतुण्ड मन्त्र (Vakra Tunda Mantra) | Ganesha | `Ganesha/vakratunda_mahakaya.yaml` | ✅ | Stotra Ratnavali (archive.org); Śāradā Pīṭha Śṛṅgerī Gaṇeśa Pūjā Vidhi (archive.org); sa.wikisource प्रात:स्मरणम् |
-| गणेश गायत्री | Ganesha | `Ganesha/ganesha_gayatri.yaml` | ✅ | sa.wikisource गणपत्यथर्वशीर्षोपनिषत् व.८; sa.wikisource गणपत्यथर्वशीर्षम् व.८; गणेश स्तोत्र रत्नाकर (archive.org, citing गपअशृ८) |
-| जय गणेश जय गणेश देवा (आरती) | Ganesha | `Ganesha/jay_ganesh_deva_aarti.yaml` | ✅ | गणेश स्तोत्र रत्नाकर आरती(१) पृ.२८० (archive.org); nilkanth01/aarti-sangrah; devgolukr/hindi-aarti-sangrah |
-| सुखकर्ता दुःखहर्ता (आरती, जय देव जय देव जय मंगलमूर्ती) | Ganesha | `Ganesha/sukhkarta_dukhharta_aarti.yaml` | ✅ | गणेश स्तोत्र रत्नाकर आरती(५) पृ.२८४ (archive.org); निवडक गणपती आरती (archive.org 20240909); nilkanth01/aarti-sangrah |
+| वक्रतुण्ड मन्त्र (Vakra Tunda Mantra) | Ganesha | **promoted** → `content/Stotram/ganesha_vakratunda.yaml` | ✅ | Stotra Ratnavali (archive.org); Śāradā Pīṭha Śṛṅgerī Gaṇeśa Pūjā Vidhi (archive.org); sa.wikisource प्रात:स्मरणम् |
+| गणेश गायत्री | Ganesha | **promoted** → `content/Stotram/ganesha_gayatri.yaml` | ✅ | sa.wikisource गणपत्यथर्वशीर्षोपनिषत् व.८; sa.wikisource गणपत्यथर्वशीर्षम् व.८; गणेश स्तोत्र रत्नाकर (archive.org, citing गपअशृ८) |
+| जय गणेश जय गणेश देवा (आरती) | Ganesha | **promoted** → `content/Aarti/ganesha_jay_ganesh_aarti.yaml` | ✅ | गणेश स्तोत्र रत्नाकर आरती(१) पृ.२८० (archive.org); nilkanth01/aarti-sangrah; devgolukr/hindi-aarti-sangrah |
+| सुखकर्ता दुःखहर्ता (आरती, जय देव जय देव जय मंगलमूर्ती) | Ganesha | **promoted** → `content/Aarti/ganesha_sukhkarta_aarti.yaml` | ✅ | गणेश स्तोत्र रत्नाकर आरती(५) पृ.२८४ (archive.org); निवडक गणपती आरती (archive.org 20240909); nilkanth01/aarti-sangrah |
 | कृष्ण मन्त्र (महामन्त्र) | Krishna | `Krishna/krishna_mahamantra.yaml` | ⬜ | — |
 | कृष्ण गायत्री | Krishna | `Krishna/krishna_gayatri.yaml` | ⬜ | wording varies across traditions — verify carefully |
 | सरस्वती नमोस्तुभ्यम् | Saraswati | `Saraswati/saraswati_namosthuthe.yaml` | ⬜ | — |
