@@ -1,0 +1,19 @@
+# Ganesha Gayatri — from Ganpaty Atharvashirsha Upanishad, verse 8.
+# VERIFIED against 3 sources (2026-12-08):
+#   1. sa.wikisource.org — गणपत्यथर्वशीर्षोपनिषत्, व. ८: "एकदन्ताय विद्महे वक्रतुण्डाय धीमहि । तन्नो दन्तिः प्रचोदयात् ॥"
+#   2. sa.wikisource.org — गणपत्यथर्वशीर्षम् (separate edition), व. ८ (॥ गणेश गायात्री ॥): identical text
+#   3. archive.org — गणेश स्तोत्र रत्नाकर (2024 ed.): "एकदन्ताय विद्महे वक्रतुण्डाय धीमहि। तन्नो दन्ती प्रचोदयात्॥" (cites गणपत्यथर्वशीर्ष ८)
+# Note: sources read दन्तिः / दन्ती (OCR); दन्तिः follows the Upanishadic text.
+id: ganesha_gayatri
+deity: Ganesha
+category: Stotram
+title: "गणेश गायत्री"
+author: "गणपत्यथर्वशीर्ष उपनिषत्"
+tags:
+  - ganesha
+  - gayatri
+  - nitya-karma
+verses:
+  - vId: gg_v1
+    text: "एकदन्ताय विद्महे वक्रतुण्डाय धीमहि।\nतन्नो दन्तिः प्रचोदयात्॥"
+    trans_hi: "हम एकदन्त का जप करते हैं, वक्रतुण्ड का ध्यान करते हैं; वह हमें दन्ती (गणेश) से प्रेरणा दे।"

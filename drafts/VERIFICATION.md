@@ -1,0 +1,32 @@
+# Verification tracker
+
+Per AGENTS.md, every work in `drafts/` must be verified against **three independent
+authoritative sources** before promotion to `content/`. Each verse's sources are also
+recorded as a comment at the top of its draft file.
+
+Status legend:
+- ✅ **3-source verified** — three sources agree; ready for promotion once CI passes
+- 🔶 **1–2 sources** — partially verified, needs more sources
+- ⬜ **unverified** — drafted from contributor knowledge, not yet checked anywhere
+
+| Work | Deity | File | Status | Sources |
+|---|---|---|---|---|
+| वक्रतुण्ड मन्त्र (Vakra Tunda Mantra) | Ganesha | `Ganesha/vakratunda_mahakaya.yaml` | ✅ | Stotra Ratnavali (archive.org); Śāradā Pīṭha Śṛṅgerī Gaṇeśa Pūjā Vidhi (archive.org); sa.wikisource प्रात:स्मरणम् |
+| गणेश गायत्री | Ganesha | `Ganesha/ganesha_gayatri.yaml` | ✅ | sa.wikisource गणपत्यथर्वशीर्षोपनिषत् व.८; sa.wikisource गणपत्यथर्वशीर्षम् व.८; गणेश स्तोत्र रत्नाकर (archive.org, citing गपअशृ८) |
+| कृष्ण मन्त्र (महामन्त्र) | Krishna | `Krishna/krishna_mahamantra.yaml` | ⬜ | — |
+| कृष्ण गायत्री | Krishna | `Krishna/krishna_gayatri.yaml` | ⬜ | wording varies across traditions — verify carefully |
+| सरस्वती नमोस्तुभ्यम् | Saraswati | `Saraswati/saraswati_namosthuthe.yaml` | ⬜ | — |
+| सर्वमङ्गलम् ध्यान | Durga | `Durga/sarva_mangala_mangalye.yaml` | ⬜ | — |
+| ब्रह्म ध्यान | Brahma | `Brahma/brahma_dhyan.yaml` | ⬜ | — |
+| शक्ति वन्दना | Parvati | `Parvati/parvati_shakti_vandana.yaml` | ⬜ | — |
+| कार्तिकेय गायत्री | Kartikeya | `Kartikeya/kartikeya_gayatri.yaml` | ⬜ | ⚠ wording varies across traditions |
+
+## Source lookup notes (what works from a terminal)
+
+- **archive.org** — full scanned books with downloadable Devanagari text
+  (`https://archive.org/metadata/<id>/files` → `*_djvu.txt`). OCR is imperfect; treat as
+  corroboration, not the sole authority.
+- **sa.wikisource.org / hi.wikisource.org** — MediaWiki API works:
+  `action=query&list=search` + `action=parse&page=…&prop=wikitext`.
+- Blocked from terminal: sanskritdocuments.org, wisdomlib.org, stotrastotram*.com,
+  duckduckgo/bing search pages. Gita Press texts require manual check.
