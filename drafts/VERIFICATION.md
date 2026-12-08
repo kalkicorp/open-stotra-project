@@ -49,6 +49,8 @@ Status legend:
 | संकट मोचन हनुमान अष्टक | Hanuman | 🔶 | bhaktitak.com (single source; तुलसीदास attribution ⚠ unconfirmed) | 2nd source |
 | श्री राधा कृपा कटाक्ष स्तोत्र | Radha | 🔶 | bhaktitak.com (single source) | 2nd source |
 | श्री रामरक्षा स्तोत्र | Rama | 🔶 | sa.wikisource + bhaktitak (2 sources; व14 वज्रपज्जर ⚠) | 3rd source |
+| श्री आञ्जनेय सहस्रनामस्तोत्रम् (हनुमत् सहस्रनाम, 128 श्लोक) | Hanuman | `Hanuman/hanuman_anjaneya_sahasranama.yaml` | 🔶 | sa.wikisource श्री आञ्जनेय सहस्रनामस्तोत्रम् (primary); Gita Press KRI-299 print (eGangotri scan — OCR दूषित, fuzzy-confirmed) — 3rd source pending; note: archive.org "hanumat-sahasranama-stotra" = same eGangotri scan (not independent) |
+| श्री सुब्रह्मण्य (षण्मुख) सहस्रनाम स्तोत्रम् (स्कन्दपुराण) | Kartikeya | `Kartikeya/kartikeya_sahasranama.yaml` | ⬜ | sa.wikisource only — archive.org पर कोई स्वतंत्र Devanagari स्रोत नहीं; ⚠ प्रमोशन तक प्रतिषेध |
 
 ## Source lookup notes (what works from a terminal)
 
@@ -62,3 +64,43 @@ Status legend:
   Ganpaty Atharvashirsha, Ganesh aartis). Corroboration-grade, not sole authority.
 - Blocked from terminal: sanskritdocuments.org, wisdomlib.org, stotrastotram*.com,
   duckduckgo/bing search pages. Gita Press texts require manual check.
+
+## Deity × category coverage matrix (content/ as of this batch)
+
+Tile rule (AGENTS.md): every deity needs ≥1 Stotram/mantra, ≥1 Aarti, ≥1 Chalisa.
+The repo has additional categories — Bhajan, Katha, Kavacham, Sahasranama, Suktam, Veda —
+which are **opportunistic, not required**; the matrix below is the full picture.
+`(d)` = verified/gapped draft exists in `drafts/`.
+
+| Deity | Aarti | Chalisa | Stotram | Bhajan | Katha | Kavacham | Sahasranama | Suktam | Veda |
+|---|---|---|---|---|---|---|---|---|---|
+| Ganesha | ✅✅ | (d)🔶 | ✅✅✅ | — | — | — | — | — | — |
+| Hanuman | ✅ | ✅ | (d)🔶 | — | ✅ | ✅ | (d)🔶 | — | — |
+| Shiva | ✅ | ✅ | ✅ | — | — | — | — | — | — |
+| Rama | (d)🔶 | ✅ | (d)🔶 | ✅ | — | — | ✅ | — | — |
+| Narayana | ✅ | (d)🔶 | ✅ | — | — | — | (ref)✅ | ✅ | — |
+| Krishna | (d)🔶 | (d)🔶 | ✅ | — | — | — | — | — | — |
+| Lakshmi | ✅ | (d)🔶 | ✅ | — | — | — | — | — | — |
+| Durga | (d)🔶 | (d)🔶 | (d)🔶 | — | — | — | — | — | — |
+| Saraswati | (d)🔶 | (d)🔶 | (d)🔶 | — | — | — | — | — | — |
+| Parvati | (d)🔶 | (d)🔶 | (d)🔶 | — | — | — | — | — | — |
+| Surya | (d)🔶 | (d)🔶 | ✅ | — | — | — | — | — | — |
+| Radha | (d)🔶 | (d)🔶⚠ | (d)🔶 | — | — | — | — | — | — |
+| Santoshi Maa | (d)🔶 | (d)🔶 | — (exception) | — | — | — | — | — | — |
+| Brahma | — (exception) | — | (d)⬜ | — | — | — | — | — | — |
+| Kartikeya | — (exception) | — | (d)⬜ | — | — | — | (d)⬜ | — | — |
+| Ayyappa | — (exception, AGENTS.md) | — | — | — | — | — | — | — | — |
+| Vedas | — | — | — | — | — | — | — | — | ✅ bundle |
+
+### Lalita Sahasranama lead (Durga tile stotra gap)
+
+Promising but **not yet extracted** — revisit:
+- sa.wikisource "श्रीललितासहस्रनामस्तोत्रम् (सौभाग्यभास्करव्याख्यासहितम्)" — root text is
+  clean but interleaved with भाष्य prose; verse markers unreliable beyond ~v262.
+- archive.org prints (all with `_djvu.txt`): `jiXe_lalita-sahasranama-1938-pandurang-javji-mumbai`,
+  `esel-shree-lalita-sahasranama-stotram-balatapa-bhashya-` (1997, 323 KB),
+  `lalita-sahasranama-with-commentary-saubhagya-bhaskara-1927-ved-mandir-nirnay-sagar-press`,
+  `lalita-sahasranama-with-bhaskar-rai-commentary-1925-ananta-sastry` — numbering chains
+  incomplete (best: 415/1000 verse numbers present); usable only as fuzzy corroboration.
+- Next attempt: a clean printed sangrah scan, or extract root text from esel 1997 book
+  section-by-section around known verse anchors.
