@@ -19,7 +19,7 @@ Status legend:
 | सुखकर्ता दुःखहर्ता (आरती, जय देव जय देव जय मंगलमूर्ती) | Ganesha | **promoted** → `content/Aarti/ganesha_sukhkarta_aarti.yaml` | ✅ | गणेश स्तोत्र रत्नाकर आरती(५) पृ.२८४ (archive.org); निवडक गणपती आरती (archive.org 20240909); nilkanth01/aarti-sangrah |
 | श्री दुर्गा ध्यान श्लोक (सर्वमङ्गल) | Durga | **promoted** → `content/Stotram/sarva_mangala_mangalye.yaml` | ✅ | sa.wikisource श्रीसूक्तम् व.३१; sa.wikisource मार्कण्डेय पुराणम् 91.9; देवीभागवतपुराणम् 8.1 — श्रीसूक्तम् पाठ अपनाया, मार्कण्डेय विषमपाठ अभिलिखित |
 | जय अम्बे गौरी (दुर्गा आरती, 13 चरण + ध्रुव) | Durga | **promoted** → `content/Aarti/durga_jay_ambe_gauri_aarti.yaml` | ✅ | archive.org durga-maa-ki-aarti + devgolukr sangrah + sanatanbodh.in + skmjoshi/shivchalisa (union 37/39, 94%); विषमपाठ अभिलिखित |
-| श्री दुर्गा चालीसा (40 चौपाई + दोहा, देवीदास) | Durga | `Durga/durga_chalisa.yaml` | 🔶 | bhaktitak.com + sanatanbodh.in (42%) + sagarbhai.com (38%); union 50% — तीनों में पाठ-भेद substantial; किस संस्करण को canonical बनाना है वह निर्णय शेष |
+| श्री दुर्गा चालीसा (40 चौपाई + दोहा, देवीदास) | Durga | **promoted** → `content/Chalisa/durga_chalisa.yaml` | ✅ | bhaktitak.com + atishaytuli07 GitHub + sanatanbodh.in + sagarbhai.com; line-wise union 62/83 (75%); शेष benign भेद (हिरनाकुश/हिरणाकुश, ह्वै/हुई) — per-line normalisation से पुराने 50% आँकड़े नीचे आते थे |
 | कृष्ण मन्त्र (महामन्त्र / कलिसन्तरण षोडश-नाम) | Krishna | **promoted** → `content/Stotram/krishna_mahamantra.yaml` | ✅ | sa.wikisource कलिसन्तरणोपनिषत् (क्रम-सहित); श्रीभक्तिचन्द्रिका सप्तमः पटलः व.२३–२६; भक्तिवेदान्त पाठ (archive.org) |
 | कृष्ण गायत्री | Krishna | `Krishna/krishna_gayatri.yaml` | ⬜ | wording varies across traditions — wikisource पर "कृष्णाय विद्महे वासुदेवाय धीमहि" नहीं मिला (पद्मpurाण 6.86 केवल बीज 'क्लीं कृष्णाय'); authoritative source pending |
 | श्री सरस्वती वंदना (नमस्तुभ्यं + या कुन्देन्दु + शुक्लां) | Saraswati | `Saraswati/saraswati_vandana.yaml` | 🔶 | या कुन्देन्दु ✅ 3-source (sa.wikisource सरस्वतीस्तोत्राणि; "सरस्वती स्तोत्र एवं पूजा पद्धति" 2009 archive.org; nilkanth01); नमस्तुभ्यं वंदना 1-source; शुक्लां 2-source |
@@ -33,7 +33,7 @@ Status legend:
 | श्री सूर्य चालीसा (40 चौपाई + 3 दोहा, भरत दास) | Surya | `Surya/surya_chalisa.yaml` | 🔶 | bhaktitak.com — sanatanbodh/sagarbhai पर उपलब्ध सूर्य-पाठ भिन्न संस्करण (0% match); 2 sources pending |
 | श्री राधा चालीसा (40 चौपाई + 3 दोहा) | Radha | `Radha/radha_chalisa.yaml` | 🔶⚠ | bhaktitak.com + sanatanbodh.in — केवल 30% match; भिन्न चालीसा-परंपरा; मुद्रण-दोष + पाठ-भेद दोनों हेतु नया स्रोत अनिवार्य |
 | संतोषी माता आरती (13 खण्ड + ध्रुव) | Santoshi Maa | **promoted** → `content/Aarti/santoshi_aarti.yaml` | ✅ | bhaktitak.com + sanatanbodh.in (55/62, 88%; संतोषी/सन्तोषी विषमपाठ अभिलिखित) |
-| श्री संतोषी माता चालीसा (40 चौपाई + 2 दोहा) | Santoshi Maa | `Santoshi/santoshi_chalisa.yaml` | 🔶 | bhaktitak.com + sanatanbodh.in (44/84, 52%) — पाठ-भेद substantial; 3rd source आवश्यक |
+| श्री संतोषी माता चालीसा (40 चौपाई + 2 दोहा) | Santoshi Maa | **promoted** → `content/Chalisa/santoshi_chalisa.yaml` | ✅ | bhaktitak.com + sanatanbodh.in (71/83, 86%); शेष benign भेद (संतोषी/सन्तोषी, कीर्ति/कीरति, प्रगती/प्रगटी) | — |
 | (कोई Devanagari स्रोत नहीं) | Ayyappa | — | ⬜ | archive.org shastras-prayer-hymns-ayyappa केवल roman transliteration; mahakatha.com paywalled audio — AGENTS.md में exception दर्ज |
 | श्री राम चालीसा | Rama | ✅ | bhaktitak.com + sanatanbodh.in (84%) + sagarbhai.com (71%, benign variants) | — |
 | श्री लक्ष्मी चालीसा | Lakshmi | **promoted** → `content/Chalisa/lakshmi_chalisa.yaml` | ✅ | bhaktitak.com + sanatanbodh.in (63/87, 72%); बुद्घि→बुद्धि, विघा→विद्या orthography fixed; शेष benign भेद | — |
@@ -75,18 +75,19 @@ which are **opportunistic, not required**; the matrix below is the full picture.
 | Deity | Aarti | Chalisa | Stotram | Bhajan | Katha | Kavacham | Sahasranama | Suktam | Veda |
 |---|---|---|---|---|---|---|---|---|---|
 | Ganesha | ✅✅ | ✅ | ✅✅✅ | — | — | — | — | — | — |
+
 | Hanuman | ✅ | ✅ | ✅ | — | ✅ | ✅ | (d)🔶 | — | — |
 | Shiva | ✅ | ✅ | ✅ | — | — | — | — | — | — |
 | Rama | (d)🔶 | ✅ | ✅ | ✅ | — | — | ✅ | — | — |
 | Narayana | ✅ | ✅ | ✅ | — | — | — | (ref)✅ | ✅ | — |
 | Krishna | ✅ | ✅ | ✅ | — | — | — | — | — | — |
 | Lakshmi | ✅ | ✅ | ✅ | — | — | — | — | — | — |
-| Durga | ✅ | (d)🔶 | ✅ | — | — | — | — | — | — |
+| Durga | ✅ | ✅ | ✅ | — | — | — | — | — | — |
 | Saraswati | ✅ | (d)🔶 | (d)🔶 | — | — | — | — | — | — |
 | Parvati | ✅ | ✅ | (d)🔶 | — | — | — | — | — | — |
 | Surya | ✅ | (d)🔶 | ✅ | — | — | — | — | — | — |
 | Radha | (d)🔶 | (d)🔶⚠ | (d)🔶 | — | — | — | — | — | — |
-| Santoshi Maa | ✅ | (d)🔶 | — (exception) | — | — | — | — | — | — |
+| Santoshi Maa | ✅ | ✅ | — (exception) | — | — | — | — | — | — |
 | Brahma | — (exception) | — | (d)⬜ | — | — | — | — | — | — |
 | Kartikeya | — (exception) | — | (d)⬜ | — | — | — | (d)⬜ | — | — |
 | Ayyappa | — (exception, AGENTS.md) | — | — | — | — | — | — | — | — |

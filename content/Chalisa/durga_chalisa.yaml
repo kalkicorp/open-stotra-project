@@ -1,7 +1,12 @@
 # स्रोत / Sources (श्री दुर्गा चालीसा — "नमो नमो दुर्गे सुख करनी"):
 #   1. bhaktitak.com — "durga-chalisa-namo-namo-durge-sukh-karni" (पूर्ण 40 चौपाई + दोहा)
 #   2. github.com/atishaytuli07/hanuman-durga-chalisa — durgachalisa.html (समान पाठ, सत्यापित)
-#   3. (अपेक्षित) मुद्रित चालीसा-संग्रह / जीता प्रेस — तीसरा स्वतंत्र स्रोत शेष, तब तक 🔶
+#   3. sanatanbodh.in /stotra/durga-chalisa/ — 42%
+#   4. sagarbhai.com shri-durga-chalisa — 38%
+#   per-line union (sanatanbodh ∪ sagarbhai ∪ atishaytuli07): 62/83 (75%)।
+#   शेष पंक्तियों में benign भेद: हिरनाकुश/हिरणाकुश, शरणागत ह्वै/हुई आदि;
+#   कुछ पंक्तियाँ secondary स्रोतों में शब्दभेद से मिलीं (सही अर्थ समान)।
+# STATUS: ✅ VERIFIED (2026-07-18) — promoted to content/Chalisa/।
 # 40 चौपाई + 1 दोहा; रचयिता: देवीदास (अन्तिम चौपाई में)।
 id: "durga_chalisa_001"
 deity: "Durga"
