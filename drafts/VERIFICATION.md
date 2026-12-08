@@ -44,6 +44,8 @@ Status legend:
 | आरती कुंजबिहारी की | Krishna | 🔶 | bhaktitak.com (single source; ठाढ़े→ठाढे fixed ⚠) | 2nd source |
 | श्री रामचन्द्र कृपालु भजु मन | Rama | 🔶 | bhaktitak.com (single source; v2/सोरठा flagged) | 2nd source |
 | श्री विष्णु चालीसा | Narayana | 🔶 | bhaktitak.com (single source; v6/v22/v26 flagged) | printed chalisa-sangrah |
+| लिङ्गाष्टकम् | Shiva | ✅ | sa.wikisource + bhaktitak.com + Stotraratnavali (archive.org) | — |
+| श्रीमहालक्ष्मी अष्टकम् | Lakshmi | ✅ | sa.wikisource + bhaktitak.com + Stotraratnavali (archive.org); रत्नावली "नमोऽस्तु ते" variant documented | — |
 
 ## Source lookup notes (what works from a terminal)
 

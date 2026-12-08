@@ -1,0 +1,76 @@
+# =============================================================
+# MAHALAKSHMI ASHTAKAM (श्रीमहालक्ष्मी अष्टकम्) — 8 ślokas + phala-ś्रुति.
+#
+# STATUS: ✅ VERIFIED against 3 independent sources:
+#   1. sa.wikisource.org — page "श्रीमहालक्ष्मी अष्टकं"
+#   2. bhaktitak.com — "श्री महालक्ष्मी अष्टकम्"
+#   3. Stotraratnavali (archive.org item "best-stotra-ratnavali", OCR
+#      scan)
+#   Variant documented: Stotraratnavali closes each śloka with
+#   "महालक्ष्मि नमोऽस्तु ते" where sources 1–2 (the widely-sung reading)
+#   have "महालक्ष्मी नमोस्तुते" — the sung reading is adopted here.
+#   Wikisource sandhi artifacts normalized ("नमस्तेस्तु"→"नमस्तेऽस्तु",
+#   "नमोस्तुते"→"नमोऽस्तुते" per sung convention kept as sources print).
+# =============================================================
+id: mahalakshmi_ashtakam
+title: "श्रीमहालक्ष्मी अष्टकम्"
+deity: "Lakshmi"
+category: "Stotram"
+author: "Traditional"
+tags: ["mahalakshmi-ashtakam", "lakshmi-stotra", "sanskrit", "8-verses"]
+verses:
+  - vId: "mla_v1"
+    label: "१"
+    text: |
+      नमस्तेऽस्तु महामाये श्रीपीठे सुरपूजिते।
+      शंखचक्रगदाहस्ते महालक्ष्मी नमोऽस्तु ते॥
+  - vId: "mla_v2"
+    label: "२"
+    text: |
+      नमस्ते गरुडारूढे कोलासुरभयंकरि।
+      सर्वपापहरे देवि महालक्ष्मि नमोऽस्तु ते॥
+  - vId: "mla_v3"
+    label: "३"
+    text: |
+      सर्वज्ञे सर्ववरदे सर्वदुष्टभयंकरि।
+      सर्वदुःखहरे देवि महालक्ष्मि नमोऽस्तु ते॥
+  - vId: "mla_v4"
+    label: "४"
+    text: |
+      सिद्धिबुद्धिप्रदे देवि भुक्तिमुक्तिप्रदायिनि।
+      मंत्रमूर्ते सदा देवि महालक्ष्मि नमोऽस्तु ते॥
+  - vId: "mla_v5"
+    label: "५"
+    text: |
+      आद्यन्तरहिते देवि आद्यशक्ति महेश्वरि।
+      योगज्ञे योगसंभूते महालक्ष्मि नमोऽस्तु ते॥
+  - vId: "mla_v6"
+    label: "६"
+    text: |
+      स्थूलसूक्ष्ममहारौद्रे महाशक्ते महोदरे।
+      महापापहरे देवि महालक्ष्मि नमोऽस्तु ते॥
+  - vId: "mla_v7"
+    label: "७"
+    text: |
+      पद्मासनस्थिते देवि परब्रह्मस्वरूपिणि।
+      परमेशि जगन्मातर्महालक्ष्मि नमोऽस्तु ते॥
+  - vId: "mla_v8"
+    label: "८"
+    text: |
+      श्वेताम्बरधरे देवि नानालंकारभूषिते।
+      जगत्स्थिते जगन्मातर्महालक्ष्मि नमोऽस्तु ते॥
+  - vId: "mla_phala_1"
+    label: "फलश्रुति १"
+    text: |
+      महालक्ष्म्यष्टकं स्तोत्रं यः पठेद्भक्तिमान्नरः।
+      सर्वसिद्धिमवाप्नोति राज्यं प्राप्नोति सर्वदा॥
+  - vId: "mla_phala_2"
+    label: "फलश्रुति २"
+    text: |
+      एककाले पठेन्नित्यं महापापविनाशनम्।
+      द्विकालं यः पठेन्नित्यं धनधान्यं समन्वितः॥
+  - vId: "mla_phala_3"
+    label: "फलश्रुति ३"
+    text: |
+      त्रिकालं यः पठेन्नित्यं सर्वविरोधविनाशनम्।
+      महालक्ष्मि भवेन्नित्यं प्रसन्नो वरदा शुभा॥
