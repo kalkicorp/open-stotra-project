@@ -48,6 +48,7 @@ Status legend:
 | श्रीमहालक्ष्मी अष्टकम् | Lakshmi | ✅ | sa.wikisource + bhaktitak.com + Stotraratnavali (archive.org); रत्नावली "नमोऽस्तु ते" variant documented | — |
 | संकट मोचन हनुमान अष्टक | Hanuman | 🔶 | bhaktitak.com (single source; तुलसीदास attribution ⚠ unconfirmed) | 2nd source |
 | श्री राधा कृपा कटाक्ष स्तोत्र | Radha | 🔶 | bhaktitak.com (single source) | 2nd source |
+| श्री रामरक्षा स्तोत्र | Rama | 🔶 | sa.wikisource + bhaktitak (2 sources; व14 वज्रपज्जर ⚠) | 3rd source |
 
 ## Source lookup notes (what works from a terminal)
 
