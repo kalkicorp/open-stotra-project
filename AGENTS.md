@@ -59,7 +59,11 @@ docs/          <- GitHub Pages site for the Manas app (not content)
    benchmark: the Hanuman Chalisa (43 verses) is a good target length for a typical work.
    Longer liturgies (e.g. Aditya Hridayam, Kavachams, long stotrams) ship as excerpts of
    the most-read sections, clearly labelled, or as bundles with labelled parts.
-4. **Hindi translations (`trans_hi`).** Optional in every category, but when a `verses[].trans_hi`
+4. **Keep aarti structure intact.** Where an aarti is sung with a repeating refrain
+   (ध्रुव), include every refrain repetition as its own verse entry (own `vId`, `label: "ध्रुव"`) —
+   never collapse or omit them. When a canonical source page is given by the product owner,
+   adopt its text and structure and record corroborating variants as comments.
+5. **Hindi translations (`trans_hi`).** Optional in every category, but when a `verses[].trans_hi`
    field is present it must be an accurate, non-empty Hindi translation — verified like the
    verse text itself. Hindi only; no other translation languages. Omit the key entirely rather
    than leaving it empty or guessing. The project (backend side) commits to providing
