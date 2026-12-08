@@ -131,6 +131,7 @@ Ayyappa Kavacham). Omission of a chalisa for this tile is therefore deliberate. 
 writing no verified **Devanagari** text source is reachable from the standard lookup channels
 (archive.org scans are roman transliterations; mahakatha.com audio is paywalled); content
 stays out of `content/` until a Devanagari-attested source is found.
-- **Krishna tile** — mahamantra is live in `content/`; no widely-sung traditional "Krishna
-chalisa" is known — the Radha tile carries the श्री राधा चालीसा. Re-check when sourcing resumes.
+- **Krishna tile** — mahamantra is live in `content/`. A 40-verse श्री कृष्ण चालीसा (सुन्दरदास)
+exists and is drafted (`drafts/Krishna/krishna_chalisa.yaml`, 🔶 single source); the earlier
+note claiming no Krishna chalisa genre exists was wrong — corrected after sourcing.
 - **Saraswati** — श्री सरस्वती चालीसा (modern, widely sung) is drafted; ancient chalisa unknown.
