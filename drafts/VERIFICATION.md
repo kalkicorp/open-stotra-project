@@ -22,21 +22,21 @@ Status legend:
 | श्री दुर्गा चालीसा (40 चौपाई + दोहा, देवीदास) | Durga | **promoted** → `content/Chalisa/durga_chalisa.yaml` | ✅ | bhaktitak.com + atishaytuli07 GitHub + sanatanbodh.in + sagarbhai.com; line-wise union 62/83 (75%); शेष benign भेद (हिरनाकुश/हिरणाकुश, ह्वै/हुई) — per-line normalisation से पुराने 50% आँकड़े नीचे आते थे |
 | कृष्ण मन्त्र (महामन्त्र / कलिसन्तरण षोडश-नाम) | Krishna | **promoted** → `content/Stotram/krishna_mahamantra.yaml` | ✅ | sa.wikisource कलिसन्तरणोपनिषत् (क्रम-सहित); श्रीभक्तिचन्द्रिका सप्तमः पटलः व.२३–२६; भक्तिवेदान्त पाठ (archive.org) |
 | कृष्ण गायत्री | Krishna | `Krishna/krishna_gayatri.yaml` | ⬜ | wording varies across traditions — wikisource पर "कृष्णाय विद्महे वासुदेवाय धीमहि" नहीं मिला (पद्मpurाण 6.86 केवल बीज 'क्लीं कृष्णाय'); authoritative source pending |
-| श्री सरस्वती वंदना (नमस्तुभ्यं + या कुन्देन्दु + शुक्लां) | Saraswati | `Saraswati/saraswati_vandana.yaml` | 🔶 | या कुन्देन्दु ✅ 3-source (sa.wikisource सरस्वतीस्तोत्राणि; "सरस्वती स्तोत्र एवं पूजा पद्धति" 2009 archive.org; nilkanth01); नमस्तुभ्यं वंदना 1-source; शुक्लां 2-source |
+| श्री सरस्वती वंदना (नमस्तुभ्यं + या कुन्देन्दु + शुक्लां) | Saraswati | `Saraswati/saraswati_vandana.yaml` | 🔶 | या कुन्देन्दु ✅ 3-source (sa.wikisource सरस्वतीस्तोत्राणि; "सरस्वती स्तोत्र एवं पूजा पद्धति" 2009 archive.org; nilkanth01); शुक्लां ✅ 3-source (+ bhaktitak 2025/05 सरस्वती-वंदना पृष्ठ); केवल नमस्तुभ्यं वंदना 1-source — 2026-07-18 खोज निष्फल |
 | ॐ जय सरस्वती माता (सरस्वती आरती, 8 खण्ड + ध्रुव) | Saraswati | **promoted** → `content/Aarti/saraswati_aarti.yaml` | ✅ | bhaktitak.com + sanatanbodh.in (38/40, 95%) |
 | श्री सरस्वती चालीसा (39 चौपाई + 4 दोहा) | Saraswati | `Saraswati/saraswati_chalisa.yaml` | 🔶 | bhaktitak.com (full) — sanatanbodh पर यह चालीसा नहीं; 2 sources pending |
 | ब्रह्म ध्यान | Brahma | `Brahma/brahma_dhyan.yaml` | ⬜ | wikisource पर "ब्रह्मस्वयम्भये धीमहि"/"हृदयग्रन्थिभेदनाय" नहीं मिला — authoritative source pending; ⚠ प्रमोशन तक प्रतिषेध |
-| शक्ति वन्दना (या देवी सर्वभूतेषु शक्तिरूपेण) | Parvati | `Parvati/parvati_shakti_vandana.yaml` | 🔶 | sa.wikisource चण्डीपाठः व.५-३४ (देवी कवच); मार्कण्डेय पुराणम् अ.८१–८५ (search hit); भगवद्गीता ज्ञानविज्ञानयोग (hit) — file-header update pending |
+| शक्ति वन्दना (या देवी सर्वभूतेषु शक्तिरूपेण) | Parvati | **promoted** → `content/Stotram/parvati_shakti_vandana.yaml` | ✅ | 2026-07-18 दोनों परंपराएँ पुनः सत्यापित: चण्डीपाठः व.५-३४ और मार्कण्डेय पुराणम् ८५.१८ — यथावत् समरूप (दो स्वतंत्र काव्य-परंपराएँ) |
 | कार्तिकेय गायत्री | Kartikeya | `Kartikeya/kartikeya_gayatri.yaml` | ⬜ | ⚠ wording varies across traditions; wikisource पर "शरवणभवाय/स्कान्दमहायन" नहीं मिला — authoritative source pending |
 | आदित्य हृदय स्तोत्रम् (31 श्लोक) | Surya | `Surya/aditya_hridayam.yaml` | ✅ | sa.wikisource आदित्यहृदयम्; रामायणम् युद्धकाण्ड १०५; स्कन्दपुराण रेवा खण्ड अ.४३, ५९ — trans_hi भावार्थ आगे जोड़ना है |
 | ॐ जय सूर्य भगवान (सूर्य आरती, 9 खण्ड + ध्रुव) | Surya | **promoted** → `content/Aarti/surya_aarti.yaml` | ✅ | bhaktitak.com + sanatanbodh.in (62/63, 98%) |
-| श्री सूर्य चालीसा (40 चौपाई + 3 दोहा, भरत दास) | Surya | `Surya/surya_chalisa.yaml` | 🔶 | bhaktitak.com — sanatanbodh/sagarbhai पर उपलब्ध सूर्य-पाठ भिन्न संस्करण (0% match); 2 sources pending |
-| श्री राधा चालीसा (40 चौपाई + 3 दोहा) | Radha | `Radha/radha_chalisa.yaml` | 🔶⚠ | bhaktitak.com + sanatanbodh.in — केवल 30% match; भिन्न चालीसा-परंपरा; मुद्रण-दोष + पाठ-भेद दोनों हेतु नया स्रोत अनिवार्य |
+| श्री सूर्य चालीसा (40 चौपाई + 3 दोहा, भरत दास) | Surya | `Surya/surya_chalisa.yaml` | 🔶 | bhaktitak.com — sanatanbodh का surya-chalisa पृष्ठ 2026-07-18 per-line comparator से 0/85: वह भिन्न रचना/रचना-टिप्पणी है, समर्थन हेतु अप्रयोज्य; 2 sources pending |
+| श्री राधा चालीसा (40 चौपाई + 3 दोहा) | Radha | `Radha/radha_chalisa.yaml` | 🔶⚠ | bhaktitak.com + sanatanbodh.in — 2026-07-18 per-line पुनर्मापन: 45/83 (54%, पुराना 30% आँकड़ा comparator-कलत्र था); sb पाठ में कथ्य-टिप्पणी अधिक; शेष भेद benign (विहारिणी/विहारिणि, प्रानावौ/प्रणवौं, करुना/करुणा) पर परंपरा-भेद के कारण held |
 | संतोषी माता आरती (13 खण्ड + ध्रुव) | Santoshi Maa | **promoted** → `content/Aarti/santoshi_aarti.yaml` | ✅ | bhaktitak.com + sanatanbodh.in (55/62, 88%; संतोषी/सन्तोषी विषमपाठ अभिलिखित) |
-| श्री संतोषी माता चालीसा (40 चौपाई + 2 दोहा) | Santoshi Maa | **promoted** → `content/Chalisa/santoshi_chalisa.yaml` | ✅ | bhaktitak.com + sanatanbodh.in (71/83, 86%); शेष benign भेद (संतोषी/सन्तोषी, कीर्ति/कीरति, प्रगती/प्रगटी) | — |
+| श्री संतोषी माता चालीसा (40 चौपाई + 2 दोहा) | Santoshi Maa | **promoted** → `content/Chalisa/santoshi_chalisa.yaml` | ✅ | bhaktitak.com + sanatanbodh.in (71/83, 86%); शेष benign भेद (संतोषी/सन्तोषी, कीर्ति/कीरति, प्रगती/प्रगटी) |
 | (कोई Devanagari स्रोत नहीं) | Ayyappa | — | ⬜ | archive.org shastras-prayer-hymns-ayyappa केवल roman transliteration; mahakatha.com paywalled audio — AGENTS.md में exception दर्ज |
-| श्री राम चालीसा | Rama | ✅ | bhaktitak.com + sanatanbodh.in (84%) + sagarbhai.com (71%, benign variants) | — |
-| श्री लक्ष्मी चालीसा | Lakshmi | **promoted** → `content/Chalisa/lakshmi_chalisa.yaml` | ✅ | bhaktitak.com + sanatanbodh.in (63/87, 72%); बुद्घि→बुद्धि, विघा→विद्या orthography fixed; शेष benign भेद | — |
+| श्री राम चालीसा | Rama | ✅ | bhaktitak.com + sanatanbodh.in (84%) + sagarbhai.com (71%, benign variants) |
+| श्री लक्ष्मी चालीसा | Lakshmi | **promoted** → `content/Chalisa/lakshmi_chalisa.yaml` | ✅ | bhaktitak.com + sanatanbodh.in (63/87, 72%); बुद्घि→बुद्धि, विघा→विद्या orthography fixed; शेष benign भेद |
 | श्री कृष्ण चालीसा | Krishna | **promoted** → `content/Chalisa/krishna_chalisa.yaml` | ✅ | bhaktitak.com + sanatanbodh.in (61/81, 75%); v14 चढ़्‌यो → "चढ़्यो" (sanatanbodh पुष्ट); कन्हइया/कन्हैया benign भेद | — |
 | श्री पार्वती चालीसा | Parvati | **promoted** → `content/Chalisa/parvati_chalisa.yaml` | ✅ | bhaktitak.com + sanatanbodh.in (68/84, 80%); v24 चढ़ायो पुष्ट; v4 हिय/हित विषमपाठ अभिलिखित | — |
 | आरती श्री वृषभानुसुता की | Radha | 🔶 | bhaktitak.com (single source; v3 "मोहन मोहन" flagged) — 2026-07-18: wikisource/GitHub/wisdomlib/search-engines/wayback पर कोई स्वतंत्र स्रोत नहीं मिला (archive.org temporarily offline); नया स्रोत शेष | 2nd source |
@@ -84,7 +84,7 @@ which are **opportunistic, not required**; the matrix below is the full picture.
 | Lakshmi | ✅ | ✅ | ✅ | — | — | — | — | — | — |
 | Durga | ✅ | ✅ | ✅ | — | — | — | — | — | — |
 | Saraswati | ✅ | (d)🔶 | (d)🔶 | — | — | — | — | — | — |
-| Parvati | ✅ | ✅ | (d)🔶 | — | — | — | — | — | — |
+| Parvati | ✅ | ✅ | ✅ | — | — | — | — | — | — |
 | Surya | ✅ | (d)🔶 | ✅ | — | — | — | — | — | — |
 | Radha | (d)🔶 | (d)🔶⚠ | (d)🔶 | — | — | — | — | — | — |
 | Santoshi Maa | ✅ | ✅ | — (exception) | — | — | — | — | — | — |
