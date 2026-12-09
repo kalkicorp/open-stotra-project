@@ -1,0 +1,22 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/totakaashtakam (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "shiva_totaka_ashtakam_001"
+deity: "Shiva"
+category: "Stotram"
+title: "तोटकाष्टकम्"
+author: "Adi Shankaracharya"
+tags: ["totakaashtakam"]
+verses:
+  - vId: "stka_v1"
+    text: "भवता जनता सुहिता भविता\nनिजबोधविचारण चारुमते ।\nकलयेश्वरजीवविवेकविदं भव\nशङ्कर देशिक मे शरणम् ॥ ३ ॥"
+  - vId: "stka_v2"
+    text: "भव एव भवानिति मे नितरां\nसमजायत चेतसि कौतुकिता ।\nमम वारय मोहमहाजलधिं\nभव शङ्कर देशिक मे शरणम् ॥ ४ ॥"
+  - vId: "stka_v3"
+    text: "सुकृतेऽधिकृते बहुधा भवतो\nभविता समदर्शनलालसता ।\nअतिदीनमिमं परिपालय मां\nभव शङ्कर देशिक मे शरणम् ॥ ५ ॥"
+  - vId: "stka_v4"
+    text: "जगतीमवितुं कलिताकृतयो\nविचरन्ति महामहसश्छलतः ।\nअहिमांशुरिवात्र विभासि गुरो\nभव शङ्कर देशिक मे शरणम् ॥ ६ ॥"
+  - vId: "stka_v5"
+    text: "गुरुपुङ्गव पुङ्गवकेतन ते\nसमतामयतां नहि कोऽपि सुधीः ।\nशरणागतवत्सल तत्त्वनिधे\nभव शङ्कर देशिक मे शरणम् ॥ ७ ॥"
+  - vId: "stka_v6"
+    text: "विदिता न मया विशदैककला\nन च किञ्चन काञ्चनमस्ति गुरो ।\nद्रुतमेव विधेहि कृपां सहजां\nभव शङ्कर देशिक मे शरणम् ॥ ८ ॥\nभव शङ्कर देशिक मे शरणम् ॥\nभव शङ्कर देशिक मे शरणम् ॥\nभव शङ्कर देशिक मे शरणम् ॥\nभव शङ्कर देशिक मे शरणम् ॥\nभव शङ्कर देशिक मे शरणम् ॥"

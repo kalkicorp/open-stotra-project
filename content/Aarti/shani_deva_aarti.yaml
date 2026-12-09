@@ -1,0 +1,25 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/aarti-shri-shani-jai-jai-shani-dev (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "shani_deva_aarti_001"
+deity: "Shani"
+category: "Aarti"
+title: "आरती: श्री शनि"
+author: "Traditional"
+tags: ["aarti shri shani jai jai shani dev"]
+verses:
+  - vId: "jsd_v1"
+    text: "जय शनि देवा, जय शनि देवा,\nजय जय जय शनि देवा ।\nअखिल सृष्टि में कोटि-कोटि जन,\nकरें तुम्हारी सेवा ।\nजय शनि देवा, जय शनि देवा,\nजय जय जय शनि देवा ॥जा पर कुपित होउ तुम स्वामी,\nघोर कष्ट वह पावे ।\nधन वैभव और मान-कीर्ति,\nसब पलभर में मिट जावे ।\nराजा नल को लगी शनि दशा,\nराजपाट हर लेवा ।\nजय शनि देवा, जय शनि देवा,\nजय जय जय शनि देवा ॥"
+  - vId: "jsd_v2"
+    text: "जा पर प्रसन्न होउ तुम स्वामी,\nसकल सिद्धि वह पावे ।\nतुम्हारी कृपा रहे तो,\nउसको जग में कौन सतावे ।\nताँबा, तेल और तिल से जो,\nकरें भक्तजन सेवा ।\nजय शनि देवा, जय शनि देवा,\nजय जय जय शनि देवा ॥"
+  - vId: "jsd_v3"
+    text: "हर शनिवार तुम्हारी,\nजय-जय कार जगत में होवे ।\nकलियुग में शनिदेव महात्तम,\nदु:ख दरिद्रता धोवे ।\nकरू आरती भक्ति भाव से,\nभेंट चढ़ाऊं मेवा ।\nजय शनि देवा, जय शनि देवा,\nजय जय जय शनि देवा ॥"
+  - vId: "jsd_v4"
+    label: "श्री शनि देव आरती-2"
+    text: "चार भुजा तहि छाजै,\nगदा हस्त प्यारी ।\nजय शनिदेव जी ॥"
+  - vId: "jsd_v5"
+    text: "रवि नन्दन गज वन्दन,\nयम अग्रज देवा ।\nकष्ट न सो नर पाते,\nकरते तब सेवा ॥\nजय शनिदेव जी ॥"
+  - vId: "jsd_v6"
+    text: "तेज अपार तुम्हारा,\nस्वामी सहा नहीं जावे ।\nतुम से विमुख जगत में,\nसुख नहीं पावे ॥\nजय शनिदेव जी ॥"
+  - vId: "jsd_v7"
+    text: "नमो नमः रविनन्दन,\nसब ग्रह सिरताजा ।\nबन्शीधर यश गावे,\nरखियो प्रभु लाजा ॥\nजय शनिदेव जी ॥"

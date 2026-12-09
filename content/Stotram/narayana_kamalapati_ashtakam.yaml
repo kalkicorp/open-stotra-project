@@ -1,0 +1,28 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/kamalapati-ashtakam (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "narayana_kamalapati_ashtakam_001"
+deity: "Narayana"
+category: "Stotram"
+title: "कमलापत्यष्टकम्"
+author: "Traditional"
+tags: ["kamalapati ashtakam"]
+verses:
+  - vId: "nkpa_v1"
+    text: "भुजगतल्पगतं घनसुन्दरं\nगरुडवाहनमम्बुजलोचनम्।\nनलिनचक्रगदाकरमव्ययं\nभजत रे मनुजाः कमलापतिम्॥1॥अलिकुलासितकोमलकुन्तलं\nविमलपीतदुकूलमनोहरम्।\nजलधिजाङ्कितवामकलेवरं\nभजत रे मनुजाः कमलापतिम्॥2॥"
+  - vId: "nkpa_v2"
+    text: "किमु जपैश्च तपोभिरुताध्वरैरपि\nकिमुत्तमतीर्थनिषेवणैः।\nकिमुत शास्त्रकदम्बविलोकनैर्भजत\nरे मनुजाः कमलापतिम्॥3॥"
+  - vId: "nkpa_v3"
+    text: "मनुजदेहमिमं भुवि दुर्लभं\nसमधिगम्य सुरैरपि वाञ्छितम्।\nविषयलम्पटतामपहाय वै\nभजत रे मनुजाः कमलापतिम्॥4॥"
+  - vId: "nkpa_v4"
+    text: "न वनिता न सुतो न सहोदरो न\nहि पिता जननी न च बान्धवः।\nव्रजति साकमनेन जनेन वै\nभजत रे मनुजाः कमलापतिम्॥5॥"
+  - vId: "nkpa_v5"
+    text: "सकलमेव चलं सचराचरं\nजगदिदं सुतरां धनयौवनम्।\nसमवलोक्य विवेकदृशा द्रुतं\nभजत रे मनुजाः कमलापतिम्॥6॥"
+  - vId: "nkpa_v6"
+    text: "विविधरोगयुतं क्षणभंगुरं\nपरवशं नवमार्गमलाकुलम्।\nपरिनिरीक्ष्य शरीरमिदं स्वकं\nभजत रे मनुजाः कमलापतिम्॥7॥"
+  - vId: "nkpa_v7"
+    text: "मुनिवरैरनिशं हृदि भावितं\nशिवविरिञ्चिमहेन्द्रनुतं सदा।\nमरणजन्मजराभयमोचनं\nभजत रे मनुजाः कमलापतिम्॥8॥"
+  - vId: "nkpa_v8"
+    text: "हरिपदाष्टकमेतदनुत्तमं\nपरमहंसजनेन समीरितम्।\nपठति यस्तु समाहितचेतसा\nव्रजति विष्णुपदं स नरो ध्रुवम्॥9॥"
+  - vId: "nkpa_v9"
+    text: "॥ इति श्रीमत्परमहंसस्वामिब्रह्मानन्दविरचितं श्रीकमलापत्यष्टकं सम्पूर्णम् ॥"

@@ -1,0 +1,22 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/shri-sita-mata (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "sita_janak_dulhari_aarti_001"
+deity: "Sita"
+category: "Aarti"
+title: "आरती: सीता माता की"
+author: "Traditional"
+tags: ["shri sita mata"]
+verses:
+  - vId: "ssm_v1"
+    text: "आरती श्री जनक दुलारी की ।\nसीता जी रघुवर प्यारी की ॥जगत जननी जग की विस्तारिणी,\nनित्य सत्य साकेत विहारिणी,\nपरम दयामयी दिनोधारिणी,\nसीता मैया भक्तन हितकारी की ॥"
+  - vId: "ssm_v2"
+    text: "आरती श्री जनक दुलारी की ।\nसीता जी रघुवर प्यारी की ॥"
+  - vId: "ssm_v3"
+    text: "सती श्रोमणि पति हित कारिणी,\nपति सेवा वित्त वन वन चारिणी,\nपति हित पति वियोग स्वीकारिणी,\nत्याग धर्म मूर्ति धरी की ॥"
+  - vId: "ssm_v4"
+    text: "आरती श्री जनक दुलारी की ।\nसीता जी रघुवर प्यारी की ॥"
+  - vId: "ssm_v5"
+    text: "विमल कीर्ति सब लोकन छाई,\nनाम लेत पवन मति आई,\nसुमीरात काटत कष्ट दुख दाई,\nशरणागत जन भय हरी की ॥"
+  - vId: "ssm_v6"
+    text: "आरती श्री जनक दुलारी की ।\nसीता जी रघुवर प्यारी की ॥"

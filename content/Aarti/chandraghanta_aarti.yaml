@@ -1,0 +1,19 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/mata-chandraghanta-aarti (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "chandraghanta_aarti_001"
+deity: "Durga"
+category: "Aarti"
+title: "माँ चन्द्रघण्टा आरती"
+author: "Traditional"
+tags: ["mata chandraghanta aarti"]
+verses:
+  - vId: "mcg_v1"
+    label: "आरती देवी चन्द्रघण्टा जी की"
+    text: "जय माँ चन्द्रघण्टा सुख धाम।पूर्ण कीजो मेरे काम॥\nचन्द्र समाज तू शीतल दाती।चन्द्र तेज किरणों में समाती॥मन की मालक मन भाती हो।चन्द्रघण्टा तुम वर दाती हो॥\nसुन्दर भाव को लाने वाली।हर संकट में बचाने वाली॥"
+  - vId: "mcg_v2"
+    text: "भक्ति भारत आरती हर बुधवार को तुझे ध्याये।श्रद्धा सहित तो विनय सुनाए॥\nमूर्ति चन्द्र आकार बनाए।सन्मुख घी की ज्योत जलाएं॥"
+  - vId: "mcg_v3"
+    text: "शीश झुका कहे मन की बाता।पूर्ण आस करो जगत दाता॥\nकांचीपुर स्थान तुम्हारा।कर्नाटिका में मान तुम्हारा॥"
+  - vId: "mcg_v4"
+    text: "नाम तेरा रटू महारानी।भक्त की रक्षा करो भवानी॥"

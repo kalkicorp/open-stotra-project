@@ -1,0 +1,26 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/laxmi-narayan-stotram (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "narayana_lakshmi_narayan_stotram_001"
+deity: "Narayana"
+category: "Stotram"
+title: "श्री लक्ष्मी-नारायण स्तोत्रम्"
+author: "Traditional"
+tags: ["laxmi narayan stotram"]
+verses:
+  - vId: "nlnt_v1"
+    text: "श्रीनिवास जगन्नाथ श्रीहरे भक्तवत्सल ।\nलक्ष्मीपते नमस्तुभ्यं त्राहि मां भवसागरात् ॥१॥राधारमण गोविंद भक्तकामप्रपूरक ।\nनारायण नमस्तुभ्यं त्राहि मां भवसागरात् ॥२॥"
+  - vId: "nlnt_v2"
+    text: "दामोदर महोदार सर्वापत्तीनिवारण ।\nऋषिकेश नमस्तुभ्यं त्राहि मां भवसागरात् ॥३॥"
+  - vId: "nlnt_v3"
+    text: "गरुडध्वज वैकुंठनिवासिन्केशवाच्युत ।\nजनार्दन नमस्तुभ्यं त्राहि मां भवसागरात् ॥४॥"
+  - vId: "nlnt_v4"
+    text: "शंखचक्रगदापद्मधर श्रीवत्सलांच्छन ।\nमेघश्याम नमस्तुभ्यं त्राहि मां भवसागरात् ॥५॥"
+  - vId: "nlnt_v5"
+    text: "त्वं माता त्वं पिता बंधु: सद्गुरूस्त्वं दयानिधी: ।\nत्वत्तोs न्यो न परो देवस्त्राही मां भवसागरात् ॥६॥"
+  - vId: "nlnt_v6"
+    text: "न जाने दानधर्मादि योगं यागं तपो जपम ।\nत्वं केवलं कुरु दयां त्राहि मां भवसागरात् ॥७॥"
+  - vId: "nlnt_v7"
+    text: "न मत्समो यद्यपि पापकर्ता न त्वत्समोsथापि हि पापहर्ता ।\nविज्ञापितं त्वेतद्शेषसाक्षीन मामुध्दरार्तं पतितं तवाग्रे ॥८॥"
+  - vId: "nlnt_v8"
+    text: "मङ्गलम् भगवान विष्णुः | श्री विष्णुसहस्रनाम पाठ मंत्र"

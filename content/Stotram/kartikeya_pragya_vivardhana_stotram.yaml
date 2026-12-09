@@ -1,0 +1,24 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/sri-karthikeya-pragya-vivardhana-stothram (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "kartikeya_pragya_vivardhana_stotram_001"
+deity: "Kartikeya"
+category: "Stotram"
+title: "श्री कार्तिकेय प्रज्ञा विवर्धन स्तोत्रम्"
+author: "Traditional"
+tags: ["sri karthikeya pragya vivardhana stothram"]
+verses:
+  - vId: "kpvt_v1"
+    text: "श्रीगणेशाय नमः।\nस्कन्द उवाच।योगीश्वरो महासेनः कार्तिकेयोऽग्निनन्दनः।\nस्कन्दः कुमारः सेनानीः स्वामी शङ्करसम्भवः॥1॥"
+  - vId: "kpvt_v2"
+    text: "गाङ्गेयस्ताम्रचूडश्च ब्रह्मचारी शिखिध्वजः।\nतारकारिरुमापुत्रः क्रौञ्चारिश्च षडाननः॥2॥"
+  - vId: "kpvt_v3"
+    text: "शब्दब्रह्मसमुद्रश्च सिद्धः सारस्वतो गुहः।\nसनत्कुमारो भगवान् भोगमोक्षफलप्रदः॥3॥"
+  - vId: "kpvt_v4"
+    text: "शरजन्मा गणाधीशपूर्वजो मुक्तिमार्गकृत्।\nसर्वागमप्रणेता च वाञ्छितार्थप्रदर्शनः॥4॥"
+  - vId: "kpvt_v5"
+    text: "भक्ति भारत स्तोत्र अष्टाविंशतिनामानि मदीयानीतियः पठेत्।\nप्रत्यूषं श्रद्धया युक्तो मूको वाचस्पतिर्भवेत्॥5॥"
+  - vId: "kpvt_v6"
+    text: "महामन्त्रमयानीति मम नामानुकीर्तनम्।\nमहाप्रज्ञामवाप्नोति नात्र कार्या विचारणा॥6॥"
+  - vId: "kpvt_v7"
+    text: "॥ इति श्रीरुद्रयामले प्रज्ञाविवर्धनाख्यं\nश्रीमत्कार्तिकेयस्तोत्रं सम्पूर्णम् ॥"

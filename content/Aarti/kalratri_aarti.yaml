@@ -1,0 +1,32 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/mata-kalratri-ki-aarti (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "kalratri_aarti_001"
+deity: "Durga"
+category: "Aarti"
+title: "आरती: माँ कालरात्रि की आरती"
+author: "Traditional"
+tags: ["mata kalratri ki aarti"]
+verses:
+  - vId: "klt_r1"
+    label: "ध्रुव"
+    text: "दुष्ट संघारक नाम तुम्हारा ।\nमहाचंडी तेरा अवतार ॥"
+  - vId: "klt_v1"
+    text: "पृथ्वी और आकाश पे सारा ।\nमहाकाली है तेरा पसारा ॥"
+  - vId: "klt_r2"
+    label: "ध्रुव"
+    text: "खडग खप्पर रखने वाली ।\nदुष्टों का लहू चखने वाली ॥"
+  - vId: "klt_v2"
+    text: "कलकत्ता स्थान तुम्हारा ।\nसब जगह देखूं तेरा नजारा ॥"
+  - vId: "klt_r3"
+    label: "ध्रुव"
+    text: "सभी देवता सब नर-नारी ।\nगावें स्तुति सभी तुम्हारी ॥"
+  - vId: "klt_v3"
+    text: "रक्तदंता और अन्नपूर्णा ।\nकृपा करे तो कोई भी दुःख ना ॥"
+  - vId: "klt_r4"
+    label: "ध्रुव"
+    text: "ना कोई चिंता रहे बीमारी ।\nना कोई गम ना संकट भारी ॥"
+  - vId: "klt_v4"
+    text: "उस पर कभी कष्ट ना आवें ।\nमहाकाली माँ जिसे बचाबे ॥"
+  - vId: "klt_v5"
+    text: "तू भी भक्त प्रेम से कह ।\nकालरात्रि माँ तेरी जय ॥"

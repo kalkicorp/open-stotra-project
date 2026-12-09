@@ -1,0 +1,32 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/pati-prapti-parvati-stotra (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "parvati_pati_prapti_stotra_001"
+deity: "Parvati"
+category: "Stotram"
+title: "पतिप्राप्ति पार्वती स्तोत्रम्"
+author: "Traditional"
+tags: ["pati prapti parvati stotra"]
+verses:
+  - vId: "ppps_v1"
+    text: "सृष्टिस्थित्यन्त रूपेण सृष्टिस्थित्यन्त रूपिणी ।\nसृष्टिस्थियन्त बीजानां बीजरूपे नमोsस्तु ते ॥2॥"
+  - vId: "ppps_v2"
+    text: "हे गौरि पतिमर्मज्ञे पतिव्रतपरायणे ।\nपतिव्रते पतिरते पतिं देहि नमोsस्तु ते ॥3॥"
+  - vId: "ppps_v3"
+    text: "सर्वमंगल मंगल्ये सर्वमंगल संयुते ।\nसर्वमंगल बीजे च नमस्ते सर्वमंगले ॥4॥"
+  - vId: "ppps_v4"
+    text: "सर्वप्रिये सर्वबीजे सर्व अशुभ विनाशिनी ।\nसर्वेशे सर्वजनके नमस्ते शंकरप्रिये ॥5॥"
+  - vId: "ppps_v5"
+    text: "परमात्मस्वरूपे च नित्यरूपे सनातनि ।\nसाकारे च निराकारे सर्वरूपे नमोsस्तु ते ॥6॥"
+  - vId: "ppps_v6"
+    text: "क्षुत् तृष्णेच्छा दया श्रद्धा निद्रा तन्द्रा स्मृति: क्षमा ।\nएतास्तव कला: सर्वा: नारायणि नमोsस्तु ते ॥7॥"
+  - vId: "ppps_v7"
+    text: "लज्जा मेधा तुष्टि पुष्टि शान्ति संपत्ति वृद्धय: ।\nएतास्त्व कला: सर्वा: सर्वरूपे नमोsस्तु ते ॥8॥"
+  - vId: "ppps_v8"
+    text: "दृष्टादृष्ट स्वरूपे च तयोर्बीज फलप्रदे ।\nसर्वानिर्वचनीये च महामाये नमोsस्तु ते ॥9॥"
+  - vId: "ppps_v9"
+    text: "शिवे शंकर सौभाग्ययुक्ते सौभाग्यदायिनि ।\nहरिं कान्तं च सौभाग्यं देहि देवी नमोsस्तु ते ॥10॥"
+  - vId: "ppps_v10"
+    text: "स्तोत्रणानेन या: स्तुत्वा समाप्ति दिवसे शिवाम् ।\nनमन्ति परया भक्त्या ता लभन्ति हरिं पतिम् ॥11॥"
+  - vId: "ppps_v11"
+    text: "इह कान्तसुखं भुक्त्वा पतिं प्राप्य परात्परम् ।\nदिव्यं स्यन्दनमारुह्य यान्त्यन्ते कृष्णसंनिधिम् ॥12॥\nश्री ब्रह्मवैवर्त पुराणे जानकीकृतं पार्वतीस्तोत्रं सम्पूर्णम् ॥"

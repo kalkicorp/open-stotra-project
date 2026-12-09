@@ -1,0 +1,20 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/jaya-durge-daya-durge (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "durga_jaya_durge_stuti_001"
+deity: "Durga"
+category: "Stotram"
+title: "जय दुर्गे स्तुति"
+author: "Traditional"
+tags: ["jaya durge daya durge"]
+verses:
+  - vId: "djdu_v1"
+    text: "जय दुर्गे जय दुर्गे,\nमहिषविमर्दिनी जय दुर्गे ।\nजय दुर्गे जय दुर्गे,\nमहिषविमर्दिनी जय दुर्गे ।मंगलकारिणी जय दुर्गे,\nजगज्जननी जय जय दुर्गे ।\nमंगलकारिणी जय दुर्गे,\nजगज्जननी जय जय दुर्गे ॥"
+  - vId: "djdu_v2"
+    text: "वीणापाणिनी पुस्तकधारिणी,\nअम्बा जय जय वाणी ।\nजगदम्बा जय जय वाणी ॥"
+  - vId: "djdu_v3"
+    text: "वीणापाणिनी पुस्तकधारिणी,\nअम्बा जय जय वाणी ।\nजगदम्बा जय जय वाणी ॥"
+  - vId: "djdu_v4"
+    text: "वेदरूपिणी सामगायनी,\nअम्बा जय जय वाणी ।\nजगदम्बा जय जय वाणी ॥"
+  - vId: "djdu_v5"
+    text: "वेदरूपिणी सामगायनी,\nअम्बा जय जय वाणी ।\nजगदम्बा जय जय वाणी ॥"

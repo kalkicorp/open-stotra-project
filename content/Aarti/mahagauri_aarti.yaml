@@ -1,0 +1,21 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/mahagauri-aarti (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "mahagauri_aarti_001"
+deity: "Durga"
+category: "Aarti"
+title: "देवी महागौरी आरती"
+author: "Traditional"
+tags: ["mahagauri aarti"]
+verses:
+  - vId: "mag_v1"
+    label: "आरती देवी महागौरी जी की"
+    text: "जय महागौरी जगत की माया।जय उमा भवानी जय महामाया॥\nहरिद्वार कनखल के पासा।महागौरी तेरा वहा निवास॥"
+  - vId: "mag_v2"
+    text: "चन्द्रकली और ममता अम्बे।जय शक्ति जय जय माँ जगदम्बे॥\nभीमा देवी विमला माता।कौशिक देवी जग विख्यता॥"
+  - vId: "mag_v3"
+    text: "हिमाचल के घर गौरी रूप तेरा।महाकाली दुर्गा है स्वरूप तेरा॥\nसती (सत) हवन कुंड में था जलाया।उसी धुएं ने रूप काली बनाया॥"
+  - vId: "mag_v4"
+    text: "भक्ति भारत आरती बना धर्म सिंह जो सवारी में आया।तो शंकर ने त्रिशूल अपना दिखाया॥\nतभी माँ ने महागौरी नाम पाया।शरण आनेवाले का संकट मिटाया॥"
+  - vId: "mag_v5"
+    text: "शनिवार को तेरी पूजा जो करता।माँ बिगड़ा हुआ काम उसका सुधरता॥\nभक्त बोलो तो सोच तुम क्या रहे हो।महागौरी माँ तेरी हरदम ही जय हो॥"

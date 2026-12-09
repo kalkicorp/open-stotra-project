@@ -1,0 +1,20 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/brihaspati-stotra (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "brihaspati_stotra_001"
+deity: "Brihaspati"
+category: "Stotram"
+title: "बृहस्पति स्तोत्रम्"
+author: "Traditional"
+tags: ["brihaspati stotra"]
+verses:
+  - vId: "brst_v1"
+    text: "पीताम्बर: पीतवपु: किरीटी,\nचतुर्भुजो देवगुरु: प्रशान्त: ।\nदधाति दण्डं च कमण्डलुं च,\nतथाक्षसूत्रं वरदोsस्तु मह्यम ॥1॥नम: सुरेन्द्रवन्द्याय देवाचार्याय ते नम: ।\nनमस्त्वनन्तसामर्थ्यं देवासिद्धान्तपारग ॥2॥"
+  - vId: "brst_v2"
+    text: "सदानन्द नमस्तेस्तु नम: पीडाहराय च ।\nनमो वाचस्पते तुभ्यं नमस्ते पीतवाससे ॥3॥"
+  - vId: "brst_v3"
+    text: "नमोsद्वितीयरूपाय लम्बकूर्चाय ते नम: ।\nनम: प्रह्रष्टनेत्राय विप्राणां पतये नम: ॥4॥"
+  - vId: "brst_v4"
+    text: "नमो भार्गवशिष्याय विपन्नहितकारक: ।\nनमस्ते सुरसैन्याय विपन्नत्राणहेतवे ॥5॥"
+  - vId: "brst_v5"
+    text: "विषमस्थस्तथा नृणां सर्वकष्टप्रणाशनम ।\nप्रत्यहं तु पठेद्यो वै तस्य कामफलप्रदम ॥6॥"

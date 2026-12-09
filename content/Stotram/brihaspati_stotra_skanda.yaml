@@ -1,0 +1,23 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/brihaspati-stotra-skand-puran (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "brihaspati_stotra_skanda_001"
+deity: "Brihaspati"
+category: "Stotram"
+title: "बृहस्पति स्तोत्रम् (स्कन्द पुराण)"
+author: "Traditional"
+tags: ["brihaspati stotra skand puran"]
+verses:
+  - vId: "brsk_v1"
+    label: "विनियोग मन्त्र"
+    text: "ॐ अस्य श्रीबृहस्पति स्तोत्रस्य गृत्समद् ऋषिः, अनुष्टुप छन्दः,\nबृहस्पतिर्देवता, बृहस्पति प्रीत्यर्थे जपे विनियोग:गुरुर्बृहस्पतिर्जीव: सुराचार्यो विदां वरः ।\nवागीशो धिषणो दीर्घश्मश्रुः पीताम्बरो युवा ॥1॥"
+  - vId: "brsk_v2"
+    text: "सुधादृष्टिर्ग्रहाधीशो ग्रहपीडापहारकः ।\nदयाकरः सौम्यमूर्तिः सुरार्च्यः कुड्मलद्युतिः ॥2॥"
+  - vId: "brsk_v3"
+    text: "लोकपूज्यो लोकगुरुः नीतिज्ञो नीतिकारकः ।\nतारापतिश्चाङ्गिरसो वेदवेद्यः पितामहः ॥3॥"
+  - vId: "brsk_v4"
+    text: "भक्त्या बृहस्पतिं स्मृत्वा नामान्येतानि यः पठेत् ।\nअरोगी बलवान् श्रीमान् पुत्रवान् स भवेन्नरः ॥4॥"
+  - vId: "brsk_v5"
+    text: "जीवेद्दर्षशतं मत्यो पापं नश्यति ।\nयः पूजयेत् गुरुदिने पीतगन्धाक्षताम्बरैः ॥5॥"
+  - vId: "brsk_v6"
+    text: "पुष्पदीपोपहारैश्च पूजयित्वा बृहस्पतिम् ।\nब्रह्मणान् भोजयित्वा च पीडाशान्तिर्भवेत् गुरोः ॥6॥"

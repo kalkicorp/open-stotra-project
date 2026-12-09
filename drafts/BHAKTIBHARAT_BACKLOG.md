@@ -1,5 +1,25 @@
 # bhaktibharat.com backlog (generated 2026-12-09)
 
+> **STATUS 2026-12-09 — import run complete for Aarti / Chalisa / Mantra / Katha.**
+> Triaged every scraped page against `drafts/bb_pipeline/mapping.json` (dry-run → `--apply`):
+> - **Aarti**: 42 imported, rest skipped (dups of existing content, no deity tile,
+>   non-tiled folk/modern deities, Jain/Buddhist, पूजा-विधि prose, near-dup variants).
+> - **Chalisa**: 4 imported, 39 skipped (mostly dups or no-tile deities).
+> - **Mantra**: 117 imported (→ Stotram/Kavacham/Sahasranama), rest skipped
+>   (श्लोक/मंत्र snippets, collection pages, पूजा-विधि, no-tile deities, Jain/Buddhist/modern).
+> - **Katha**: 80 standalone imported + 2 bundles built —
+>   `content/Katha/kartik_mas_matmya_katha/` (35 अध्याय) and
+>   `content/Katha/purushottam_mas_matmya_katha/` (प्रस्तावना + 30 अध्याय);
+>   rest skipped (no-tile folk vratas: Karwa Chauth, Vat Savitri, Bhai Dooj/Yama,
+>   Bagalamukhi, Nag Panchami, Teja Dashmi etc.; partial/incomplete series; 3-श्लोक fragments;
+>   modern प्रेरक web-kathas).
+> - Every imported file carries the 3-line 🔶 SINGLE SOURCE header; site watermark fragments
+>   stripped in `generate_bb.py` (`clean_text` + fused-heading stripper for kathas).
+> - **Bhajan (1170)**: not attempted — overwhelmingly modern copyrighted songs; revisit only
+>   for traditional bhakti-era authors.
+> Per-slug import/skip reasons are all recorded in `drafts/bb_pipeline/mapping.json`.
+> Lists below are the original scrape inventory, kept for reference.
+
 Works on bhaktibharat.com that are **not yet in `content/`**. Source is a single lineage, so anything
 pulled from here is single-source (see `AGENTS.md` rule 1; product-owner approved for the 2026-12 import).
 Slugs are the URL tails: `https://www.bhaktibharat.com/<section>/<slug>`.

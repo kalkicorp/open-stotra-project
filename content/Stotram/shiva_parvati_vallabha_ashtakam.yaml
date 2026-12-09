@@ -1,0 +1,30 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/parvati-vallabha-ashtakam (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "shiva_parvati_vallabha_ashtakam_001"
+deity: "Shiva"
+category: "Stotram"
+title: "पार्वतीवल्लभ अष्टकम्"
+author: "Traditional"
+tags: ["parvati vallabha ashtakam"]
+verses:
+  - vId: "pvva_v1"
+    text: "नमो भूथ नाधम नमो देव देवं,\nनाम कला कालं नमो दिव्य थेजं,\nनाम काम असमं, नाम संथ शीलं,\nभजे पर्वथि वल्लभं नीलकन्दं ।सदा थीर्थ सिधं, साध भक्था पक्षं,\nसदा शिव पूज्यं, सदा शूर बस्मं,\nसदा ध्यान युक्थं, सदा ज्ञान दल्पं,\nभजे पर्वथि वल्लभं नीलकन्दं ।"
+  - vId: "pvva_r1"
+    label: "ध्रुव"
+    text: "स्मसानं भयनं महा स्थान वासं,\nसरीरं गजानां सदा चर्म वेष्टं,\nपिसचं निसेस समा पशूनां प्रथिष्टं,\nभजे पर्वथि वल्लभं नीलकन्दं ।"
+  - vId: "pvva_v2"
+    text: "फनि नाग कन्दे, भ्जुअन्गःद अनेकं,\nगले रुण्ड मलं, महा वीर सूरं,\nकादि व्यग्र सर्मं., चिथ बसम लेपं,\nभजे पर्वथि वल्लभं नीलकन्दं ।"
+  - vId: "pvva_r2"
+    label: "ध्रुव"
+    text: "सिराद शुद्ध गङ्गा, श्हिवा वाम भागं,\nवियद दीर्ग केसम सदा मां त्रिनेथ्रं,\nफणी नाग कर्णं सदा बल चन्द्रं,\nभजे पर्वथि वल्लभं नीलकन्दं ।"
+  - vId: "pvva_v3"
+    text: "करे सूल धरं महा कष्ट नासं,\nसुरेशं वरेसं महेसं जनेसं,\nथाने चारु ईशं, द्वजेसम्, गिरीसं,\nभजे पर्वथि वल्लभं नीलकन्दं ।"
+  - vId: "pvva_r3"
+    label: "ध्रुव"
+    text: "उधसं सुधासम, सुकैलस वासं,\nदर निर्ध्रं सस्म्सिधि थं ह्यथि देवं,\nअज हेम कल्पध्रुम कल्प सेव्यं,\nभजे पर्वथि वल्लभं नीलकन्दं ।"
+  - vId: "pvva_v4"
+    text: "मुनेनं वरेण्यं, गुणं रूप वर्णं,\nड्विज संपदस्थं शिवं वेद सस्थ्रं,\nअहो धीन वत्सं कृपालुं शिवं,\nभजे पर्वथि वल्लभं नीलकन्दं ।"
+  - vId: "pvva_r4"
+    label: "ध्रुव"
+    text: "सदा भव नाधम, सदा सेव्य मानं,\nसदा भक्थि देवं, सदा पूज्यमानं,\nमया थीर्थ वासं, सदा सेव्यमेखं,\nभजे पर्वथि वल्लभं नीलकन्दं ।"

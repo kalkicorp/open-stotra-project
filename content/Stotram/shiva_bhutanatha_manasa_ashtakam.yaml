@@ -1,0 +1,26 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/shri-bhutanatha-manasa-ashtakam (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "shiva_bhutanatha_manasa_ashtakam_001"
+deity: "Shiva"
+category: "Stotram"
+title: "श्रीभूतनाथ मानसाष्टकम्"
+author: "Traditional"
+tags: ["shri bhutanatha manasa ashtakam"]
+verses:
+  - vId: "sbma_v1"
+    text: "श्री विष्णुपुत्रं शिवदिव्यबालं मोक्ष प्रदं दिव्यजनाभिवन्द्यम् ।\nकैलासनाथ प्रणवस्वरूपं श्रीभूतनाथं मनसा स्मरामि ॥ १॥अज्ञानघोरान्ध धर्म प्रदीपं प्रज्ञानदान प्रणवं कुमारम् ।\nलक्ष्मीविलासैकनिवासरङ्गं श्रीभूतनाथं मनसा स्मरामि ॥ २॥"
+  - vId: "sbma_v2"
+    text: "लोकैकवीरं करुणातरङ्गं सद्भक्तदृश्यं स्मरविस्मयाङ्गम् ।\nभक्तैकलक्ष्यं स्मरसङ्गभङ्गं श्रीभूतनाथं मनसा स्मरामि ॥ ३॥"
+  - vId: "sbma_v3"
+    text: "लक्ष्मी तव प्रौढमनोहर श्री सौन्दर्य सर्वस्व विलासरङ्गम् ।\nआनन्द सम्पूर्ण कटाक्षलोलं श्रीभूतनाथं मनसा स्मरामि ॥ ४॥"
+  - vId: "sbma_v4"
+    text: "पूर्णकटाक्ष प्रभयाविमिश्रं सम्पूर्ण सुस्मेर विचित्रवक्त्रम् ।\nमायाविमोह प्रकरप्रणाशं श्रीभूतनाथं मनसा स्मरामि ॥ ५॥"
+  - vId: "sbma_v5"
+    text: "विश्वाभिरामं गुणपूर्णवर्णं देहप्रभानिर्जित कामदेवम् ।\nकुपेट्य दुःखर्व विषादनाशं श्रीभूतनाथं मनसा स्मरामि ॥ ६॥"
+  - vId: "sbma_v6"
+    text: "मालाभिरामं परिपूर्णरूपं कालानुरूप प्रकाटावतारम् ।\nकालान्तकानन्दकरं महेशं श्रीभूतनाथं मनसा स्मरामि ॥ ७॥"
+  - vId: "sbma_v7"
+    text: "पापापहं तापविनाशमीशं सर्वाधिपत्य परमात्मनाथम् ।\nश्रीसूर्यचन्द्राग्निविचित्रनेत्रं श्रीभूतनाथं मनसा स्मरामि ॥ ८॥"
+  - vId: "sbma_v8"
+    text: "॥ इति श्रीभूतनाथमानसाष्टकं सम्पूर्णम् ॥"

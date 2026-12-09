@@ -1,0 +1,26 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/shiv-mangalashtakam (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "shiva_mangalashtakam_001"
+deity: "Shiva"
+category: "Stotram"
+title: "शिवमङ्गलाष्टकम्"
+author: "Traditional"
+tags: ["shiv mangalashtakam"]
+verses:
+  - vId: "smst_v1"
+    text: "भवाय चन्द्रचूडाय निर्गुणाय गुणात्मने ।\nकालकालाय रुद्राय नीलग्रीवाय मङ्गलम् ॥ १ ॥वृषारूढाय भीमाय व्याघ्रचर्माम्बराय च ।\nपशूनां पतये तुभ्यं गौरीकान्ताय मङ्गलम् ॥ २ ॥"
+  - vId: "smst_v2"
+    text: "भस्मोद्धूलितदेहाय व्यालयज्ञोपवीतिने ।\nरुद्राक्षमालाभूषाय व्योमकेशाय मङ्गलम् ॥ ३ ॥"
+  - vId: "smst_v3"
+    text: "सूर्यचन्द्राग्निनेत्राय नमः कैलासवासिने ।\nसच्चिदानन्दरूपाय प्रमथेशाय मङ्गलम् ॥ ४ ॥"
+  - vId: "smst_v4"
+    text: "मृत्युंजयाय सांबाय सृष्टिस्थित्यन्तकारिणे ।\nत्र्यंबकाय सुशान्ताय त्रिलोकेशाय मङ्गलम् ॥ ५ ॥"
+  - vId: "smst_v5"
+    text: "गंगाधराय सोमाय नमो हरिहरात्मने ।\nउग्राय त्रिपुरघ्नाय वामदेवाय मङ्गलम् ॥ ६ ॥"
+  - vId: "smst_v6"
+    text: "सद्योजाताय शर्वाय दिव्यज्ञानप्रदायिने ।\nईशानाय नमस्तुभ्यं पञ्चवक्त्राय मङ्गलम् ॥ ७ ॥"
+  - vId: "smst_v7"
+    text: "सदाशिवस्वरूपाय नमस्तत्पुरुषाय च ।\nअघोरायच घोराय महादेवाय मङ्गलम् ॥ ८ ॥"
+  - vId: "smst_v8"
+    text: "मङ्गलाष्टकमेतद्वै शंभोर्यः कीर्तयेद्दिने ।\nतस्य मृत्युभयं नास्ति रोगपीडाभयं तथा ॥ ९ ॥"

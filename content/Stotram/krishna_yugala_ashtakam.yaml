@@ -1,0 +1,24 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/yugal-ashtakam-krishna-premayi-radha (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "krishna_yugala_ashtakam_001"
+deity: "Krishna"
+category: "Stotram"
+title: "श्री युगलाष्टकम्"
+author: "Traditional"
+tags: ["yugal ashtakam krishna premayi radha"]
+verses:
+  - vId: "kyua_v1"
+    text: "कृष्णप्रेममयी राधा राधाप्रेम मयो हरिः ।\nजीवनेन धने नित्यं राधाकृष्णगतिर्मम् ॥1॥कृष्णस्य द्रविणं राधा राधायाः द्रविणं हरिः ।\nजीवनेन धने नित्यं राधाकृष्णगतिर्मम् ॥2॥"
+  - vId: "kyua_v2"
+    text: "कृष्णप्राणमयी राधा राधाप्राणमयो हरिः ।\nजीवनेन धने नित्यं राधाकृष्णगतिर्मम् ॥3॥"
+  - vId: "kyua_v3"
+    text: "कृष्णद्रवामयी राधा राधाद्रवामयो हरिः ।\nजीवनेन धने नित्यं राधाकृष्णगतिर्मम् ॥4॥"
+  - vId: "kyua_v4"
+    text: "कृष्ण गेहे स्थिता राधा राधा गेहे स्थितो हरिः ।\nजीवनेन धने नित्यं राधाकृष्णगतिर्मम् ॥5॥"
+  - vId: "kyua_v5"
+    text: "कृष्णचित्तस्थिता राधा राधाचित्स्थितो हरिः ।\nजीवनेन धने नित्यं राधाकृष्णगतिर्मम् ॥6॥"
+  - vId: "kyua_v6"
+    text: "नीलाम्बरा धरा राधा पीताम्बरो धरो हरिः ।\nजीवनेन धने नित्यं राधाकृष्णगतिर्मम् ॥7॥"
+  - vId: "kyua_v7"
+    text: "वृन्दावनेश्वरी राधा कृष्णो वृन्दावनेश्वरः ।\nजीवनेन धने नित्यं राधाकृष्णगतिर्मम् ॥8॥"

@@ -1,0 +1,21 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/aarti-devi-brahmacharini (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "brahmacharini_aarti_001"
+deity: "Durga"
+category: "Aarti"
+title: "आरती देवी ब्रह्मचारिणी जी की"
+author: "Traditional"
+tags: ["aarti devi brahmacharini"]
+verses:
+  - vId: "bdc_v1"
+    label: "आरती देवी ब्रह्मचारिणी जी की"
+    text: "जय अम्बे ब्रह्मचारिणी माता।जय चतुरानन प्रिय सुख दाता॥\nब्रह्मा जी के मन भाती हो।ज्ञान सभी को सिखलाती हो॥"
+  - vId: "bdc_v2"
+    text: "ब्रह्म मन्त्र है जाप तुम्हारा।जिसको जपे सरल संसारा॥\nजय गायत्री वेद की माता।जो जन जिस दिन तुम्हें ध्याता॥"
+  - vId: "bdc_v3"
+    text: "कमी कोई रहने ना पाए।कोई भी दुख सहने न पाए॥\nउसकी विरति रहे ठिकाने।जो तेरी महिमा को जाने॥"
+  - vId: "bdc_v4"
+    text: "भक्ति भारत आरती रद्रक्षा की माला ले कर।जपे जो मन्त्र श्रद्धा दे कर॥\nआलस छोड़ करे गुणगाना।माँ तुम उसको सुख पहुँचाना॥"
+  - vId: "bdc_v5"
+    text: "ब्रह्मचारिणी तेरो नाम।पूर्ण करो सब मेरे काम॥\nभक्त तेरे चरणों का पुजारी।रखना लाज मेरी महतारी॥"

@@ -1,0 +1,27 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/shri-krishnashtakam (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "krishna_krishnashtakam_001"
+deity: "Krishna"
+category: "Stotram"
+title: "श्री कृष्णाष्टकम्"
+author: "Traditional"
+tags: ["shri krishnashtakam"]
+verses:
+  - vId: "kksa_v1"
+    label: "अथ श्री कृष्णाष्टकम्"
+    text: "वसुदेव सुतं देवंकंस चाणूर मर्दनम् ।\nदेवकी परमानन्दंकृष्णं वन्दे जगद्गुरुम् ॥१॥अतसी पुष्प सङ्काशम्हार नूपुर शोभितम् ।\nरत्न कङ्कण केयूरंकृष्णं वन्दे जगद्गुरुम् ॥२॥"
+  - vId: "kksa_v2"
+    text: "कुटिलालक संयुक्तंपूर्णचन्द्र निभाननम् ।\nविलसत् कुण्डलधरंकृष्णं वन्दे जगद्गुरुम् ॥३॥"
+  - vId: "kksa_v3"
+    text: "मन्दार गन्ध संयुक्तंचारुहासं चतुर्भुजम् ।\nबर्हि पिञ्छाव चूडाङ्गंकृष्णं वन्दे जगद्गुरुम् ॥४॥"
+  - vId: "kksa_v4"
+    text: "उत्फुल्ल पद्मपत्राक्षंनील जीमूत सन्निभम् ।\nयादवानां शिरोरत्नंकृष्णं वन्दे जगद्गुरुम् ॥५॥"
+  - vId: "kksa_v5"
+    text: "रुक्मिणी केलि संयुक्तंपीताम्बर सुशोभितम् ।\nअवाप्त तुलसी गन्धंकृष्णं वन्दे जगद्गुरुम् ॥६॥"
+  - vId: "kksa_v6"
+    text: "गोपिकानां कुचद्वन्द्वकुङ्कुमाङ्कित वक्षसम् ।\nश्रीनिकेतं महेष्वासंकृष्णं वन्दे जगद्गुरुम् ॥७॥"
+  - vId: "kksa_v7"
+    text: "श्रीवत्साङ्कं महोरस्कंवनमाला विराजितम् ।\nशङ्खचक्रधरं देवंकृष्णं वन्दे जगद्गुरुम् ॥८॥"
+  - vId: "kksa_v8"
+    text: "कृष्णाष्टक मिदं पुण्यंप्रातरुत्थाय यः पठेत् ।\nकोटिजन्म कृतं पापंस्मरणेन विनश्यति ॥"

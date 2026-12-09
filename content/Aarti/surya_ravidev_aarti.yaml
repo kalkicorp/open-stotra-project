@@ -1,0 +1,20 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/shri-surya-dev-jai-jai-ravidev (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "surya_ravidev_aarti_001"
+deity: "Surya"
+category: "Aarti"
+title: "श्री सूर्य देव"
+author: "Traditional"
+tags: ["shri surya dev jai jai ravidev"]
+verses:
+  - vId: "srd_v1"
+    text: "जय जय जय रविदेव,\nजय जय जय रविदेव ।\nरजनीपति मदहारी,\nशतलद जीवन दाता ॥पटपद मन मदुकारी,\nहे दिनमण दाता ।\nजग के हे रविदेव,\nजय जय जय स्वदेव ॥"
+  - vId: "srd_v2"
+    text: "नभ मंडल के वाणी,\nज्योति प्रकाशक देवा ।\nनिजजन हित सुखराशी,\nतेरी हम सब सेवा ॥"
+  - vId: "srd_v3"
+    text: "करते हैं रविदेव,\nजय जय जय रविदेव ।\nकनक बदन मन मोहित,\nरुचिर प्रभा प्यारी ॥"
+  - vId: "srd_v4"
+    text: "नित मंडल से मंडित,\nअजर अमर छविधारी ।\nहे सुरवर रविदेव,\nजय जय जय रविदेव ॥"
+  - vId: "srd_v5"
+    text: "जय जय जय रविदेव,\nजय जय जय रविदेव ।\nरजनीपति मदहारी,\nशतलद जीवन दाता ॥"

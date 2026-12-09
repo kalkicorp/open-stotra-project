@@ -1,0 +1,29 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/shri-ramayan-ji (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "ramayan_aarti_001"
+deity: "Rama"
+category: "Aarti"
+title: "आरती: श्री रामायण जी"
+author: "Traditional"
+tags: ["shri ramayan ji"]
+verses:
+  - vId: "rmy_v1"
+    text: "आरती श्री रामायण जी की ।\nकीरति कलित ललित सिय पी की ॥गावत ब्रहमादिक मुनि नारद ।\nबाल्मीकि बिग्यान बिसारद ॥\nशुक सनकादिक शेष अरु शारद ।\nबरनि पवनसुत कीरति नीकी ॥"
+  - vId: "rmy_r1"
+    label: "ध्रुव"
+    text: "आरती श्री रामायण जी की.."
+  - vId: "rmy_v2"
+    text: "गावत बेद पुरान अष्टदस ।\nछओं शास्त्र सब ग्रंथन को रस ॥\nमुनि जन धन संतान को सरबस ।\nसार अंश सम्मत सब ही की ॥"
+  - vId: "rmy_r2"
+    label: "ध्रुव"
+    text: "आरती श्री रामायण जी की.."
+  - vId: "rmy_v3"
+    text: "गावत संतत शंभु भवानी ।\nअरु घटसंभव मुनि बिग्यानी ॥\nब्यास आदि कबिबर्ज बखानी ।\nकागभुशुंडि गरुड़ के ही की ॥"
+  - vId: "rmy_r3"
+    label: "ध्रुव"
+    text: "आरती श्री रामायण जी की.."
+  - vId: "rmy_v4"
+    text: "कलिमल हरनि बिषय रस फीकी ।\nसुभग सिंगार मुक्ति जुबती की ॥\nदलनि रोग भव मूरि अमी की ।\nतात मातु सब बिधि तुलसी की ॥"
+  - vId: "rmy_v5"
+    text: "आरती श्री रामायण जी की ।\nकीरति कलित ललित सिय पी की ॥"

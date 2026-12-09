@@ -1,0 +1,33 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/rinmukti-shri-ganesha-stotram (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "ganesha_rinmukti_stotram_001"
+deity: "Ganesha"
+category: "Stotram"
+title: "श्री ऋणमुक्ति गणेश स्तोत्रम्"
+author: "Traditional"
+tags: ["rinmukti shri ganesha stotram"]
+verses:
+  - vId: "grms_v1"
+    label: "विनियोग"
+    text: "ॐ अस्य श्रीऋणविमोचनमहागणपति-स्तोत्रमन्त्रस्य\nशुक्राचार्य ऋषिः ऋणविमोचनमहागणपतिर्देवता\nअनुष्टुप् छन्दः ऋणविमोचनमहागणपतिप्रीत्यर्थे जपे विनियोगः।॥ स्तोत्र पाठ ॥\nॐ स्मरामि देवदेवेशंवक्रतुण्डं महाबलम्।\nषडक्षरं कृपासिन्धुंनमामि ऋणमुक्तये॥1॥"
+  - vId: "grms_v2"
+    text: "महागणपतिं वन्देमहासेतुं महाबलम्।\nएकमेवाद्वितीयं तुनमामि ऋणमुक्तये॥2॥"
+  - vId: "grms_v3"
+    text: "एकाक्षरं त्वेकदन्तमेकंब्रह्म सनातनम्।\nमहाविघ्नहरं देवंनमामि ऋणमुक्तये॥3॥"
+  - vId: "grms_v4"
+    text: "शुक्लाम्बरं शुक्लवर्णंशुक्लगन्धानुलेपनम्।\nसर्वशुक्लमयं देवंनमामि ऋणमुक्तये॥4॥"
+  - vId: "grms_v5"
+    text: "रक्ताम्बरं रक्तवर्णंरक्तगन्धानुलेपनम्।\nरक्तपुष्पैः पूज्यमानंनमामि ऋणमुक्तये॥5॥"
+  - vId: "grms_v6"
+    text: "कृष्णाम्बरं कृष्णवर्णंकृष्णगन्धानुलेपनम्।\nकृष्णयज्ञोपवीतं चनमामि ऋणमुक्तये॥6॥"
+  - vId: "grms_v7"
+    text: "पीताम्बरं पीतवर्णपीतगन्धानुलेपनम्।\nपीतपुष्पैः पूज्यमानंनमामि ऋणमुक्तये॥7॥"
+  - vId: "grms_v8"
+    text: "सर्वात्मकं सर्ववर्णंसर्वगन्धानुलेपनम्।\nसर्वपुष्पैः पूज्यमानंनमामि ऋणमुक्तये॥8॥"
+  - vId: "grms_v9"
+    text: "एतद् ऋणहरं स्तोत्रंत्रिसन्ध्यं यः पठेन्नरः।\nषण्मासाभ्यन्तरे तस्यऋणच्छेदो न संशयः॥9॥"
+  - vId: "grms_v10"
+    text: "सहस्रदशकं कृत्वाऋणमुक्तो धनी भवेत्॥"
+  - vId: "grms_v11"
+    text: "॥ इति रुद्रयामले ऋणमुक्ति श्री गणेशस्तोत्रम् सम्पूर्णम् ॥"

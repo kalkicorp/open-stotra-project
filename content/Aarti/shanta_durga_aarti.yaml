@@ -1,0 +1,32 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/shanta-durgechi-aarti (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "shanta_durga_aarti_001"
+deity: "Durga"
+category: "Aarti"
+title: "श्री शांतादुर्गेची आरती"
+author: "Traditional"
+tags: ["shanta durgechi aarti"]
+verses:
+  - vId: "sdu_v1"
+    text: "जय देवी जय देवी जय शांते जननी ।\nदुर्गे बहुदु:खदमने रतलो तव भजनी ॥भूकैलासा ऐसी ही कवला नगरी ।\nशांतादुर्गा तेथे भक्तभवहारी ।\nअसुराते मर्दुनिया सुरवरकैवारी ।\nस्मरती विधीहरीशंकर सुरगण अंतरी ।"
+  - vId: "sdu_v2"
+    text: "जय देवी जय देवी जय शांते जननी ।\nदुर्गे बहुदु:खदमने रतलो तव भजनी ॥"
+  - vId: "sdu_v3"
+    text: "प्रबोध तुझा नव्हे विश्वाभीतरी ।\nनेति नेति शब्दे गर्जती पै चारी ।\nसाही शास्त्रे मथिता न कळीसी निर्धारी ।\nअष्टादश गर्जती परी नेणती तव थोरी ।"
+  - vId: "sdu_v4"
+    text: "जय देवी जय देवी जय शांते जननी ।\nदुर्गे बहुदु:खदमने रतलो तव भजनी ॥"
+  - vId: "sdu_r1"
+    label: "ध्रुव"
+    text: "कोटी मदन रूपा ऐसी मुखशोभा ।\nसर्वांगी भूषणे जांबूनदगाभा ।\nनासाग्री मुक्ताफळ दिनमणीची प्रभा ।\nभक्तजनाते अभय देसी तू अंबा ।"
+  - vId: "sdu_v5"
+    text: "जय देवी जय देवी जय शांते जननी ।\nदुर्गे बहुदु:खदमने रतलो तव भजनी ॥"
+  - vId: "sdu_v6"
+    text: "अंबे भक्तांसाठी होसी साकार ।\nनातरी जगजीवन तू नव्हसी गोचर ।\nविराटरूपा धरूनी करीसी व्यापार ।\nत्रिगुणी विरहीत सहीत तुज कैचा पार ।"
+  - vId: "sdu_v7"
+    text: "जय देवी जय देवी जय शांते जननी ।\nदुर्गे बहुदु:खदमने रतलो तव भजनी ॥"
+  - vId: "sdu_r2"
+    label: "ध्रुव"
+    text: "त्रितापतापे श्रमलो निजवी निजसदनी ।\nअंबे सकळारंभे राका शशीवदनी ।\nअगमे निगमे दुर्गे भक्तांचे जननी ।\nपद्माजी बाबाजी रमला तव भजनी ।"
+  - vId: "sdu_v8"
+    text: "जय देवी जय देवी जय शांते जननी ।\nदुर्गे बहुदु:खदमने रतलो तव भजनी ॥"

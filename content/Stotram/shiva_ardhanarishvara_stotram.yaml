@@ -1,0 +1,28 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/ardhnarishwar-stotram (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "shiva_ardhanarishvara_stotram_001"
+deity: "Shiva"
+category: "Stotram"
+title: "अर्धनारीश्वर स्तोत्रम्"
+author: "Adi Shankaracharya"
+tags: ["ardhnarishwar stotram"]
+verses:
+  - vId: "shar_v1"
+    text: "चाम्पेयगौरार्धशरीरकायै कर्पूरगौरार्धशरीरकाय ।\nधम्मिल्लकायै च जटाधराय नम: शिवायै च नम: शिवाय ॥ १ ॥कस्तूरिकाकुंकुमचर्चितायै चितारजः पुंजविचर्चिताय ।\nकृतस्मरायै विकृतस्मराय नम: शिवायै च नम: शिवाय ॥ २ ॥"
+  - vId: "shar_v2"
+    text: "चलत्क्वणत्कंकणनूपुरायै पादाब्जराजत्फणीनूपुराय ।\nहेमांगदायै भुजगांगदाय नम: शिवायै च नम: शिवाय ॥ ३ ॥"
+  - vId: "shar_v3"
+    text: "विशालनीलोत्पललोचनायै विकासिपंकेरुहलोचनाय ।\nसमेक्षणायै विषमेक्षणाय नम: शिवायै च नम: शिवाय ॥ ४ ॥"
+  - vId: "shar_v4"
+    text: "मन्दारमालाकलितालकायै कपालमालांकितकन्धराय ।\nदिव्याम्बरायै च दिगम्बराय नम: शिवायै च नम: शिवाय ॥ ५ ॥"
+  - vId: "shar_v5"
+    text: "अम्भोधरश्यामलकुन्तलायै तडित्प्रभाताम्रजटाधराय ।\nनिरीश्वरायै निखिलेश्वराय नम: शिवायै च नम: शिवाय ॥ ६ ॥"
+  - vId: "shar_v6"
+    text: "प्रपंचसृष्ट्युन्मुखलास्यकायै समस्तसंहारकताण्डवाय ।\nजगज्जनन्यैजगदेकपित्रे नम: शिवायै च नम: शिवाय ॥ ७ ॥"
+  - vId: "shar_v7"
+    text: "प्रदीप्तरत्नोज्ज्वलकुण्डलायै स्फुरन्महापन्नगभूषणाय ।\nशिवान्वितायै च शिवान्विताय नम: शिवायै च नम: शिवाय ॥ ८ ॥"
+  - vId: "shar_v8"
+    text: "स्तोत्र पाठ का फल\nएतत् पठेदष्टकमिष्टदं यो भक्त्या स मान्यो भुवि दीर्घजीवी ।\nप्राप्नोति सौभाग्यमनन्तकालं भूयात् सदा तस्य समस्तसिद्धि: ॥ ९ ॥"
+  - vId: "shar_v9"
+    text: "॥ इति आदिशंकराचार्य विरचित अर्धनारीनटेश्वरस्तोत्रम् सम्पूर्णम् ॥"

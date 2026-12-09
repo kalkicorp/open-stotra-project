@@ -1,0 +1,20 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/shri-mallikarjuna-mangalashasanam (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "shiva_mallikarjuna_mangalashasanam_001"
+deity: "Shiva"
+category: "Stotram"
+title: "श्री मल्लिकार्जुन मंगलाशासनम्"
+author: "Traditional"
+tags: ["shri mallikarjuna mangalashasanam"]
+verses:
+  - vId: "smms_v1"
+    text: "उमाकांताय कांताय कामितार्थ प्रदायिने\nश्रीगिरीशाय देवाय मल्लिनाथाय मंगलम् ॥सर्वमंगल रूपाय श्री नगेंद्र निवासिने\nगंगाधराय नाथाय श्रीगिरीशाय मंगलम् ॥"
+  - vId: "smms_v2"
+    text: "सत्यानंद स्वरूपाय नित्यानंद विधायने\nस्तुत्याय श्रुतिगम्याय श्रीगिरीशाय मंगलम् ॥"
+  - vId: "smms_v3"
+    text: "मुक्तिप्रदाय मुख्याय भक्तानुग्रहकारिणे\nसुंदरेशाय सौम्याय श्रीगिरीशाय मंगलम् ॥"
+  - vId: "smms_v4"
+    text: "श्रीशैले शिखरेश्वरं गणपतिं श्री हटकेशं\nपुनस्सारंगेश्वर बिंदुतीर्थममलं घंटार्क सिद्धेश्वरम् ।\nगंगां श्री भ्रमरांबिकां गिरिसुतामारामवीरेश्वरं\nशंखंचक्र वराहतीर्थमनिशं श्रीशैलनाथं भजे ॥"
+  - vId: "smms_v5"
+    text: "हस्तेकुरंगं गिरिमध्यरंगं शृंगारितांगं गिरिजानुषंगम्\nमूर्देंदुगंगं मदनांग भंगं श्रीशैललिंगं शिरसा नमामि ॥"

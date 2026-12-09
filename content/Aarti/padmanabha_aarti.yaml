@@ -1,0 +1,20 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/padmanabha-aarti (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "padmanabha_aarti_001"
+deity: "Narayana"
+category: "Aarti"
+title: "श्री अनंता मधुसूदना आरती"
+author: "Traditional"
+tags: ["padmanabha aarti"]
+verses:
+  - vId: "pda_v1"
+    text: "श्री अनंता मधुसूदना। पद्मनाभा नारायणा।\nजगव्यापका जनार्दना। आनंदघना अविनाशा॥सकळ देवाधिदेवा। कृपाळु व्हा जी केशवा।\nमहानंदा महानुभवा। सदाशिवा सहजरूपा॥"
+  - vId: "pda_v2"
+    text: "चक्रधरा विश्वंभरा। गरूडध्वजा करूणाकरा।\nसहस्त्रपादा सहस्त्रकरा। क्षिरसागरा शेषशयना॥"
+  - vId: "pda_v3"
+    text: "कमलनयना कमलापती। कामिनीमोहना मदनमूर्ती।\nभवतारका धरी त्या क्षिती। वामनमूर्ती त्रिविक्रमा॥"
+  - vId: "pda_v4"
+    text: "अगा हे सगुणा निर्गुणा। जगजनित्या जगजिवना।\nवसुदेव देवकीनंदना। बाळ रांगना बाळकृष्णा॥"
+  - vId: "pda_v5"
+    text: "तुका आला लोटांगणी। मज ठाव द्यावा जी चरणी।\nहेचि करीतसे विनवणी। भवबंधनी सोडवावे॥"

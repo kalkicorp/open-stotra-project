@@ -1,0 +1,24 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/madana-mohana-ashtakam (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "krishna_madanamohana_ashtakam_001"
+deity: "Krishna"
+category: "Stotram"
+title: "मदनमोहन अष्टकम्"
+author: "Traditional"
+tags: ["madana mohana ashtakam"]
+verses:
+  - vId: "kmao_v1"
+    text: "जय शङ्खगदाधर नीलकलेवर\nपीतपटाम्बर देहि पदम् ।\nजय चन्दनचर्चित कुण्डलमण्डित\nकौस्तुभशोभित देहि पदम् ॥१॥जय पङ्कजलोचन मारविमोहन\nपापविखण्डन देहि पदम् ।\nजय वेणुनिनादक रासविहारक\nवङ्किम सुन्दर देहि पदम् ॥२॥"
+  - vId: "kmao_v2"
+    text: "जय धीरधुरन्धर अद्भुतसुन्दर\nदैवतसेवित देहि पदम् ।\nजय विश्वविमोहन मानसमोहन\nसंस्थितिकारण देहि पदम् ॥३॥"
+  - vId: "kmao_v3"
+    text: "जय भक्तजनाश्रय नित्यसुखालय\nअन्तिमबान्धव देहि पदम् ।\nजय दुर्जनशासन केलिपरायण\nकालियमर्दन देहि पदम् ॥४॥"
+  - vId: "kmao_v4"
+    text: "जय नित्यनिरामय दीनदयामय\nचिन्मय माधव देहि पदम् ।\nजय पामरपावन धर्मपरायण\nदानवसूदन देहि पदम् ॥५॥"
+  - vId: "kmao_v5"
+    text: "जय वेदविदांवर गोपवधूप्रिय\nवृन्दावनधन देहि पदम् ।\nजय सत्यसनातन दुर्गतिभञ्जन\nसज्जनरञ्जन देहि पदम् ॥६॥"
+  - vId: "kmao_v6"
+    text: "जय सेवकवत्सल करुणासागर\nवाञ्छितपूरक देहि पदम् ।\nजय पूतधरातल देवपरात्पर\nसत्त्वगुणाकर देहि पदम् ॥७॥"
+  - vId: "kmao_v7"
+    text: "जय गोकुलभूषण कंसनिषूदन\nसात्वतजीवन देहि पदम् ।\nजय योगपरायण संसृतिवारण\nब्रह्मनिरञ्जन देहि पदम् ॥८॥"

@@ -1,0 +1,24 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/devi-radhika-aarti (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "radhika_aarti_001"
+deity: "Radha"
+category: "Aarti"
+title: "श्री राधा: देवी राधिका आरती"
+author: "Traditional"
+tags: ["devi radhika aarti"]
+verses:
+  - vId: "drv_v1"
+    text: "आरति श्रीवृषभानुलली की।सत-चित-आनन्द कन्द-कली की॥\nभयभन्जिनि भव-सागर-तारिणि,पाप-ताप-कलि-कल्मष-हारिणि,\nदिव्यधाम गोलोक-विहारिणि,जनपालिनि जगजननि भली की॥आरति श्रीवृषभानुलली की।\nसत-चित-आनन्द कन्द-कली की॥"
+  - vId: "drv_v2"
+    text: "अखिल विश्व-आनन्द-विधायिनि,मंगलमयी सुमंगलदायिनि,\nनन्दनन्दन-पदप्रेम प्रदायिनि,अमिय-राग-रस रंग-रली की॥"
+  - vId: "drv_v3"
+    text: "आरति श्रीवृषभानुलली की।\nसत-चित-आनन्द कन्द-कली की॥"
+  - vId: "drv_v4"
+    text: "नित्यानन्दमयी आह्लादिनि,आनन्दघन-आनन्द-प्रसाधिनि,\nरसमयि, रसमय-मन-उन्मादिनि,सरस कमलिनी कृष्ण-अली की॥"
+  - vId: "drv_v5"
+    text: "आरति श्रीवृषभानुलली की।\nसत-चित-आनन्द कन्द-कली की॥"
+  - vId: "drv_v6"
+    text: "नित्य निकुन्जेश्वरि राजेश्वरि,परम प्रेमरूपा परमेश्वरि,\nगोपिगणाश्रयि गोपिजनेश्वरि,विमल विचित्र भाव-अवली की॥"
+  - vId: "drv_v7"
+    text: "आरति श्रीवृषभानुलली की।\nसत-चित-आनन्द कन्द-कली की॥"

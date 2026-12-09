@@ -1,0 +1,20 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/bhagwati-stotra (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "durga_bhagwati_stotra_001"
+deity: "Durga"
+category: "Stotram"
+title: "भगवती स्तोत्रम्"
+author: "Traditional"
+tags: ["bhagwati stotra"]
+verses:
+  - vId: "dbsu_v1"
+    text: "जय भगवति देवि नमो वरदे\nजय पापविनाशिनि बहुफलदे।\nजय शुम्भनिशुम्भकपालधरे\nप्रणमामि तु देवि नरार्तिहरे॥1॥जय चन्द्रदिवाकरनेत्रधरे\nजय पावकभूषितवक्त्रवरे।\nजय भैरवदेहनिलीनपरे\nजय अन्धकदैत्यविशोषकरे॥2॥"
+  - vId: "dbsu_v2"
+    text: "जय महिषविमर्दिनि शूलकरे\nजय लोकसमस्तकपापहरे।\nजय देवि पितामहविष्णुनते\nजय भास्करशक्रशिरोवनते॥3॥"
+  - vId: "dbsu_v3"
+    text: "जय षण्मुखसायुधईशनुते\nजय सागरगामिनि शम्भुनुते।\nजय दु:खदरिद्रविनाशकरे\nजय पुत्रकलत्रविवृद्धिकरे॥4॥"
+  - vId: "dbsu_v4"
+    text: "जय देवि समस्तशरीरधरे\nजय नाकविदर्शिनि दु:खहरे।\nजय व्याधिविनाशिनि मोक्ष करे\nजय वाञ्िछतदायिनि सिद्धिवरे॥5॥"
+  - vId: "dbsu_v5"
+    text: "एतद्व्यासकृतं स्तोत्रं य:\nपठेन्नियत: शुचि:।\nगृहे वा शुद्धभावेन\nप्रीता भगवती सदा॥6॥"

@@ -1,0 +1,32 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/maa-durga-stuti-by-daksha-prajapati (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "durga_daksha_prajapati_stuti_001"
+deity: "Durga"
+category: "Stotram"
+title: "माँ दुर्गा स्तुति (दक्ष प्रजापति)"
+author: "Traditional"
+tags: ["maa durga stuti by daksha prajapati"]
+verses:
+  - vId: "ddpp_v1"
+    text: "श्रीशिवमहापुराण के रुद्रसंहिता के अंतर्गत सतीखण्डः मे दक्ष प्रजापति द्वारा माँ जगदम्बा, माँ शिवा रूपा अथवा माँ दुर्गा की स्तुति।\nदक्ष उवाच-\nमहेशानि नमस्तुभ्यं जगदम्बे सनातनि ।\nकृपां कुरु महादेवि सत्ये सत्यस्वरूपिणि ॥शिवा शांता महामाया योगनिद्रा जगन्मयी ।\nया प्रोच्यते वेदविद्धिर्नमामि त्वां हितावहाम् ॥"
+  - vId: "ddpp_r1"
+    label: "ध्रुव"
+    text: "यया धाता जगत्सृष्टी नियुक्तस्तां पुराकरोत् ।\nतां त्वां नमामि परमां जगद्धात्रीं महेश्वरीम् ॥"
+  - vId: "ddpp_v2"
+    text: "यया विष्णुर्जगत्स्थित्यै नियुक्तस्तां सदाकरोत् ।\nतां त्वां नमामि परमां जगद्धात्रीं महेश्वरीम् ॥"
+  - vId: "ddpp_r2"
+    label: "ध्रुव"
+    text: "यया रुद्रो जगन्नाशे नियुक्तस्तां सदाकरोत् ।\nतां त्वां नमामि परमां जगद्धात्रीं महेश्वरीम् ॥"
+  - vId: "ddpp_v3"
+    text: "रज:सत्त्वतमोरूपां सर्वकार्यकरीं सदा ।\nत्रिदेवजननीं देवीं त्वां नमामि च तां शिवाम् ॥"
+  - vId: "ddpp_r3"
+    label: "ध्रुव"
+    text: "यस्त्वां विचिंतयेद् देवि विद्याविद्यात्मिकां पराम् ।\nतस्य भुक्तिश्च मुक्तिश्च सदा करतले स्थिता ॥"
+  - vId: "ddpp_v4"
+    text: "यस्त्वां प्रत्यक्षतो देवि शिवां पश्यति पावनीम् ।\nतस्यावश्यं भवेन्मुक्तिर्विद्याविद्याप्रकाशिका ॥"
+  - vId: "ddpp_r4"
+    label: "ध्रुव"
+    text: "ये स्तुवंति जगन्मातर्भवानीमंबिकेति च ।\nजगन्मयीति दुर्गेति सर्वं तेषां भविष्यति ॥"
+  - vId: "ddpp_v5"
+    text: "[श्रीशिवमहापुराण / रुद्रसंहिता / सतीखण्डः / 14 / 28-36]"

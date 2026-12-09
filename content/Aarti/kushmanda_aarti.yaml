@@ -1,0 +1,28 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/kushmanda-aarti (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "kushmanda_aarti_001"
+deity: "Durga"
+category: "Aarti"
+title: "माँ कूष्मांडा आरती"
+author: "Traditional"
+tags: ["kushmanda aarti"]
+verses:
+  - vId: "kus_v1"
+    text: "माँ कूष्मांडा आरती:\nकूष्मांडा जय जग सुखदानी ।\nमुझ पर दया करो महारानी ॥पिगंला ज्वालामुखी निराली ।\nशाकंबरी मां भोली भाली ॥"
+  - vId: "kus_v2"
+    text: "लाखों नाम निराले तेरे ।\nभक्त कई मतवाले तेरे ॥"
+  - vId: "kus_v3"
+    text: "भीमा पर्वत पर है डेरा ।\nस्वीकारो प्रणाम ये मेरा ॥"
+  - vId: "kus_v4"
+    text: "सबकी सुनती हो जगदंबे ।\nसुख पहुंचती हो मां अंबे ॥"
+  - vId: "kus_v5"
+    text: "तेरे दर्शन का मैं प्यासा ।\nपूर्ण कर दो मेरी आशा ॥"
+  - vId: "kus_v6"
+    text: "मां के मन में ममता भारी ।\nक्यों ना सुनेगी अरज हमारी ॥"
+  - vId: "kus_v7"
+    text: "तेरे दर पर किया है डेरा ।\nदूर करो माँ संकट मेरा ॥"
+  - vId: "kus_v8"
+    text: "मेरे कारज पूरे कर दो ।\nमेरे तुम भंडारे भर दो ॥"
+  - vId: "kus_v9"
+    text: "तेरा दास तुझे ही ध्याए ।\nभक्त तेरे दर शीश झुकाए ॥"

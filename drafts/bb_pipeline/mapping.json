@@ -1,0 +1,3209 @@
+{
+ "batuk-bhairav-chalisa": {
+  "action": "import",
+  "deity": "Bhairav",
+  "filename": "batuk_bhairav_chalisa.yaml",
+  "prefix": "bbtc"
+ },
+ "kali-chalisa-arimad-man-mitawan-hari": {
+  "action": "import",
+  "deity": "Kali",
+  "filename": "kali_chalisa.yaml",
+  "prefix": "kalc"
+ },
+ "parshuram-chalisa": {
+  "action": "import",
+  "deity": "Parashurama",
+  "filename": "parshuram_chalisa.yaml",
+  "prefix": "prmc",
+  "drop_first_verses": 1
+ },
+ "sharda-chalisa": {
+  "action": "import",
+  "deity": "Saraswati",
+  "filename": "sharda_chalisa.yaml",
+  "prefix": "sdc",
+  "drop_first_verses": 1,
+  "title": "श्री शारदा चालीसा"
+ },
+ "ganesh-chalisa": {
+  "action": "skip",
+  "reason": "same work as existing canonical content file (ganesh_chalisa.yaml)"
+ },
+ "krishna-chalisa": {
+  "action": "skip",
+  "reason": "same work as existing canonical content file (krishna_chalisa.yaml)"
+ },
+ "maa-laxmi-shri-lakshmi": {
+  "action": "skip",
+  "reason": "same work as existing canonical content file (lakshmi_chalisa.yaml)"
+ },
+ "maa-saraswati-ji": {
+  "action": "skip",
+  "reason": "same/variant work; existing canonical file kept (saraswati_aarti.yaml)"
+ },
+ "parvati-chalisa": {
+  "action": "skip",
+  "reason": "same work as existing canonical content file (parvati_chalisa.yaml)"
+ },
+ "shri-durga-chalisa": {
+  "action": "skip",
+  "reason": "same work as existing canonical content file (durga_chalisa.yaml)"
+ },
+ "shri-radha-chalisa-jai-vrashbhan-kumari-shri-shyama": {
+  "action": "skip",
+  "reason": "variant of radha_chalisa.yaml — keep canonical"
+ },
+ "shri-ram-chalisa": {
+  "action": "skip",
+  "reason": "variant of ram_chalisa.yaml (same आदौ राम opening) — keep canonical"
+ },
+ "vishnu-chalisa": {
+  "action": "skip",
+  "reason": "variant of vishnu_chalisa.yaml — keep canonical"
+ },
+ "shri-hanuman-chalisa": {
+  "action": "skip",
+  "reason": "same Tulsidas work as hanuman_chalisa.yaml + SEO prose"
+ },
+ "vinay-chalisa": {
+  "action": "skip",
+  "reason": "Hanuman chalisa variant (title: श्री हनुमान जी चालीसा)"
+ },
+ "shiv-chalisa": {
+  "action": "skip",
+  "reason": "English-language page, no Devanagari chalisa text"
+ },
+ "shani-dev-chalisha": {
+  "action": "skip",
+  "reason": "variant Shani chalisa; shani_chalisa.yaml already canonical"
+ },
+ "khatu-shyam-chalisa-khatu-dham-sikar": {
+  "action": "skip",
+  "reason": "Sikar variant; khatu_shyam_chalisa.yaml already canonical"
+ },
+ "santoshi-mata": {
+  "action": "skip",
+  "reason": "variant; santoshi_chalisa.yaml already 2-source"
+ },
+ "shri-surya-dev": {
+  "action": "skip",
+  "reason": "deferred: Surya tile covered by surya_chalisa.yaml; this page is a different-genre Surya text (यंत्र-स्तुति style), review later"
+ },
+ "kali-mata-chalisa": {
+  "action": "skip",
+  "reason": "incomplete: 4 SEO prose verses only, no actual chalisa"
+ },
+ "goraksh-chalisa": {
+  "action": "skip",
+  "reason": "incomplete: 3 verses"
+ },
+ "ath-chaurasi-siddh-chalisa": {
+  "action": "skip",
+  "reason": "deferred: no deity tile / not in roadmap tiers (84 सिद्ध, Jain/folk sect)"
+ },
+ "gangaram-chalisa": {
+  "action": "skip",
+  "reason": "deferred: no deity tile / not in roadmap tiers + modern folk guru (बाबा गंगाराम)"
+ },
+ "gita-chalisa": {
+  "action": "skip",
+  "reason": "deferred: unusual 20-verse work, attribution unclear"
+ },
+ "jaharveer-chalisa": {
+  "action": "skip",
+  "reason": "deferred: no deity tile / not in roadmap tiers (जाहरवीर बाबा folk deity — tile candidate)"
+ },
+ "kaila-devi": {
+  "action": "skip",
+  "reason": "deferred: no deity tile / not in roadmap tiers (कैला देवी, Rajasthan — tile candidate)"
+ },
+ "mahavir-chalisa": {
+  "action": "skip",
+  "reason": "deferred: no deity tile / not in roadmap tiers (Jain महावीर)"
+ },
+ "ramdev-chalisa": {
+  "action": "skip",
+  "reason": "modern celebrity guru, outside devotional corpus"
+ },
+ "ravidas-chalisa": {
+  "action": "skip",
+  "reason": "deferred: no deity tile / not in roadmap tiers (रविदास — tile candidate)"
+ },
+ "shri-aadinath-chalisa": {
+  "action": "skip",
+  "reason": "deferred: no deity tile / not in roadmap tiers (Jain आदिनाथ)"
+ },
+ "shri-jhulelal-chalisa": {
+  "action": "skip",
+  "reason": "deferred: no deity tile / not in roadmap tiers (झूलेलाल, Sindhi)"
+ },
+ "shri-narmada-chalisa-jai-jai-jai-narmada-bhawani": {
+  "action": "skip",
+  "reason": "deferred: no deity tile / not in roadmap tiers (नर्मदा माता — tile candidate)"
+ },
+ "shri-rani-sati-dadi-ji": {
+  "action": "skip",
+  "reason": "deferred: no tile (राणी सती दादी folk)"
+ },
+ "bhagwan-shri-sheetalnath-ji": {
+  "action": "skip",
+  "reason": "deferred: शीतलनाथ ≠ शीतला tile; identity unclear"
+ },
+ "shri-baglamukhi-mata": {
+  "action": "skip",
+  "reason": "deferred: no deity tile / not in roadmap tiers (बगलामुखी — Durga-adjacent, tile candidate)"
+ },
+ "shri-chitragupt-maharaj": {
+  "action": "skip",
+  "reason": "deferred: no deity tile / not in roadmap tiers (चित्रगुप्त — tile candidate)"
+ },
+ "shri-vishwakarma-ji": {
+  "action": "skip",
+  "reason": "deferred: no deity tile / not in roadmap tiers (विश्वकर्मा — tile candidate; pair with aarti-vishwakarma)"
+ },
+ "bhagwan-vishwakarma-chalisa": {
+  "action": "skip",
+  "reason": "deferred: no deity tile / not in roadmap tiers (duplicate Vishwakarma coverage on site; resolve with tile decision)"
+ },
+ "maa-maha-kali-jai-kali-kankal-malini": {
+  "action": "skip",
+  "reason": "deferred: Kali tile now covered by kali_chalisa.yaml"
+ },
+ "dandraua-hanuman-chalisa": {
+  "action": "skip",
+  "reason": "deferred: regional folk variant; Hanuman tile covered by Tulsidas chalisa"
+ },
+ "lalita-chalisa": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (लालिता माता folk, Rajasthan — tile candidate)"
+ },
+ "vindhyeshvari-chalisa": {
+  "action": "skip",
+  "reason": "deferred: no Vindhyavasini tile; pairs with sun-meri-devi-parvat-vasani aarti + vindhyeshwari-stotram — batch as one tile decision"
+ },
+ "aarti-om-jai-jai-shri-shani-maharaj": {
+  "action": "import",
+  "deity": "Shani",
+  "filename": "shani_maharaj_aarti.yaml",
+  "prefix": "sjm"
+ },
+ "aarti-shri-shani-jai-jai-shani-dev": {
+  "action": "import",
+  "deity": "Shani",
+  "filename": "shani_deva_aarti.yaml",
+  "prefix": "jsd"
+ },
+ "shri-shani-dev-aarti-keejai-narasinh-kunwar-ki": {
+  "action": "import",
+  "deity": "Shani",
+  "filename": "shani_narsinh_kunwar_aarti.yaml",
+  "prefix": "snr"
+ },
+ "aarti-ram-lala-ki": {
+  "action": "import",
+  "deity": "Rama",
+  "filename": "ram_lala_aarti.yaml",
+  "prefix": "rla"
+ },
+ "aarti-shri-yugal-kishoreki-keejai": {
+  "action": "import",
+  "deity": "Radha",
+  "filename": "yugal_kishor_aarti.yaml",
+  "prefix": "ykk"
+ },
+ "devi-radhika-aarti": {
+  "action": "import",
+  "deity": "Radha",
+  "filename": "radhika_aarti.yaml",
+  "prefix": "drv"
+ },
+ "chamunda-mata": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "chamunda_mata_aarti.yaml",
+  "prefix": "cma"
+ },
+ "aarti-devi-brahmacharini": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "brahmacharini_aarti.yaml",
+  "prefix": "bdc"
+ },
+ "shailaputri": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "shailaputri_aarti.yaml",
+  "prefix": "shlp"
+ },
+ "katyayani-aarti": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "katyayani_aarti.yaml",
+  "prefix": "kya"
+ },
+ "skandamata-aarti": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "skandamata_aarti.yaml",
+  "prefix": "ska"
+ },
+ "mata-chandraghanta-aarti": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "chandraghanta_aarti.yaml",
+  "prefix": "mcg"
+ },
+ "kushmanda-aarti": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "kushmanda_aarti.yaml",
+  "prefix": "kus"
+ },
+ "mahagauri-aarti": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "mahagauri_aarti.yaml",
+  "prefix": "mag"
+ },
+ "mata-kalratri-ki-aarti": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "kalratri_aarti.yaml",
+  "prefix": "klt",
+  "drop_first_verses": 1,
+  "drop_last_verses": 1
+ },
+ "shanta-durgechi-aarti": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "shanta_durga_aarti.yaml",
+  "prefix": "sdu"
+ },
+ "shri-deviji-ki-aarti-jaijanani-jai-jai": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "jagajanani_aarti.yaml",
+  "prefix": "gjj",
+  "drop_last_verses": 1
+ },
+ "sheetla-mata-ki-aarti": {
+  "action": "import",
+  "deity": "Sheetala",
+  "filename": "sheetala_aarti.yaml",
+  "prefix": "sml"
+ },
+ "shankarachi-aarti": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shankarachi_aarti.yaml",
+  "prefix": "sca",
+  "drop_last_verses": 1
+ },
+ "jagannath-mangal-aarti": {
+  "action": "import",
+  "deity": "Jagannath",
+  "filename": "jagannath_mangal_aarti.yaml",
+  "prefix": "jma"
+ },
+ "jai-jai-tulsi-mata": {
+  "action": "import",
+  "deity": "Tulsi",
+  "filename": "tulsi_jai_jai_aarti.yaml",
+  "prefix": "jtm"
+ },
+ "shri-kuber-aarti": {
+  "action": "import",
+  "deity": "Kuber",
+  "filename": "kuber_yaksha_aarti.yaml",
+  "prefix": "kuy",
+  "drop_first_verses": 1,
+  "drop_last_verses": 1
+ },
+ "shri-kuber-aarti-jai-kuber-swami": {
+  "action": "import",
+  "deity": "Kuber",
+  "filename": "kuber_swami_aarti.yaml",
+  "prefix": "kkw",
+  "drop_last_verses": 1
+ },
+ "guru-aarti-shri-nangli-niwasi-babaji": {
+  "action": "import",
+  "deity": "Guru",
+  "filename": "guru_aarti.yaml",
+  "prefix": "gud"
+ },
+ "padmanabha-aarti": {
+  "action": "import",
+  "deity": "Narayana",
+  "filename": "padmanabha_aarti.yaml",
+  "prefix": "pda"
+ },
+ "shri-badrinath-aarti": {
+  "action": "import",
+  "deity": "Narayana",
+  "filename": "badrinath_aarti.yaml",
+  "prefix": "bdr"
+ },
+ "gouri-nandan-ki-aarti": {
+  "action": "import",
+  "deity": "Ganesha",
+  "filename": "gauri_nandan_aarti.yaml",
+  "prefix": "gnn",
+  "drop_last_verses": 1
+ },
+ "jankinatha-ji-ki-aarti": {
+  "action": "import",
+  "deity": "Rama",
+  "filename": "jankinath_aarti.yaml",
+  "prefix": "jkn"
+ },
+ "janaki-mata-aarti": {
+  "action": "import",
+  "deity": "Sita",
+  "filename": "janaki_mata_aarti.yaml",
+  "prefix": "jmk",
+  "drop_first_verses": 1
+ },
+ "shri-sita-mata": {
+  "action": "import",
+  "deity": "Sita",
+  "filename": "sita_janak_dulhari_aarti.yaml",
+  "prefix": "ssm"
+ },
+ "raghuvar-shri-ramchandra-ji": {
+  "action": "import",
+  "deity": "Rama",
+  "filename": "raghuvir_aarti.yaml",
+  "prefix": "rvg",
+  "drop_first_verses": 1
+ },
+ "shri-ramchandra-ji-2": {
+  "action": "import",
+  "deity": "Rama",
+  "filename": "ram_panch_aarti.yaml",
+  "prefix": "rpa",
+  "drop_first_verses": 1
+ },
+ "shri-ramayan-ji": {
+  "action": "import",
+  "deity": "Rama",
+  "filename": "ramayan_aarti.yaml",
+  "prefix": "rmy"
+ },
+ "natwar-aarti": {
+  "action": "import",
+  "deity": "Krishna",
+  "filename": "natwar_aarti.yaml",
+  "prefix": "nta"
+ },
+ "salasar-balaji-aarti": {
+  "action": "import",
+  "deity": "Hanuman",
+  "filename": "salasar_balaji_aarti.yaml",
+  "prefix": "sla"
+ },
+ "hanuman-ji-ki-aarti-trimurtidham": {
+  "action": "import",
+  "deity": "Hanuman",
+  "filename": "hanuman_jay_hanumat_aarti.yaml",
+  "prefix": "hjb",
+  "drop_last_verses": 1
+ },
+ "shri-surya-dev-jai-kashyapa-nandana": {
+  "action": "import",
+  "deity": "Surya",
+  "filename": "surya_kashyapa_nandan_aarti.yaml",
+  "prefix": "skm"
+ },
+ "shri-surya-dev-jai-jai-ravidev": {
+  "action": "import",
+  "deity": "Surya",
+  "filename": "surya_ravidev_aarti.yaml",
+  "prefix": "srd"
+ },
+ "jai-santoshi-mata": {
+  "action": "skip",
+  "reason": "same/variant work; existing canonical file kept (santoshi_aarti.yaml)"
+ },
+ "kunj-bihari-shri-girdhar-krishna-murari": {
+  "action": "skip",
+  "reason": "same/variant work; existing canonical file kept (krishna_kunjbihari_aarti.yaml)"
+ },
+ "radha-rani-ji-ki-aarti": {
+  "action": "skip",
+  "reason": "same/variant work; existing canonical file kept (radha_vrishbhanusuta_aarti.yaml)"
+ },
+ "om-jai-jagdish-hare": {
+  "action": "skip",
+  "reason": "same/variant work; existing canonical file kept (narayana_aarti) + SEO article page"
+ },
+ "shri-ram-stuti": {
+  "action": "skip",
+  "reason": "backlog A: already in ram_kripal_bhajuman_aarti.yaml"
+ },
+ "shri-siddhivinayak-aarti-jai-dev-jai-dev": {
+  "action": "skip",
+  "reason": "backlog A: already in ganesha_sukhkarta_aarti.yaml"
+ },
+ "shri-hanuman-ji-ki-aarti": {
+  "action": "skip",
+  "reason": "SEO page; scattered shlokas, no complete single aarti"
+ },
+ "shri-ganesh-ji-aarti-in-hindi-english": {
+  "action": "skip",
+  "reason": "variant of ganesha_jay_ganesh_aarti + Hindi/English mix"
+ },
+ "jai-ho-jai-jai-he-gauri-nandan": {
+  "action": "skip",
+  "reason": "variant of Gauri Nandan aarti; gauri_nandan_aarti.yaml adopted"
+ },
+ "shri-surya-dev-om-jai-surya-bhagwan": {
+  "action": "skip",
+  "reason": "same/variant work; existing canonical file kept (surya_aarti)"
+ },
+ "shri-deviji-ki-aarti": {
+  "action": "skip",
+  "reason": "longer 27v variant of jagajanani aarti; 15v version adopted"
+ },
+ "shri-laxmi-mata": {
+  "action": "skip",
+  "reason": "SEO page mixing multiple stotra fragments; Lakshmi tile covered"
+ },
+ "ahoi-mata-aarti": {
+  "action": "skip",
+  "reason": "deferred: no tile (अहोई माता)"
+ },
+ "arti-bhagwan-shri-sheetalnath-ji": {
+  "action": "skip",
+  "reason": "deferred: शीतलनाथ ≠ शीतला tile; identity unclear"
+ },
+ "baba-gangaram-aarti": {
+  "action": "skip",
+  "reason": "deferred: no tile (बाबा गंगाराम, modern folk guru)"
+ },
+ "baba-goraknath-ji-ki-aarti": {
+  "action": "skip",
+  "reason": "deferred: no tile (गोरखनाथ tile candidate)"
+ },
+ "shri-nathji-mangal-aarti-gorakhnath-math": {
+  "action": "skip",
+  "reason": "deferred: गोरखनाथ tile candidate (batch of 3)"
+ },
+ "shri-nathji-sandhya-aarti-gorakhnath-math": {
+  "action": "skip",
+  "reason": "deferred: गोरखनाथ tile candidate (batch of 3)"
+ },
+ "babosa-aarti": {
+  "action": "skip",
+  "reason": "deferred: no tile (बाबोसा, Churu folk)"
+ },
+ "bagalamukhi-mata-aart": {
+  "action": "skip",
+  "reason": "deferred: no tile (बगलामुखी)"
+ },
+ "bahuchar-mata-ki-aarti": {
+  "action": "skip",
+  "reason": "deferred: no tile (बहुचर माँ)"
+ },
+ "devnarayan-ji-ki-aarti": {
+  "action": "skip",
+  "reason": "deferred: no tile (देवनारायण)"
+ },
+ "dharmraj-ki-aarti-dharmraj-kar-siddh-kaaj": {
+  "action": "skip",
+  "reason": "deferred: no tile (धर्मराज/यम — tier 3 roadmap)"
+ },
+ "dharmraj-ki-aarti-om-jai-dharm-dhurandar": {
+  "action": "skip",
+  "reason": "deferred: no tile (धर्मराज/यम — tier 3 roadmap)"
+ },
+ "ekadashi-mata-ki-aarti": {
+  "action": "skip",
+  "reason": "deferred: no tile (एकादशी माता)"
+ },
+ "hinglaj-mata-aarti": {
+  "action": "skip",
+  "reason": "deferred: no tile (हिंगलाज)"
+ },
+ "kamakhya-devi-ki-aarti": {
+  "action": "skip",
+  "reason": "deferred: no tile (कामाख्या)"
+ },
+ "jeen-mata-ki-arti": {
+  "action": "skip",
+  "reason": "deferred: no tile (जीण माता)"
+ },
+ "lalita-mata-ki-aarti": {
+  "action": "skip",
+  "reason": "deferred: tripura/lalita family — one tile decision (pairs with lalita chalisa)"
+ },
+ "om-jai-kaladhari-hare-shri-baba-balaknath-aarti": {
+  "action": "skip",
+  "reason": "deferred: no tile (बाबा बलकनाथ)"
+ },
+ "om-jai-kaila-rani-kaila-mata-ki-aarti": {
+  "action": "skip",
+  "reason": "deferred: no tile (कैला रानी)"
+ },
+ "padmavati-mata": {
+  "action": "skip",
+  "reason": "deferred: no tile (पद्मावती)"
+ },
+ "shakumbhari-devi-ki-aarti": {
+  "action": "skip",
+  "reason": "deferred: no tile (शाकुम्भरी)"
+ },
+ "shri-tulja-bhavani-aarti": {
+  "action": "skip",
+  "reason": "deferred: no tile (तुळजा भवानी)"
+ },
+ "shri-jhulelal-om-jai-doolah-deva": {
+  "action": "skip",
+  "reason": "deferred: no tile (झूलेलाल)"
+ },
+ "shri-narmada-maiya": {
+  "action": "skip",
+  "reason": "deferred: no tile (नर्मदा माता)"
+ },
+ "tanot-mata-ki-aarti": {
+  "action": "skip",
+  "reason": "deferred: no tile (तनोट माता)"
+ },
+ "sankata-mata": {
+  "action": "skip",
+  "reason": "deferred: संकटा माता vs Santoshi Maa tile confusion — needs review"
+ },
+ "shri-vishwakarma-ji-ki-aarti": {
+  "action": "skip",
+  "reason": "deferred: Vishwakarma tile decision (pairs with 2 chalisas)"
+ },
+ "datta-aarti": {
+  "action": "skip",
+  "reason": "deferred: no tile (दत्तात्रेय — Marathi aarti)"
+ },
+ "om-jai-mahavir-prabhu": {
+  "action": "skip",
+  "reason": "deferred: Jain महावीर, no tile"
+ },
+ "om-jai-mahaveer-prabhu-2": {
+  "action": "skip",
+  "reason": "deferred: Jain महावीर, no tile"
+ },
+ "shri-mahaveer-bhagwan-3-jai-sanmati-deva": {
+  "action": "skip",
+  "reason": "deferred: Jain सन्मति देव, no tile"
+ },
+ "panch-parmeshthi-aarti": {
+  "action": "skip",
+  "reason": "deferred: Jain पंच परमेष्ठी, no tile"
+ },
+ "guru-nanak-aarti": {
+  "action": "skip",
+  "reason": "deferred: Gurmukhi script (ਅ portions); app content is Devanagari"
+ },
+ "swaminarayan-arti": {
+  "action": "skip",
+  "reason": "deferred: Swaminarayan sampradaya founder aarti + SEO page"
+ },
+ "tukaram-aarti": {
+  "action": "skip",
+  "reason": "deferred: saint aarti (तुकडा महाराज) — Guru-tile scope decision"
+ },
+ "shri-bhagwat-bhagwan-ki-aarti": {
+  "action": "skip",
+  "reason": "deferred: aarti to श्री भगवत text; attribution unclear"
+ },
+ "pujniya-prabhu-hamare": {
+  "action": "skip",
+  "reason": "deferred: generic prayer, deity unclear"
+ },
+ "bharat-mata-ki-aarti": {
+  "action": "skip",
+  "reason": "deferred: भरत माता not a deity tile; sensitive content"
+ },
+ "pretraj": {
+  "action": "skip",
+  "reason": "deferred: प्रेतराज — ambiguous subject, SEO page"
+ },
+ "gita-govind-jagannath-aarati": {
+  "action": "skip",
+  "reason": "deferred: attribution unclear (Govinda/Krishna/Jagannath mix)"
+ },
+ "venkatesh-ji-ki-aarti": {
+  "action": "skip",
+  "reason": "deferred: Venkateswara needs own tile per AGENTS taxonomy"
+ },
+ "parshuram-aarti": {
+  "action": "import",
+  "deity": "Parashurama",
+  "filename": "parshuram_aarti.yaml",
+  "prefix": "pra"
+ },
+ "saraswati-om-jai-veene-wali": {
+  "action": "import",
+  "deity": "Saraswati",
+  "filename": "veene_wali_aarti.yaml",
+  "prefix": "vwl"
+ },
+ "narasimha-aarti-iskcon": {
+  "action": "import",
+  "deity": "Narasimha",
+  "filename": "narasimha_aarti.yaml",
+  "prefix": "nas",
+  "drop_last_verses": 1
+ },
+ "aarti-maa-saraswati-vandana": {
+  "action": "skip",
+  "reason": "prose stuti page fragment, no complete aarti"
+ },
+ "chandra-dev-aarti": {
+  "action": "skip",
+  "reason": "deferred: Chandra is tier-3 roadmap, no tile yet"
+ },
+ "jai-ambe-gauri-maiya-jai-shyama-gauri": {
+  "action": "skip",
+  "reason": "variant of durga_jay_ambe_gauri_aarti.yaml + SEO page"
+ },
+ "maa-durga-maa-kali": {
+  "action": "skip",
+  "reason": "jay ambe gauri jagran fragment + SEO page"
+ },
+ "mata-shri-chintpurni-devi": {
+  "action": "skip",
+  "reason": "deferred: no tile (चिंतपूर्णी)"
+ },
+ "omm-jai-jagdish-hare": {
+  "action": "skip",
+  "reason": "same work as narayana_aarti.yaml + SEO article page"
+ },
+ "shri-chitragupt-aarti": {
+  "action": "skip",
+  "reason": "deferred: no tile (चित्रगुप्त)"
+ },
+ "shri-chitragupt-aarti-shri-viranchi-kulbhusan": {
+  "action": "skip",
+  "reason": "deferred: no tile (चित्रगुप्त)"
+ },
+ "shri-chitragupt-stuti": {
+  "action": "skip",
+  "reason": "deferred: no tile (चित्रगुप्त)"
+ },
+ "narasimha-bhagwan-ki-aarti": {
+  "action": "skip",
+  "reason": "excerpt only (3 verses after SEO footer)"
+ },
+ "shri-parvati-maa": {
+  "action": "skip",
+  "reason": "variant of parvati_om_jay_parvati_aarti.yaml (same जय पार्वती माता work)"
+ },
+ "shri-shiv-shankar-bholenath": {
+  "action": "skip",
+  "reason": "same work as shiv_aarti.yaml (ॐ जय शिव ओंकारा) + SEO page"
+ },
+ "shri-jagganath-sandhya-aarti": {
+  "action": "skip",
+  "reason": "deferred: heavy Odia transliteration, glyph damage; Jagannath tile covered by jma import"
+ },
+ "sun-meri-devi-parvat-vasani": {
+  "action": "skip",
+  "reason": "deferred: Vindhyavasini tile batch (pairs with vindhyeshvari chalisa + stotram)"
+ },
+ "omm-jai-jagannath-hare": {
+  "action": "import",
+  "deity": "Jagannath",
+  "filename": "jagannath_hare_aarti.yaml",
+  "prefix": "jjh"
+ },
+ "108-shri-ganesh-ji": {
+  "action": "import",
+  "deity": "Ganesha",
+  "filename": "ganesha_ashtottara_namavali.yaml",
+  "prefix": "gans",
+  "title": "श्री गणेश अष्टोत्तरशतनामावली"
+ },
+ "ganapati-stotram": {
+  "action": "import",
+  "deity": "Ganesha",
+  "filename": "ganesha_ganapati_stotram.yaml",
+  "prefix": "gpts",
+  "title": "गणपति स्तोत्रम्"
+ },
+ "ganesha-pancharatnam": {
+  "action": "import",
+  "deity": "Ganesha",
+  "filename": "ganesha_pancharatnam.yaml",
+  "prefix": "gpan",
+  "title": "श्री गणेश पञ्चरत्नम्"
+ },
+ "hariharathmaja-ashraya-ashtakam": {
+  "action": "import",
+  "deity": "Ganesha",
+  "filename": "ganesha_hariharatmaja_ashtakam.yaml",
+  "prefix": "ghaa",
+  "title": "हरिहरात्मजाश्रय अष्टकम्"
+ },
+ "haridra-ganesh-kavach": {
+  "action": "import",
+  "deity": "Ganesha",
+  "filename": "ganesha_haridra_kavach.yaml",
+  "prefix": "ghka",
+  "category": "Kavacham",
+  "drop_first_verses": 1,
+  "title": "हरिद्रा गणेश कवचम्"
+ },
+ "rinmukti-shri-ganesha-stotram": {
+  "action": "import",
+  "deity": "Ganesha",
+  "filename": "ganesha_rinmukti_stotram.yaml",
+  "prefix": "grms",
+  "title": "श्री ऋणमुक्ति गणेश स्तोत्रम्"
+ },
+ "shri-siddhi-vinayaka-stotram": {
+  "action": "import",
+  "deity": "Ganesha",
+  "filename": "ganesha_siddhi_vinayaka_stotram.yaml",
+  "prefix": "gsvi",
+  "title": "श्री सिद्धिविनायक स्तोत्रम्"
+ },
+ "32-namavali-of-bhagwan-ganesh": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "agajanana-padmarkam-ganesha-stotram": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "gajananam-bhoota-ganadhi-sevitam": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "gananaykay-gandevatay-ganadhyakahay-dheemahi": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "ganesha-shubh-labh-mantra": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "gauri-nandana-gajanana": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "vakratunda-mahakaya-ganesh-shlok": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "ganesha-anga-puja-mantra": {
+  "action": "skip",
+  "reason": "अंग-पूजा विधि ritual page"
+ },
+ "mantra-pushpanjali": {
+  "action": "skip",
+  "reason": "पुष्पांजलि विधि + prose, not a work"
+ },
+ "chandrasekhara-ashtakam-stotram": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_chandrashekara_ashtakam.yaml",
+  "prefix": "scsa",
+  "title": "चन्द्रशेखराष्टकम्"
+ },
+ "ardhnarishwar-stotram": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_ardhanarishvara_stotram.yaml",
+  "prefix": "shar",
+  "title": "अर्धनारीश्वर स्तोत्रम्",
+  "author": "Adi Shankaracharya"
+ },
+ "dwadash-jyotirlinga-stotram": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_dwadash_jyotirlinga_stotram.yaml",
+  "prefix": "sdjl",
+  "title": "द्वादश ज्योतिर्लिंग स्तोत्रम्"
+ },
+ "daridraya-dahana-shiv-stotram": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_daridraya_dahana_stotram.yaml",
+  "prefix": "sddh",
+  "title": "दारिद्र्य दहन शिव स्तोत्रम्"
+ },
+ "kashi-vishwanath-ashtakam": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_kashi_vishwanath_ashtakam.yaml",
+  "prefix": "skva",
+  "title": "काशी विश्वनाथ अष्टकम्"
+ },
+ "nanda-vrat-vidhan-shiv-stuti": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_nanda_vrat_stuti.yaml",
+  "prefix": "snvt",
+  "title": "नन्दव्रत विधान शिव स्तुति"
+ },
+ "purnabramha-stotram": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_purnabrahma_stotram.yaml",
+  "prefix": "spbh",
+  "title": "पूर्णब्रह्म स्तोत्रम्"
+ },
+ "shambhu-stuti": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_shambhu_stuti.yaml",
+  "prefix": "sbsu",
+  "title": "शम्भु स्तुति"
+ },
+ "shiv-kshama-prarthana-stotra": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_kshama_prarthana_stotra.yaml",
+  "prefix": "skpa",
+  "title": "शिव क्षमा प्रार्थना स्तोत्रम्"
+ },
+ "shiv-mangalashtakam": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_mangalashtakam.yaml",
+  "prefix": "smst",
+  "title": "शिवमङ्गलाष्टकम्"
+ },
+ "shiv-swarnamala-stuti": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_swarnamala_stuti.yaml",
+  "prefix": "sswm",
+  "title": "शिव स्वर्णमाला स्तुति"
+ },
+ "shri-gaurishashtakam": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_gaurishashtakam.yaml",
+  "prefix": "sgsa",
+  "title": "श्री गौरीश अष्टकम्"
+ },
+ "shri-mallikarjuna-mangalashasanam": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_mallikarjuna_mangalashasanam.yaml",
+  "prefix": "smms",
+  "title": "श्री मल्लिकार्जुन मंगलाशासनम्"
+ },
+ "shri-shiv-stotram-sat-namavali": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_shatanama_namavali.yaml",
+  "prefix": "ssnn",
+  "title": "शिव शतनामावली"
+ },
+ "shri-uma-maheswara-stotram": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_umamaheshvara_stotram.yaml",
+  "prefix": "sums",
+  "title": "श्री उमा-महेश्वर स्तोत्रम्"
+ },
+ "vedsara-shiv-stotram": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_vedsara_stotram.yaml",
+  "prefix": "svds",
+  "title": "शिव स्तोत्रम्"
+ },
+ "totakaashtakam": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_totaka_ashtakam.yaml",
+  "prefix": "stka",
+  "drop_first_verses": 1,
+  "title": "तोटकाष्टकम्",
+  "author": "Adi Shankaracharya"
+ },
+ "bilva-ashtottara-shatnam-stotram": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_bilvashtottara_namavali.yaml",
+  "prefix": "sbil",
+  "title": "बिल्वाष्टोत्तरशतनाम स्तोत्रम्"
+ },
+ "dashashloki": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_dashashloki.yaml",
+  "prefix": "sdkl",
+  "drop_first_verses": 1,
+  "title": "शिव दशश्लोकी",
+  "author": "Adi Shankaracharya"
+ },
+ "parvati-vallabha-ashtakam": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_parvati_vallabha_ashtakam.yaml",
+  "prefix": "pvva",
+  "title": "पार्वतीवल्लभ अष्टकम्"
+ },
+ "sadashiv-ashtakam": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_sadasiva_ashtakam.yaml",
+  "prefix": "sdsa",
+  "title": "सदाशिव अष्टकम्"
+ },
+ "shri-bhutanatha-manasa-ashtakam": {
+  "action": "import",
+  "deity": "Shiva",
+  "filename": "shiva_bhutanatha_manasa_ashtakam.yaml",
+  "prefix": "sbma",
+  "title": "श्रीभूतनाथ मानसाष्टकम्"
+ },
+ "bhootnath-ashtakam": {
+  "action": "skip",
+  "reason": "duplicate within batch of shri-bhutanatha-manasa-ashtakam"
+ },
+ "saurashtre-somanathan-dwadas-jyotirlingani": {
+  "action": "skip",
+  "reason": "duplicate within batch (abbreviated) of dwadash-jyotirlinga-stotram"
+ },
+ "bhairav-stotram": {
+  "action": "skip",
+  "reason": "single-mantra snippet (1 verse)"
+ },
+ "bho-shambho-shiva-shambho-swayambho": {
+  "action": "skip",
+  "reason": "short mantra snippet (3 verses)"
+ },
+ "shiv-stuti-om-vande-dev-umapatin-surguru": {
+  "action": "skip",
+  "reason": "single-श्लोक snippet"
+ },
+ "shiv-stuti-vidyeshvara-samhita-shivmahapuran": {
+  "action": "skip",
+  "reason": "single-श्लोक snippet"
+ },
+ "shiv-mantra": {
+  "action": "skip",
+  "reason": "mantra collection + prose, not a work"
+ },
+ "shiv-gayatri-mantra": {
+  "action": "skip",
+  "reason": "गायत्री collection page"
+ },
+ "shivashtak-adi-anadi-anant-akhand": {
+  "action": "skip",
+  "reason": "modern Hindi folk शिव स्तुति, uncertain attribution"
+ },
+ "shivashtakam-jai-shivshankar-jai-gangadhar-parvati-pati-har-har-shambhu": {
+  "action": "skip",
+  "reason": "modern Hindi folk शिव स्तुति"
+ },
+ "shiva-ramashtakam-stotram": {
+  "action": "skip",
+  "reason": "mixed शिव-राम text, no composite tile"
+ },
+ "sat-srushti-tandav-rachayita-natraj-stuti": {
+  "action": "skip",
+  "reason": "short snippet (3 verses)"
+ },
+ "shankh-poojan-mantra": {
+  "action": "skip",
+  "reason": "पूजन विधि (2 verses)"
+ },
+ "aham-brahmasmi": {
+  "action": "skip",
+  "reason": "महावाक्य explanatory prose page, not a work"
+ },
+ "ayamatma-brahma": {
+  "action": "skip",
+  "reason": "महावाक्य explanatory prose page, not a work"
+ },
+ "prajnanam-brahma": {
+  "action": "skip",
+  "reason": "महावाक्य explanatory prose page, not a work"
+ },
+ "tatwamasi": {
+  "action": "skip",
+  "reason": "महावाक्य explanatory prose page, not a work"
+ },
+ "poornamadah-poornamidan": {
+  "action": "skip",
+  "reason": "महावाक्य explanatory prose page, not a work"
+ },
+ "prathame-narjita-vidya": {
+  "action": "skip",
+  "reason": "short snippet (2 verses)"
+ },
+ "jiva-ashtakam": {
+  "action": "skip",
+  "reason": "obscure Advaita text, low devotional readership"
+ },
+ "balagopal-ashtakam": {
+  "action": "import",
+  "deity": "Krishna",
+  "filename": "krishna_balagopal_ashtakam.yaml",
+  "prefix": "kbga",
+  "title": "बालगोपाल अष्टकम्"
+ },
+ "bhavayami-gopalabalam": {
+  "action": "import",
+  "deity": "Krishna",
+  "filename": "krishna_bhavayami_gopalabalam.yaml",
+  "prefix": "kbgb",
+  "title": "भावयामि गोपालबालम्"
+ },
+ "kamal-netra-stotram": {
+  "action": "import",
+  "deity": "Krishna",
+  "filename": "krishna_kamal_netra_stotram.yaml",
+  "prefix": "kkns",
+  "title": "कमल नेत्र स्तोत्रम्"
+ },
+ "madana-mohana-ashtakam": {
+  "action": "import",
+  "deity": "Krishna",
+  "filename": "krishna_madanamohana_ashtakam.yaml",
+  "prefix": "kmao",
+  "title": "मदनमोहन अष्टकम्"
+ },
+ "nandakumarashtakam": {
+  "action": "import",
+  "deity": "Krishna",
+  "filename": "krishna_nandakumara_ashtakam.yaml",
+  "prefix": "knka",
+  "drop_first_verses": 1,
+  "title": "नन्दकुमार अष्टकम्"
+ },
+ "santan-gopal-stotra": {
+  "action": "import",
+  "deity": "Krishna",
+  "filename": "krishna_santana_gopal_stotra.yaml",
+  "prefix": "ksgp",
+  "title": "सन्तान गोपाल स्तोत्रम्"
+ },
+ "shri-krishna-ashtottara-shatanamavali": {
+  "action": "import",
+  "deity": "Krishna",
+  "filename": "krishna_ashtottara_namavali.yaml",
+  "prefix": "ksan",
+  "title": "श्री कृष्ण अष्टोत्तरशतनामावली"
+ },
+ "shri-krishnashtakam": {
+  "action": "import",
+  "deity": "Krishna",
+  "filename": "krishna_krishnashtakam.yaml",
+  "prefix": "kksa",
+  "title": "श्री कृष्णाष्टकम्"
+ },
+ "yugal-ashtakam-krishna-premayi-radha": {
+  "action": "import",
+  "deity": "Krishna",
+  "filename": "krishna_yugala_ashtakam.yaml",
+  "prefix": "kyua",
+  "title": "श्री युगलाष्टकम्"
+ },
+ "krishna-kriyaashtakam": {
+  "action": "skip",
+  "reason": "text identification uncertain"
+ },
+ "bhaja-gauranga-kaha-gauranga": {
+  "action": "skip",
+  "reason": "modern bhajan"
+ },
+ "gaura-ferdi-hai-mala-tere-naam-di": {
+  "action": "skip",
+  "reason": "modern bhajan"
+ },
+ "achyutashtakam-acyutam-keshavam-ramanarayanam": {
+  "action": "import",
+  "deity": "Narayana",
+  "filename": "narayana_achyutashtakam.yaml",
+  "prefix": "nacu",
+  "title": "अच्युताष्टकम्",
+  "author": "Adi Shankaracharya"
+ },
+ "dashavtar-stotram-pralay-payodhi-jale": {
+  "action": "import",
+  "deity": "Narayana",
+  "filename": "narayana_dashavtar_stotram.yaml",
+  "prefix": "ndva",
+  "title": "दशावतार स्तोत्रम्"
+ },
+ "dinabandhu-ashtakam": {
+  "action": "import",
+  "deity": "Narayana",
+  "filename": "narayana_dinabandhu_ashtakam.yaml",
+  "prefix": "ndba",
+  "title": "दीनबन्धु अष्टकम्"
+ },
+ "kamalapati-ashtakam": {
+  "action": "import",
+  "deity": "Narayana",
+  "filename": "narayana_kamalapati_ashtakam.yaml",
+  "prefix": "nkpa",
+  "title": "कमलापत्यष्टकम्"
+ },
+ "laxmi-narayan-stotram": {
+  "action": "import",
+  "deity": "Narayana",
+  "filename": "narayana_lakshmi_narayan_stotram.yaml",
+  "prefix": "nlnt",
+  "title": "श्री लक्ष्मी-नारायण स्तोत्रम्"
+ },
+ "pandurang-ashtakam": {
+  "action": "import",
+  "deity": "Narayana",
+  "filename": "narayana_panduranga_ashtakam.yaml",
+  "prefix": "npda",
+  "title": "पाण्डुरंग अष्टकम्"
+ },
+ "ranganatha-ashtakam": {
+  "action": "import",
+  "deity": "Narayana",
+  "filename": "narayana_ranganatha_ashtakam.yaml",
+  "prefix": "nrga",
+  "title": "रङ्गनाथ अष्टकम्",
+  "author": "Adi Shankaracharya"
+ },
+ "shri-hari-stotram": {
+  "action": "import",
+  "deity": "Narayana",
+  "filename": "narayana_hari_stotram.yaml",
+  "prefix": "nhrs",
+  "title": "श्री हरि स्तोत्रम्"
+ },
+ "shri-vishnu-panjar-stotram": {
+  "action": "import",
+  "deity": "Narayana",
+  "filename": "narayana_vishnu_panjara_stotram.yaml",
+  "prefix": "nvpa",
+  "drop_first_verses": 1,
+  "title": "श्री विष्णु पञ्जर स्तोत्रम्"
+ },
+ "sudarshanashtakam": {
+  "action": "import",
+  "deity": "Narayana",
+  "filename": "narayana_sudarshana_ashtakam.yaml",
+  "prefix": "nsda",
+  "title": "सुदर्शनाष्टकम्"
+ },
+ "rangapura-vihara": {
+  "action": "skip",
+  "reason": "mixed/uncertain text"
+ },
+ "parameshwara-stuti-stotram": {
+  "action": "skip",
+  "reason": "generic ईश्वर स्तुति, addressee unclear"
+ },
+ "shri-vishnu-mantra": {
+  "action": "skip",
+  "reason": "mantra collection"
+ },
+ "shri-vishnu-stuti-shantakaram-bhujagashayanam": {
+  "action": "skip",
+  "reason": "short snippet (2 verses)"
+ },
+ "srivatsa-vaksha-most-powerful-mahalakshmi-money-mantra": {
+  "action": "skip",
+  "reason": "mantra snippet (2 verses)"
+ },
+ "narayaneeyam-sloka": {
+  "action": "skip",
+  "reason": "single-श्लोक snippet"
+ },
+ "dhanadalakshmi-stotram": {
+  "action": "import",
+  "deity": "Lakshmi",
+  "filename": "lakshmi_dhanada_stotram.yaml",
+  "prefix": "ldan",
+  "title": "धनदा लक्ष्मी स्तोत्रम्"
+ },
+ "lakshmi-sahasra-namavali": {
+  "action": "import",
+  "deity": "Lakshmi",
+  "filename": "lakshmi_sahasranama.yaml",
+  "prefix": "lsnm",
+  "category": "Sahasranama",
+  "title": "श्री लक्ष्मी सहस्रनामावली (1008 नाम)"
+ },
+ "lakshmi-stotram-by-indra": {
+  "action": "import",
+  "deity": "Lakshmi",
+  "filename": "lakshmi_ashtalakshmi_stotra.yaml",
+  "prefix": "last",
+  "title": "श्री अष्टलक्ष्मी स्तोत्रम्"
+ },
+ "mahalakshmi-stotram-from-vishnupuran": {
+  "action": "import",
+  "deity": "Lakshmi",
+  "filename": "lakshmi_mahalakshmi_stotram_vishnupuran.yaml",
+  "prefix": "lmsv",
+  "title": "श्री महालक्ष्मी स्तोत्रम् (विष्णु पुराण)"
+ },
+ "shri-mahalakshmi-ashtakam": {
+  "action": "import",
+  "deity": "Lakshmi",
+  "filename": "lakshmi_mahalakshmi_ashtakam.yaml",
+  "prefix": "lmas",
+  "drop_first_verses": 1,
+  "title": "श्री महालक्ष्म्यष्टकम्"
+ },
+ "shri-siddhilakshmi-stotram": {
+  "action": "import",
+  "deity": "Lakshmi",
+  "filename": "lakshmi_siddhilakshmi_stotram.yaml",
+  "prefix": "lsdl",
+  "title": "श्री सिद्धिलक्ष्मी स्तोत्रम्"
+ },
+ "ashtalakshmi-stothram": {
+  "action": "skip",
+  "reason": "prose intro + numbered fragments; superseded by lakshmi-stotram-by-indra"
+ },
+ "devi-kamala-mantra": {
+  "action": "skip",
+  "reason": "बीज/मंत्र collection page"
+ },
+ "malakshmi-mantra-om-mahalaxmi-namoh-namah": {
+  "action": "skip",
+  "reason": "mantra snippet (2 verses)"
+ },
+ "bhagyada-lakshmi-baaramma": {
+  "action": "skip",
+  "reason": "Kannada devotional song (भजन genre), not a stotra"
+ },
+ "108-mata-lakshmi-names": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "durga_ashtottara_namavali.yaml",
+  "prefix": "dgan",
+  "title": "श्री दुर्गा अष्टोत्तरशतनामावली"
+ },
+ "bhagwati-stotra": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "durga_bhagwati_stotra.yaml",
+  "prefix": "dbsu",
+  "title": "भगवती स्तोत्रम्"
+ },
+ "bhavani-ashtakam": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "durga_bhavani_ashtakam.yaml",
+  "prefix": "dbva",
+  "title": "भवानी अष्टकम्"
+ },
+ "durga-ashtottar-shatnam": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "durga_ashtottara_shatnam_stotra.yaml",
+  "prefix": "dasn",
+  "title": "श्री दुर्गा अष्टोत्तरशतनाम स्तोत्रम्"
+ },
+ "durga-devi-stotra-yudhishthir-virachitam": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "durga_yudhishthira_stotra.yaml",
+  "prefix": "dyut",
+  "title": "श्री दुर्गा स्तोत्रम् (युधिष्ठिरविरचित)"
+ },
+ "durga-shodashanamastotram": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "durga_shodashanama_stotram.yaml",
+  "prefix": "dsna",
+  "title": "श्री दुर्गा षोडशनाम स्तोत्रम्"
+ },
+ "jaya-durge-daya-durge": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "durga_jaya_durge_stuti.yaml",
+  "prefix": "djdu",
+  "title": "जय दुर्गे स्तुति"
+ },
+ "maa-durga-kshama-prarthna-stotram": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "durga_kshama_prarthana_stotra.yaml",
+  "prefix": "dkpa",
+  "title": "माँ दुर्गा क्षमा प्रार्थना स्तोत्रम्"
+ },
+ "maa-durga-stuti-by-daksha-prajapati": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "durga_daksha_prajapati_stuti.yaml",
+  "prefix": "ddpp",
+  "title": "माँ दुर्गा स्तुति (दक्ष प्रजापति)"
+ },
+ "mahalaya-mahishasura-mardini": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "durga_mahishasura_mardini_stotra.yaml",
+  "prefix": "dmmi",
+  "title": "महालया महिषासुरमर्दिनी स्तोत्रम्"
+ },
+ "rupang-dehi-jayam-dehi": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "durga_rupam_dehi_stotram.yaml",
+  "prefix": "rdhi",
+  "title": "रूपं देहि जयं देहि स्तोत्रम्"
+ },
+ "shridevyatharvashirsham": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "durga_devi_atharvashirsha.yaml",
+  "prefix": "ddav",
+  "drop_first_verses": 1,
+  "title": "देवी अथर्वशीर्षम्"
+ },
+ "shri-chandi-dhwaj-stotram": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "durga_chandi_dhwaj_stotram.yaml",
+  "prefix": "dcdd",
+  "drop_first_verses": 3,
+  "title": "श्री चण्डी-ध्वज स्तोत्रम्"
+ },
+ "shri-durga-dwatrinshat-nam-mala": {
+  "action": "import",
+  "deity": "Durga",
+  "filename": "durga_dwatinshat_namamala.yaml",
+  "prefix": "ddnm",
+  "title": "दुर्गाद्वात्रिंशन्नाममाला"
+ },
+ "durga-manasa-puja": {
+  "action": "skip",
+  "reason": "मानस-पूजा विधि text"
+ },
+ "durga-puja-pushpanjali": {
+  "action": "skip",
+  "reason": "पुष्पांजलि विधि page"
+ },
+ "durga-saptashati-devimayi": {
+  "action": "skip",
+  "reason": "single-श्लोक snippet"
+ },
+ "durga-saptashati-siddha-samput-mantra": {
+  "action": "skip",
+  "reason": "सामूहिक साधना मंत्र collection, prose-heavy"
+ },
+ "shri-durga-32-name": {
+  "action": "skip",
+  "reason": "single-श्लोक snippet"
+ },
+ "shri-durga-chautisa": {
+  "action": "skip",
+  "reason": "akshar-maalika structure, work identification uncertain"
+ },
+ "shri-durga-maa": {
+  "action": "skip",
+  "reason": "single-श्लोक snippet"
+ },
+ "shri-durga-mantra": {
+  "action": "skip",
+  "reason": "mantra collection page"
+ },
+ "sarva-mangala-mangalye": {
+  "action": "skip",
+  "reason": "short snippet (3 verses)"
+ },
+ "agastya-saraswati-stotram": {
+  "action": "import",
+  "deity": "Saraswati",
+  "filename": "saraswati_agastya_stotram.yaml",
+  "prefix": "sags",
+  "drop_first_verses": 1,
+  "title": "आगस्त्य सरस्वती स्तोत्रम्"
+ },
+ "neel-saraswati-stotram": {
+  "action": "import",
+  "deity": "Saraswati",
+  "filename": "saraswati_neela_stotram.yaml",
+  "prefix": "snsl",
+  "drop_first_verses": 1,
+  "title": "नील सरस्वती स्तोत्रम्"
+ },
+ "sarasvati-ashtottara-shatnam-namavali": {
+  "action": "import",
+  "deity": "Saraswati",
+  "filename": "saraswati_ashtottara_namavali.yaml",
+  "prefix": "sasn",
+  "title": "श्री सरस्वती अष्टोत्तरशतनामावली"
+ },
+ "saraswati-rahasya-stotra": {
+  "action": "import",
+  "deity": "Saraswati",
+  "filename": "saraswati_rahasya_stotram.yaml",
+  "prefix": "sras",
+  "title": "श्री सरस्वती रहस्य स्तोत्रम्"
+ },
+ "shri-saraswati-stotram-vani-stavanam": {
+  "action": "import",
+  "deity": "Saraswati",
+  "filename": "saraswati_vani_stavanam.yaml",
+  "prefix": "svst",
+  "title": "श्री सरस्वती स्तोत्रम् (वाणी स्तवनम्)"
+ },
+ "saraswati": {
+  "action": "skip",
+  "reason": "mantra collection page"
+ },
+ "saraswati-sashtang-pranam-mantra": {
+  "action": "skip",
+  "reason": "single-mantra snippet"
+ },
+ "seetha-kalyana-vaibhogame": {
+  "action": "import",
+  "deity": "Sita",
+  "filename": "sita_seetha_kalyana_vaibhogam.yaml",
+  "prefix": "skvb",
+  "drop_last_verses": 1,
+  "author": "Thyagaraja",
+  "title": "सीता कल्याण वैभोगम्"
+ },
+ "sita-ashtottara-shatnam-namavali": {
+  "action": "import",
+  "deity": "Sita",
+  "filename": "sita_ashtottara_namavali.yaml",
+  "prefix": "sita",
+  "title": "श्री सीता अष्टोत्तरशतनामावली"
+ },
+ "janaki-sotra-janki-twam-namasyami": {
+  "action": "skip",
+  "reason": "partial text (scrape starts mid-stotram at verse 3)"
+ },
+ "neelambuj-shyamal-komalangam": {
+  "action": "skip",
+  "reason": "short ध्यान snippet (3 verses)"
+ },
+ "ram-raghunath-ashtakam": {
+  "action": "import",
+  "deity": "Rama",
+  "filename": "rama_ramaraghunatha_ashtakam.yaml",
+  "prefix": "rrra",
+  "title": "रामरघुनाथ अष्टकम्"
+ },
+ "rama-nama-tarakam": {
+  "action": "import",
+  "deity": "Rama",
+  "filename": "rama_rama_nama_tarakam.yaml",
+  "prefix": "rrnt",
+  "title": "श्री राम नाम तारकम्"
+ },
+ "shri-ram-ashtakam-vyasrachit": {
+  "action": "import",
+  "deity": "Rama",
+  "filename": "rama_rama_ashtakam.yaml",
+  "prefix": "rras",
+  "title": "श्री रामाष्टकम्"
+ },
+ "shri-ramachandra-ashtakam": {
+  "action": "import",
+  "deity": "Rama",
+  "filename": "rama_ramachandra_ashtakam.yaml",
+  "prefix": "rrca",
+  "title": "श्री रामचन्द्राष्टकम्"
+ },
+ "shri-ramaprema-ashtakam": {
+  "action": "import",
+  "deity": "Rama",
+  "filename": "rama_rama_prema_ashtakam.yaml",
+  "prefix": "rrpa",
+  "title": "श्री रामप्रेमाष्टकम्"
+ },
+ "shri-ramatandavastotram": {
+  "action": "import",
+  "deity": "Rama",
+  "filename": "rama_rama_tandava_stotram.yaml",
+  "prefix": "rrtt",
+  "title": "श्री राम ताण्डव स्तोत्रम्"
+ },
+ "shri-ram-raksha-stotram": {
+  "action": "import",
+  "deity": "Rama",
+  "filename": "rama_raksha_stotram.yaml",
+  "prefix": "rrsr",
+  "title": "श्री राम रक्षा स्तोत्रम्"
+ },
+ "shri-ram-ram-raameti-rame-raame-manorame": {
+  "action": "skip",
+  "reason": "सङ्कीर्तन मंत्र snippet (4 verses)"
+ },
+ "ramaskandam": {
+  "action": "skip",
+  "reason": "short snippet (2 verses) + prose"
+ },
+ "nama-ramayanam": {
+  "action": "skip",
+  "reason": "prose article, no complete work text"
+ },
+ "shri-ram-mantra": {
+  "action": "skip",
+  "reason": "mantra collection page"
+ },
+ "hanuman-108-names": {
+  "action": "import",
+  "deity": "Hanuman",
+  "filename": "hanuman_ashtottara_namavali.yaml",
+  "prefix": "hsnn",
+  "title": "श्री हनुमान अष्टोत्तरशतनामावली"
+ },
+ "hanuman-hridaya-malika": {
+  "action": "import",
+  "deity": "Hanuman",
+  "filename": "hanuman_hridaya_malika.yaml",
+  "prefix": "hhma",
+  "title": "श्री हनुमान हृदय मालिका"
+ },
+ "sankatmochan-hanuman-ashtak": {
+  "action": "import",
+  "deity": "Hanuman",
+  "filename": "hanuman_sankatmochan_ashtakam.yaml",
+  "prefix": "hska",
+  "title": "सङ्कटमोचन हनुमानाष्टक"
+ },
+ "shri-hanuman-stawan-hanumanna-namskarah": {
+  "action": "import",
+  "deity": "Hanuman",
+  "filename": "hanuman_stawan.yaml",
+  "prefix": "hsta",
+  "title": "श्री हनुमान स्तवनम्"
+ },
+ "shri-hanumat-tandava-stotram": {
+  "action": "import",
+  "deity": "Hanuman",
+  "filename": "hanuman_tandava_stotram.yaml",
+  "prefix": "htta",
+  "title": "श्री हनुमत् ताण्डव स्तोत्रम्"
+ },
+ "bhagwan-hnauman-1000-names": {
+  "action": "skip",
+  "reason": "truncated list (3 verses)"
+ },
+ "shri-hanuman-mantra": {
+  "action": "skip",
+  "reason": "mantra collection page"
+ },
+ "om-namo-hanumate-rudravtaraya-hanuman-mantra": {
+  "action": "skip",
+  "reason": "mantra snippet (2 verses)"
+ },
+ "jagannath-pratah-smaran-stotram": {
+  "action": "import",
+  "deity": "Jagannath",
+  "filename": "jagannath_pratah_smaran_stotra.yaml",
+  "prefix": "jpss",
+  "title": "जगन्नाथ प्रातः स्मरण स्तोत्रम्"
+ },
+ "jagannath-sahasranam-stotram": {
+  "action": "import",
+  "deity": "Jagannath",
+  "filename": "jagannath_sahasranama_stotra.yaml",
+  "prefix": "jsns",
+  "title": "श्री जगन्नाथ सहस्रनाम स्तोत्रम्"
+ },
+ "shri-jagannath-ashtakam": {
+  "action": "import",
+  "deity": "Jagannath",
+  "filename": "jagannath_ashtakam.yaml",
+  "prefix": "jjna",
+  "title": "श्री जगन्नाथ अष्टकम्"
+ },
+ "shri-jagannath-rashi-mantra": {
+  "action": "skip",
+  "reason": "यात्रा-विधि मंत्र (2 verses)"
+ },
+ "ganga-ashtottar-shatnam-stotra": {
+  "action": "import",
+  "deity": "Ganga",
+  "filename": "ganga_ashtottara_namavali.yaml",
+  "prefix": "gsnn",
+  "title": "गंगा अष्टोत्तरशतनाम स्तोत्रम्"
+ },
+ "maa-ganga-stortam": {
+  "action": "import",
+  "deity": "Ganga",
+  "filename": "ganga_stotra.yaml",
+  "prefix": "ggst",
+  "title": "श्री गंगा स्तोत्रम्"
+ },
+ "mahamaya-ashtakam": {
+  "action": "import",
+  "deity": "Kali",
+  "filename": "kali_mahamaya_ashtakam.yaml",
+  "prefix": "kmay",
+  "title": "महामाया अष्टकम्"
+ },
+ "kali-mantra": {
+  "action": "skip",
+  "reason": "बीज/मंत्र collection page"
+ },
+ "gau-mata-ke-108-naam": {
+  "action": "import",
+  "deity": "Gau Mata",
+  "filename": "gau_mata_ashtottara_namavali.yaml",
+  "prefix": "gman",
+  "title": "श्री गौ अष्टोत्तर नामावली"
+ },
+ "shri-sheetla-ashtakam": {
+  "action": "import",
+  "deity": "Sheetala",
+  "filename": "sheetala_ashtakam.yaml",
+  "prefix": "shtl",
+  "title": "श्री शीतला अष्टक स्तोत्रम्"
+ },
+ "shri-kuber-ashtottara-shatanamavali-108-names": {
+  "action": "import",
+  "deity": "Kuber",
+  "filename": "kuber_ashtottara_namavali.yaml",
+  "prefix": "ksnn",
+  "title": "श्री कुबेर अष्टोत्तरशतनामावली"
+ },
+ "dashratha-shani-sotra": {
+  "action": "import",
+  "deity": "Shani",
+  "filename": "shani_dasharatha_stotra.yaml",
+  "prefix": "sdsh",
+  "title": "दशरथकृत शनि स्तोत्रम्"
+ },
+ "shani-ashtottara-shatnam-namavali": {
+  "action": "import",
+  "deity": "Shani",
+  "filename": "shani_ashtottara_namavali.yaml",
+  "prefix": "sann",
+  "title": "श्री शनि अष्टोत्तरशतनामावली"
+ },
+ "navagrah-astotra": {
+  "action": "import",
+  "deity": "Navagraha",
+  "filename": "navagraha_graha_stotra.yaml",
+  "prefix": "ngst",
+  "title": "नवग्रह स्तोत्रम्"
+ },
+ "brihaspati-stotra": {
+  "action": "import",
+  "deity": "Brihaspati",
+  "filename": "brihaspati_stotra.yaml",
+  "prefix": "brst",
+  "title": "बृहस्पति स्तोत्रम्"
+ },
+ "brihaspati-stotra-skand-puran": {
+  "action": "import",
+  "deity": "Brihaspati",
+  "filename": "brihaspati_stotra_skanda.yaml",
+  "prefix": "brsk",
+  "title": "बृहस्पति स्तोत्रम् (स्कन्द पुराण)"
+ },
+ "brihaspati-grah": {
+  "action": "skip",
+  "reason": "ग्रह-मंत्र collection page"
+ },
+ "guru-paduka-stotram": {
+  "action": "import",
+  "deity": "Guru",
+  "filename": "guru_paduka_stotram.yaml",
+  "prefix": "gpus",
+  "title": "गुरु पादुका स्तोत्रम्"
+ },
+ "guru-stuti": {
+  "action": "import",
+  "deity": "Guru",
+  "filename": "guru_stuti.yaml",
+  "prefix": "grst",
+  "title": "गुरु स्तुति"
+ },
+ "pitru-stotra": {
+  "action": "import",
+  "deity": "Pitar",
+  "filename": "pitar_pitru_stotra.yaml",
+  "prefix": "pitr",
+  "title": "पितृ स्तोत्रम्"
+ },
+ "pitra-gaytri-mantra": {
+  "action": "skip",
+  "reason": "single-mantra snippet"
+ },
+ "annapoorna-stotram": {
+  "action": "import",
+  "deity": "Annapurna",
+  "filename": "annapurna_stotram.yaml",
+  "prefix": "apst",
+  "title": "अन्नपूर्ण स्तोत्रम्",
+  "author": "Adi Shankaracharya"
+ },
+ "tulsi-ashtottara-shatnam-namavali": {
+  "action": "import",
+  "deity": "Tulsi",
+  "filename": "tulsi_ashtottara_namavali.yaml",
+  "prefix": "tsnn",
+  "title": "श्री तुलसी अष्टोत्तरशतनामावली"
+ },
+ "tulsi-stotram": {
+  "action": "import",
+  "deity": "Tulsi",
+  "filename": "tulsi_stotram.yaml",
+  "prefix": "tstt",
+  "title": "श्री तुलसी स्तोत्रम्"
+ },
+ "tulsi-stuti": {
+  "action": "import",
+  "deity": "Tulsi",
+  "filename": "tulsi_stuti.yaml",
+  "prefix": "tstu",
+  "title": "श्री तुलसी स्तुति"
+ },
+ "tulsi-mangalashtak": {
+  "action": "import",
+  "deity": "Tulsi",
+  "filename": "tulsi_mangalashtaka.yaml",
+  "prefix": "tmsa",
+  "title": "तुलसी विवाह मंगलाष्टक"
+ },
+ "shri-tulsi-namashtakam": {
+  "action": "skip",
+  "reason": "short namavali (2 verses)"
+ },
+ "tulasi-shodashakanam-strotam": {
+  "action": "skip",
+  "reason": "short namavali (3 verses)"
+ },
+ "108-parashurama-names": {
+  "action": "import",
+  "deity": "Parashurama",
+  "filename": "parashurama_ashtottara_namavali.yaml",
+  "prefix": "psnn",
+  "title": "श्री परशुराम अष्टोत्तरशतनामावली"
+ },
+ "ashtottarshatanam-stotram-of-bhagwan-murugan": {
+  "action": "import",
+  "deity": "Kartikeya",
+  "filename": "kartikeya_ashtottara_namavali.yaml",
+  "prefix": "ktnn",
+  "title": "भगवान मुरुगन अष्टोत्तरशतनाम स्तोत्रम्"
+ },
+ "sri-karthikeya-pragya-vivardhana-stothram": {
+  "action": "import",
+  "deity": "Kartikeya",
+  "filename": "kartikeya_pragya_vivardhana_stotram.yaml",
+  "prefix": "kpvt",
+  "title": "श्री कार्तिकेय प्रज्ञा विवर्धन स्तोत्रम्"
+ },
+ "subrahmanya-ashtottara-sata-namavali": {
+  "action": "skip",
+  "reason": "single-श्लोक snippet"
+ },
+ "aditya-hridaya-stotra": {
+  "action": "import",
+  "deity": "Surya",
+  "filename": "surya_aditya_hridayam.yaml",
+  "prefix": "sadh",
+  "drop_first_verses": 1,
+  "title": "आदित्य हृदय स्तोत्रम्"
+ },
+ "shri-surya-mandala-ashtakam": {
+  "action": "import",
+  "deity": "Surya",
+  "filename": "surya_mandala_ashtakam.yaml",
+  "prefix": "smao",
+  "title": "श्री सूर्यमण्डलाष्टकम्"
+ },
+ "surya-dev-108-namavali": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet"
+ },
+ "surya-dwadash-namavali": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet"
+ },
+ "surya-mantra": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet"
+ },
+ "radha-rani-28-names": {
+  "action": "import",
+  "deity": "Radha",
+  "filename": "radha_namavali.yaml",
+  "prefix": "rnvi",
+  "drop_first_verses": 1,
+  "title": "श्री राधा रानी के 28 नाम"
+ },
+ "pati-prapti-parvati-stotra": {
+  "action": "import",
+  "deity": "Parvati",
+  "filename": "parvati_pati_prapti_stotra.yaml",
+  "prefix": "ppps",
+  "drop_first_verses": 1,
+  "title": "पतिप्राप्ति पार्वती स्तोत्रम्"
+ },
+ "shri-radha-kriya-kataksh-stotram": {
+  "action": "skip",
+  "reason": "near-duplicate of existing content/Stotram/radha_kripa_kataksh_stotram.yaml"
+ },
+ "bagalamukhi-mantra": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Bagalamukhi)"
+ },
+ "bagalamukhi-mata-108-names": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Bagalamukhi)"
+ },
+ "bagla-ashtakam": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Bagalamukhi)"
+ },
+ "baglamukhi-ashtottar-shatnam-stotram-narad-vishnu-samvad": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Bagalamukhi)"
+ },
+ "maa-baglamukhi-ashtottara-shatnam-stotram": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Bagalamukhi)"
+ },
+ "aparajita-mata": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Aparajita)"
+ },
+ "devi-tara-108-naam": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Tara)"
+ },
+ "devi-tara-mantra": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Tara)"
+ },
+ "dhumavati-108-name-namavali": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Dhumavati)"
+ },
+ "bhairavi-vandana": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Bhairavi)"
+ },
+ "dattatreya-108-names": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Dattatreya)"
+ },
+ "dattatreya-strotam": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Dattatreya)"
+ },
+ "datta-stavam-stotram": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Dattatreya)"
+ },
+ "narmada-ashtakam": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Narmada)"
+ },
+ "vishwakarma-108-naam": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Vishwakarma (tile candidate))"
+ },
+ "vindhyeshwari-stotram": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Vindhyavasini (deferred as a batch with its aarti/chalisa))"
+ },
+ "naag-sarpa-stotram": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Naga)"
+ },
+ "namavali-babosa-bhagwan-108-naam": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Babosa (folk deity))"
+ },
+ "shri-yamunashtakam": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Yamuna)"
+ },
+ "venkatachala-nilayam": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Venkateswara)"
+ },
+ "venkateswara-suprabhatam": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Venkateswara)"
+ },
+ "mangal-dev-mantra": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Mangal)"
+ },
+ "rin-mochan-mangal-stotram": {
+  "action": "skip",
+  "reason": "deferred: no deity tile (Mangal)"
+ },
+ "bhaktamara-stotra": {
+  "action": "skip",
+  "reason": "Jain text; no Jain tile"
+ },
+ "ghantakarna-mahavir-stotra": {
+  "action": "skip",
+  "reason": "Jain text; no Jain tile"
+ },
+ "read-listen-namokar-maha-mantra": {
+  "action": "skip",
+  "reason": "Jain text; no Jain tile"
+ },
+ "sarv-bhayanak-rog-nashak-mantra": {
+  "action": "skip",
+  "reason": "Jain text; no Jain tile"
+ },
+ "buddham-saranam-gachami": {
+  "action": "skip",
+  "reason": "Buddhist text; outside scope"
+ },
+ "tayata-om-buddha-mantra": {
+  "action": "skip",
+  "reason": "Buddhist text; outside scope"
+ },
+ "iskcon-sri-sri-guruvashtak": {
+  "action": "skip",
+  "reason": "ISKCON/modern text"
+ },
+ "srila-prabhupada-pranati": {
+  "action": "skip",
+  "reason": "ISKCON/modern text"
+ },
+ "panch-tattva-pranam-mantra": {
+  "action": "skip",
+  "reason": "ISKCON/modern text"
+ },
+ "bhagawan-sathya-sai-baba-108-names": {
+  "action": "skip",
+  "reason": "modern guru; no tile"
+ },
+ "atma-rama-ananda-ramana": {
+  "action": "skip",
+  "reason": "modern song"
+ },
+ "ajai-alai": {
+  "action": "skip",
+  "reason": "modern mantra advice page"
+ },
+ "kaaran-shatakam": {
+  "action": "skip",
+  "reason": "modern composition, uncertain attribution"
+ },
+ "atha-murtirahasyam": {
+  "action": "skip",
+  "reason": "tantric विधि/रहस्य prose, not a devotional work"
+ },
+ "atha-navarnavidhih": {
+  "action": "skip",
+  "reason": "tantric विधि/रहस्य prose, not a devotional work"
+ },
+ "atha-vaikritikam-rahasyam": {
+  "action": "skip",
+  "reason": "tantric विधि/रहस्य prose, not a devotional work"
+ },
+ "pradhanikam-rahasyam": {
+  "action": "skip",
+  "reason": "tantric विधि/रहस्य prose, not a devotional work"
+ },
+ "tantroktam-ratrisuktam": {
+  "action": "skip",
+  "reason": "tantric विधि/रहस्य prose, not a devotional work"
+ },
+ "akshaya-tritiya-puja-mantra": {
+  "action": "skip",
+  "reason": "पूजा/अनुष्ठान विधि collection, not a self-contained work"
+ },
+ "dainik-havan-yagy-vidhi": {
+  "action": "skip",
+  "reason": "पूजा/अनुष्ठान विधि collection, not a self-contained work"
+ },
+ "deepawali-puja-mantras": {
+  "action": "skip",
+  "reason": "पूजा/अनुष्ठान विधि collection, not a self-contained work"
+ },
+ "deep-prajwalan-mantra-shubham-karoti-kalyanam-aarogyam": {
+  "action": "skip",
+  "reason": "पूजा/अनुष्ठान विधि collection, not a self-contained work"
+ },
+ "bhojan-mantra-om-sah-naavavatu": {
+  "action": "skip",
+  "reason": "पूजा/अनुष्ठान विधि collection, not a self-contained work"
+ },
+ "belpatra-mantra": {
+  "action": "skip",
+  "reason": "पूजा/अनुष्ठान विधि collection, not a self-contained work"
+ },
+ "pratah-smaran-dainik-upasana": {
+  "action": "skip",
+  "reason": "पूजा/अनुष्ठान विधि collection, not a self-contained work"
+ },
+ "karwa-chauth-shri-ganesh-mantra": {
+  "action": "skip",
+  "reason": "पूजा/अनुष्ठान विधि collection, not a self-contained work"
+ },
+ "nidra-devi-mantra": {
+  "action": "skip",
+  "reason": "पूजा/अनुष्ठान विधि collection, not a self-contained work"
+ },
+ "vayam-rashtre-jagrayam": {
+  "action": "skip",
+  "reason": "पूजा/अनुष्ठान विधि collection, not a self-contained work"
+ },
+ "ishwar-stuti-prarthana-upasana-mantra": {
+  "action": "skip",
+  "reason": "मंत्र/बीज collection + astrological prose"
+ },
+ "mata-parvati": {
+  "action": "skip",
+  "reason": "मंत्र/बीज collection + astrological prose"
+ },
+ "rahu-mantra": {
+  "action": "skip",
+  "reason": "मंत्र/बीज collection + astrological prose"
+ },
+ "ketu-mantra": {
+  "action": "skip",
+  "reason": "मंत्र/बीज collection + astrological prose"
+ },
+ "shukra-beej": {
+  "action": "skip",
+  "reason": "मंत्र/बीज collection + astrological prose"
+ },
+ "budh-dev-ji-mantra": {
+  "action": "skip",
+  "reason": "मंत्र/बीज collection + astrological prose"
+ },
+ "agnidev-gayatri-mantra": {
+  "action": "skip",
+  "reason": "single-mantra snippet"
+ },
+ "indra-dev-gayatri-mantra": {
+  "action": "skip",
+  "reason": "single-mantra snippet"
+ },
+ "rudra-gayatri-mantra": {
+  "action": "skip",
+  "reason": "single-mantra snippet"
+ },
+ "om-aum": {
+  "action": "skip",
+  "reason": "ॐकार essay page (1 verse)"
+ },
+ "om-sarve-bhavantu-sukhinaha": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "om-sarvesham-svastir-bhavatu": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "svasti-prajabhyah-paripalayantam": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "swasti-mantra-or-swastivachan": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "sapta-chiranjeevi-mantra": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "krodhad-bhavati-sammohah": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "karacharana-kritam-vaa": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "patni-manoraman-dehi": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "pavman-mantra-om-asato-maa-sadgamaya": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "sri-vighnarajam-bhaje": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "vidya-dadati-vinayam": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "yeshaan-na-vidya-na-tapo-na-danan": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "kushmanda-devi-kavach": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "ardhanarishwar-sahasranamavali": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "kaak-cheshta-vidyarthee-ke-panch-gun": {
+  "action": "skip",
+  "reason": "single-mantra/श्लोक snippet, not a self-contained work"
+ },
+ "bavanna-shokli-gurucharitra": {
+  "action": "skip",
+  "reason": "गुरुचरित्र summary (katha-like scope, large) — deferred"
+ },
+ "mathru-panchakam": {
+  "action": "skip",
+  "reason": "मातृ पञ्चकम् — no matching deity tile"
+ },
+ "108-names-of-lord-ayyappa": {
+  "action": "skip",
+  "reason": "near-duplicate of existing content/Stotram/ayyappa_108_namavali.yaml"
+ },
+ "alasasya-kutah-vidya": {
+  "action": "skip",
+  "reason": "single-श्लोक snippet"
+ },
+ "bhagwan-narasimha-gayatri-mantra": {
+  "action": "skip",
+  "reason": "mantra snippet"
+ },
+ "bhagwan-narasimha-mantra": {
+  "action": "skip",
+  "reason": "mantra collection + prose, not a work"
+ },
+ "karpura-gauram-karuna-avataram": {
+  "action": "skip",
+  "reason": "single-श्लोक snippet"
+ },
+ "lalitha-sahasranama-stotram": {
+  "action": "skip",
+  "reason": "near-duplicate of existing content/Sahasranama/lalita_sahasranama.yaml"
+ },
+ "lingashtakam": {
+  "action": "skip",
+  "reason": "exact duplicate of content/Stotram/lingashtakam.yaml"
+ },
+ "nama-traya-astra-mantra": {
+  "action": "skip",
+  "reason": "short snippet (3 verses)"
+ },
+ "narasimha-ashtottara-shatanamavali": {
+  "action": "skip",
+  "reason": "namavali fragment (2 verses)"
+ },
+ "narasimha-gayatri-mantra": {
+  "action": "skip",
+  "reason": "mantra snippet (2 verses)"
+ },
+ "narasimha-mantra": {
+  "action": "skip",
+  "reason": "mantra snippet (2 verses)"
+ },
+ "sangathan-mantra-sangacchadhvam-samvadadhvam": {
+  "action": "skip",
+  "reason": "संगठन मंत्र snippet (2 verses)"
+ },
+ "rin-harta-shri-ganesh-stotra": {
+  "action": "import",
+  "deity": "Ganesha",
+  "filename": "ganesha_rinharta_stotram.yaml",
+  "prefix": "grhs",
+  "title": "ऋणहर्ता श्री गणेश स्तोत्रम्"
+ },
+ "ahoi-ashtami-katha-2": {
+  "action": "skip",
+  "reason": "लोक-व्रत कथा (आहोई असटमी), कोई स्पष्ट देवता टाइल नहीं"
+ },
+ "ahoi-ashtami-vrat-katha": {
+  "action": "skip",
+  "reason": "लोक-व्रत कथा (आहोई असटमी), कोई स्पष्ट देवता टाइल नहीं"
+ },
+ "aja-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "aje",
+  "title": "अजा एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "akshaya-tritiya-katha": {
+  "action": "skip",
+  "reason": "सामान्य तीर्थ-कथा, कोई स्पष्ट देवता टाइल नहीं"
+ },
+ "akshaya-tritiya-shri-krishna-mundan-sanskar": {
+  "action": "import",
+  "deity": "Krishna",
+  "prefix": "krmu",
+  "title": "अक्षय तृतीया: श्रीकृष्ण मुंडन संस्कार",
+  "strip_header_lines": true
+ },
+ "amalaki-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "ame",
+  "title": "अमलकी एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "anant-chaturdashi-pauranik-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "anac",
+  "title": "अनंत चतुर्दशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "apara-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "ape",
+  "title": "अपरा एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "asha-dashami-pauranik-vrat-katha": {
+  "action": "skip",
+  "reason": "व्रत-देवता स्पष्ट नहीं"
+ },
+ "ashadha-sankashti-ganesh-chaturthi-vrat-katha": {
+  "action": "import",
+  "deity": "Ganesha",
+  "prefix": "ashsk",
+  "title": "आषाढ़ संकष्टी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "ashvin-sankashti-ganesh-chaturthi-vrat-katha": {
+  "action": "import",
+  "deity": "Ganesha",
+  "prefix": "ashvsk",
+  "title": "अश्विन संकष्टी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "baidyanath-jyotirlinga-utpatti-pauranik-katha": {
+  "action": "import",
+  "deity": "Shiva",
+  "prefix": "baidy",
+  "title": "बैद्यनाथ ज्योतिर्लिंग उत्पत्ति कथा",
+  "strip_header_lines": true
+ },
+ "bhadrapad-sankashti-ganesh-chaturthi-vrat-katha": {
+  "action": "import",
+  "deity": "Ganesha",
+  "prefix": "bhdsk",
+  "title": "भाद्रपद संकष्टी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "bhaiya-dooj-lauk-katha": {
+  "action": "skip",
+  "reason": "deferred: कोई Yama/यम टाइल नहीं (tier-3 रोडमैप)"
+ },
+ "bhaiya-dooj-pauranik-katha": {
+  "action": "skip",
+  "reason": "deferred: कोई Yama/यम टाइल नहीं (tier-3 रोडमैप)"
+ },
+ "bhaum-pradosh-vrat-katha": {
+  "action": "import",
+  "deity": "Shiva",
+  "prefix": "bpdk",
+  "title": "भौम प्रदोष व्रत कथा",
+  "strip_header_lines": true
+ },
+ "budh-pradosh-vrat-katha": {
+  "action": "import",
+  "deity": "Shiva",
+  "prefix": "budpr",
+  "title": "बुध प्रदोष व्रत कथा",
+  "strip_header_lines": true
+ },
+ "chaitra-sankashti-ganesh-chaturthi-vrat-katha": {
+  "action": "import",
+  "deity": "Ganesha",
+  "prefix": "chsk",
+  "title": "चैत्र संकष्टी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "chakravarthi-raja-dileep-ki-gau-bhakti-katha": {
+  "action": "import",
+  "deity": "Gau Mata",
+  "prefix": "gautk",
+  "title": "चक्रवर्ती राज दिलीप की गौ भक्ति कथा",
+  "strip_header_lines": true
+ },
+ "chitragupt-ji-ki-katha-yam-dwitiya": {
+  "action": "skip",
+  "reason": "deferred: कोई Chitragupt/Yam टाइल नहीं"
+ },
+ "devshayani-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "devsh",
+  "title": "देवशयनी एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "devutthana-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "devu",
+  "title": "देवुत्थान एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "devutthana-ekadashi-vrat-katha-2": {
+  "action": "skip",
+  "reason": "devutthana-ekadashi-vrat-katha का ही वैकल्पिक संस्करण (in-batch dup)"
+ },
+ "dhumavati-utpatti-katha": {
+  "action": "skip",
+  "reason": "deferred: कोई Dhumavati टाइल नहीं"
+ },
+ "eklavya-dwara-dronacharya-ko-gurudakshina-me-angutha-dene-ki-katha": {
+  "action": "skip",
+  "reason": "महाभारत प्रसंग, कोई देवता टाइल नहीं"
+ },
+ "falgun-sankashti-ganesh-chaturthi-vrat-katha": {
+  "action": "import",
+  "deity": "Ganesha",
+  "prefix": "falsk",
+  "title": "फाल्गुन संकष्टी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "gajendra-and-grah-mukti-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "gajm",
+  "title": "गजेंद्र और ग्राहों की मुक्ति कथा",
+  "strip_header_lines": true
+ },
+ "ganga-dussehra-katha": {
+  "action": "import",
+  "deity": "Ganga",
+  "prefix": "ggd",
+  "title": "गंगा दशहरा व्रत कथा",
+  "strip_header_lines": true
+ },
+ "gangaur-vrat-katha": {
+  "action": "import",
+  "deity": "Parvati",
+  "prefix": "gngk",
+  "title": "गणगौर व्रत कथा",
+  "strip_header_lines": true
+ },
+ "gaya-teerth-ki-katha": {
+  "action": "import",
+  "deity": "Pitar",
+  "prefix": "gyatk",
+  "title": "गया तीर्थ की कथा",
+  "strip_header_lines": true
+ },
+ "gopeshwar-mahadev-leela-katha": {
+  "action": "import",
+  "deity": "Shiva",
+  "prefix": "gpesh",
+  "title": "गोपेश्वर महादेव लीला कथा",
+  "strip_header_lines": true
+ },
+ "guru-pradosh-vrat-katha": {
+  "action": "import",
+  "deity": "Shiva",
+  "prefix": "gurupr",
+  "title": "गुरु प्रदोष व्रत कथा",
+  "strip_header_lines": true
+ },
+ "hariyali-teej-katha": {
+  "action": "import",
+  "deity": "Parvati",
+  "prefix": "hrtj",
+  "title": "हरियाली तेज व्रत कथा",
+  "strip_header_lines": true
+ },
+ "hartalika-teej-vrat-katha": {
+  "action": "import",
+  "deity": "Parvati",
+  "prefix": "hlka",
+  "title": "हलिका देवी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "hathi-ka-sheesh-hi-kiyon-shri-ganesh-ke-laga": {
+  "action": "import",
+  "deity": "Ganesha",
+  "prefix": "hkks",
+  "title": "हाथी का सीस चबाने की कथा",
+  "strip_header_lines": true
+ },
+ "hiranyagarbh-shri-dudheshwarnath-mahadev-utpatti-pauranik-katha": {
+  "action": "import",
+  "deity": "Shiva",
+  "prefix": "hudesh",
+  "title": "दुधेश्वरनाथ महादेव उत्पत्ति कथा",
+  "strip_header_lines": true
+ },
+ "indira-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "ind",
+  "title": "इंदिरा एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "jaya-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "jae",
+  "title": "जया एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "jitiya-vrat-katha": {
+  "action": "skip",
+  "reason": "लोक-व्रत (जिकिया/छठ-परिवार), कोई टाइल नहीं"
+ },
+ "jyeshtha-sankashti-ganesh-chaturthi-vrat-katha": {
+  "action": "import",
+  "deity": "Ganesha",
+  "prefix": "jyesk",
+  "title": "ज्येष्ठ संकष्टी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "kalyavan-vadh": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "kalv",
+  "title": "कल्यवन वध की कथा",
+  "strip_header_lines": true
+ },
+ "kamada-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "kada",
+  "title": "कामदा एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "kamika-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "kame",
+  "title": "कामिका एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-1": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-10": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-11": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-12": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-13": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-14": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-15": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-16": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-17": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-18": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-19": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-2": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-20": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-21": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-22": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-23": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-24": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-25": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-26": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-27": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-28": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-29": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-3": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-30": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-31": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-32": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-33": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-34": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-35": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-4": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-5": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-6": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-7": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-8": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-mas-mahatmya-katha-adhyaya-9": {
+  "action": "bundle",
+  "bundle": "content/Katha/kartik_mas_matmya_katha (35 अध्याय)"
+ },
+ "kartik-sankashti-ganesh-chaturthi-vrat-katha": {
+  "action": "import",
+  "deity": "Ganesha",
+  "prefix": "kask",
+  "title": "कार्तिक संकष्टी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "karwa-chauth-vrat-katha": {
+  "action": "skip",
+  "reason": "deferred: कोई Karwa/सौभाग्य टाइल नहीं; कथाएँ Draupadi/Savitri इत्यादि पर"
+ },
+ "karwa-chauth-vrat-katha-2": {
+  "action": "skip",
+  "reason": "deferred: कोई Karwa/सौभाग्य टाइल नहीं; कथाएँ Draupadi/Savitri इत्यादि पर"
+ },
+ "karwa-chauth-vrat-katha-3": {
+  "action": "skip",
+  "reason": "deferred: कोई Karwa/सौभाग्य टाइल नहीं; कथाएँ Draupadi/Savitri इत्यादि पर"
+ },
+ "katha-hanuman-gatha": {
+  "action": "import",
+  "deity": "Hanuman",
+  "prefix": "hngt",
+  "title": "हनुमान गथा",
+  "strip_header_lines": true
+ },
+ "khatu-shyam-katha": {
+  "action": "import",
+  "deity": "Khatu Shyam",
+  "prefix": "ktsk",
+  "title": "खाटू श्याम जी की कथा",
+  "strip_header_lines": true
+ },
+ "kokila-vrat-katha": {
+  "action": "skip",
+  "reason": "लोक-व्रत कथा (कोकिला), कोई स्पष्ट टाइल नहीं"
+ },
+ "kunti-ne-shrikrishna-se-upahar-mein-dukh-kyon-manga": {
+  "action": "import",
+  "deity": "Krishna",
+  "prefix": "knks",
+  "title": "कुंती और श्रीकृष्ण की कथा",
+  "strip_header_lines": true
+ },
+ "maa-baglamukhi-pauranik-katha": {
+  "action": "skip",
+  "reason": "deferred: कोई Bagalamukhi टाइल नहीं"
+ },
+ "mahalakshmi-vrat-katha": {
+  "action": "import",
+  "deity": "Lakshmi",
+  "prefix": "mlak",
+  "title": "महालक्ष्मी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "mangla-gauri-vrat-katha": {
+  "action": "import",
+  "deity": "Parvati",
+  "prefix": "mglg",
+  "title": "मंगला गौरी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "mohini-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "moh",
+  "title": "मोहिनी एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "nag-panchami-ki-pauranik-katha": {
+  "action": "skip",
+  "reason": "deferred: कोई Naga टाइल नहीं"
+ },
+ "nal-damyanti-katha": {
+  "action": "skip",
+  "reason": "महाभारत प्रसंग, कोई देवता टाइल नहीं"
+ },
+ "narasimha-avatar-pauranik-katha": {
+  "action": "skip",
+  "reason": "3-श्लोक खंड, स्वसंपूर्ण कथा नहीं"
+ },
+ "narmadeshwar-shivling-banane-ki-pauranik-katha": {
+  "action": "import",
+  "deity": "Shiva",
+  "prefix": "narmd",
+  "title": "नर्मदेश्वर शिवलिंग की कथा",
+  "strip_header_lines": true
+ },
+ "nirjala-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "nirj",
+  "title": "निर्जला एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "padmini-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "padm",
+  "title": "पद्मिनी एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "papankusha-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "papk",
+  "title": "पापकुशा एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "papmochani-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "pamoc",
+  "title": "पापमोचनी एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "parama-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "param",
+  "title": "पारमा एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "parshva-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "parsh",
+  "title": "पारश्व एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "pativrata-sati-mata-ansuiya-ki-katha": {
+  "action": "skip",
+  "reason": "लोक-कथा (अंसुइया), कोई टाइल नहीं"
+ },
+ "paush-sankashti-ganesh-chaturthi-vrat-katha": {
+  "action": "import",
+  "deity": "Ganesha",
+  "prefix": "pask",
+  "title": "पौष संकष्टी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "pausha-putrada-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "paupe",
+  "title": "पौष पुत्रदा एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "prerak-katha-main-na-hota-too-kiya-hota": {
+  "action": "skip",
+  "reason": "आधुनिक प्रेरक वेब-कथा, परंपरागत ग्रंथ नहीं"
+ },
+ "prerak-katha-narayan-nam-ki-mahima": {
+  "action": "skip",
+  "reason": "प्रेरक वेब-कथा श्रेणी; संकलन-स्वरूप"
+ },
+ "prerak-katha-shiv-ke-sath-ye-4-cheejen-jarur-dikhengi": {
+  "action": "skip",
+  "reason": "आधुनिक प्रेरक वेब-कथा, परंपरागत ग्रंथ नहीं"
+ },
+ "prerak-katha-shri-krishn-mor-se-tera-aankh-sadaiv-mere-shish-par-hoga": {
+  "action": "skip",
+  "reason": "आधुनिक प्रेरक वेब-कथा, परंपरागत ग्रंथ नहीं"
+ },
+ "prerak-katha-vivah-ke-card-pe-ladaka-chiranjiv-aur-ladaki-ayushmati-kyon": {
+  "action": "skip",
+  "reason": "आधुनिक प्रेरक वेब-कथा, परंपरागत ग्रंथ नहीं"
+ },
+ "purushottam-mas-mahatmya-katha": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-1": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-10": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-11": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-12": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-13": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-14": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-15": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-16": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-17": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-18": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-19": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-2": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-20": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-21": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-22": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-23": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-24": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-25": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-26": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-27": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-28": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-29": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-3": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-30": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-4": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-5": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-6": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-7": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-8": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "purushottam-mas-mahatmya-katha-adhyaya-9": {
+  "action": "bundle",
+  "bundle": "content/Katha/purushottam_mas_matmya_katha (प्रस्तावना + 30 अध्याय)"
+ },
+ "pushtipati-vinayak-mahatmy": {
+  "action": "import",
+  "deity": "Ganesha",
+  "prefix": "pvmt",
+  "title": "पुष्टिमार्गी विनायक माहात्म्य",
+  "strip_header_lines": true
+ },
+ "putrada-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "putre",
+  "title": "पुत्रदा एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "raja-anaranya-ki-katha": {
+  "action": "import",
+  "deity": "Shiva",
+  "prefix": "anrany",
+  "title": "अनारण्य व्रत कथा",
+  "strip_header_lines": true
+ },
+ "raja-muchkund-ki-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "much",
+  "title": "राजा मुचकुंद की कथा",
+  "strip_header_lines": true
+ },
+ "raksha-bandhan-katha": {
+  "action": "skip",
+  "reason": "deferred: कोई Indra/Indrani टाइल नहीं"
+ },
+ "ram-ke-rajtilak-me-nimantran-se-chhute-bhagwan-chitragupt": {
+  "action": "import",
+  "deity": "Rama",
+  "prefix": "rrtm",
+  "title": "राम के राजतिलक में निमंत्रण की कथा",
+  "strip_header_lines": true
+ },
+ "rama-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "ram",
+  "title": "रमा एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "rishi-panchami-vrat-katha": {
+  "action": "skip",
+  "reason": "कोई स्पष्ट देवता टाइल नहीं"
+ },
+ "rohini-shakat-bhed-dasharath-rachit-shani-stotr-katha": {
+  "action": "import",
+  "deity": "Shani",
+  "prefix": "rshst",
+  "title": "दशरथ रचित शनि स्तोत्र की कथा",
+  "strip_header_lines": true
+ },
+ "rukmani-mandir-pauranik-katha": {
+  "action": "import",
+  "deity": "Krishna",
+  "prefix": "rkmnd",
+  "title": "रुक्मिणी मंदिर की पौराणिक कथा",
+  "strip_header_lines": true
+ },
+ "sakat-chauth-pauranik-vrat-katha": {
+  "action": "skip",
+  "reason": "विविध रूपक संस्करण; व्रत-देवता स्पष्ट नहीं"
+ },
+ "sakat-chauth-pauranik-vrat-katha-ek-sahukar-aur-ek-sahukarni": {
+  "action": "skip",
+  "reason": "विविध रूपक संस्करण; व्रत-देवता स्पष्ट नहीं"
+ },
+ "sakat-chauth-pauranik-vrat-katha-shri-mahadev-parvati": {
+  "action": "skip",
+  "reason": "विविध रूपक संस्करण; व्रत-देवता स्पष्ट नहीं"
+ },
+ "sankata-mata-vrat-katha": {
+  "action": "skip",
+  "reason": "content/Katha/santoshi_mata_vrat_katha.yaml पहले से Santoshi व्रत कथा देता है"
+ },
+ "saphala-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "saph",
+  "title": "सफला एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "savitri-vrat-katha-in-odia": {
+  "action": "skip",
+  "reason": "ओडिया भाषा संस्करण; कोई Savitri टाइल नहीं"
+ },
+ "shani-pradosh-vrat-katha": {
+  "action": "import",
+  "deity": "Shiva",
+  "prefix": "shanipr",
+  "title": "शनि प्रदोष व्रत कथा",
+  "strip_header_lines": true
+ },
+ "shat-tila-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "satil",
+  "title": "शाततिला एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "sheetala-ashtami-vrat-katha": {
+  "action": "import",
+  "deity": "Sheetala",
+  "prefix": "stlm",
+  "title": "शीतला अष्टमी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "shivaratri-vrat-katha": {
+  "action": "import",
+  "deity": "Shiva",
+  "prefix": "shvrt",
+  "title": "महाशिवरात्रि व्रत कथा",
+  "strip_header_lines": true
+ },
+ "shravan-sankashti-ganesh-chaturthi-vrat-katha": {
+  "action": "import",
+  "deity": "Ganesha",
+  "prefix": "shrsk",
+  "title": "श्रावण संकष्टी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "shri-bhimashankar-jyotirlinga-utpatti-pauranik-katha": {
+  "action": "import",
+  "deity": "Shiva",
+  "prefix": "bhim",
+  "title": "भीमाशंकर ज्योतिर्लिंग उत्पत्ति कथा",
+  "strip_header_lines": true
+ },
+ "shri-brihaspati-dev-ji-vrat-katha-in-hindi-vol2": {
+  "action": "import",
+  "deity": "Brihaspati",
+  "prefix": "bribv",
+  "title": "श्री बृहस्पति देव व्रत कथा (भाग २)",
+  "strip_header_lines": true,
+  "filename": "brihaspati_vrat_katha_part2.yaml"
+ },
+ "shri-nageshwar-jyotirlinga-utpatti-pauranik-katha": {
+  "action": "import",
+  "deity": "Shiva",
+  "prefix": "nagsh",
+  "title": "नागेश्वर ज्योतिर्लिंग उत्पत्ति कथा",
+  "strip_header_lines": true
+ },
+ "shri-somnath-jyotirlinga-utpatti-pauranik-katha": {
+  "action": "import",
+  "deity": "Shiva",
+  "prefix": "somna",
+  "title": "सोमनाथ ज्योतिर्लिंग उत्पत्ति कथा",
+  "strip_header_lines": true
+ },
+ "shri-trimbakeshwar-jyotirlinga-utpatti-pauranik-katha": {
+  "action": "import",
+  "deity": "Shiva",
+  "prefix": "trimb",
+  "title": "त्र्यंबकेश्वर ज्योतिर्लिंग उत्पत्ति कथा",
+  "strip_header_lines": true
+ },
+ "shri-vishnu-matsyavatar-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "mats",
+  "title": "श्री विष्णु मत्स्य अवतार कथा",
+  "strip_header_lines": true
+ },
+ "sita-navmi-pauranik-katha": {
+  "action": "import",
+  "deity": "Sita",
+  "prefix": "snvm",
+  "title": "सीता नवमी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "som-pradosh-vrat-katha": {
+  "action": "import",
+  "deity": "Shiva",
+  "prefix": "sompr",
+  "title": "सोम प्रदोष व्रत कथा",
+  "strip_header_lines": true
+ },
+ "somvati-amavasya-vrat-katha": {
+  "action": "import",
+  "deity": "Shiva",
+  "prefix": "smvat",
+  "title": "सोमवती अमावस्या व्रत कथा",
+  "strip_header_lines": true
+ },
+ "sree-poornathrayeesa-mandir-pauranik-katha": {
+  "action": "skip",
+  "reason": "deferred: कोई Venkateswara/केरल मंदिर टाइल नहीं"
+ },
+ "teja-dashmi-katha": {
+  "action": "skip",
+  "reason": "deferred: कोई Teja ji लोक-देवता टाइल नहीं"
+ },
+ "tesu-jhenji-vivah-pauranik-katha": {
+  "action": "skip",
+  "reason": "लोक-विवेह कथा, कोई टाइल नहीं"
+ },
+ "trisparsha-ekadashi-mahayog-katha": {
+  "action": "skip",
+  "reason": "3-श्लोक खंड, स्वसंपूर्ण कथा नहीं"
+ },
+ "tulsi-vivah-pauranik-katha": {
+  "action": "import",
+  "deity": "Tulsi",
+  "prefix": "tluvh",
+  "title": "तुलसी विवाह कथा",
+  "strip_header_lines": true
+ },
+ "vaikuntha-chaturdashi-pauranik-katha": {
+  "action": "skip",
+  "reason": "3-श्लोक खंड, स्वसंपूर्ण कथा नहीं"
+ },
+ "vaishakh-sankashti-ganesh-chaturthi-vrat-katha": {
+  "action": "import",
+  "deity": "Ganesha",
+  "prefix": "vask",
+  "title": "वैशाख संकष्टी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "vamana-avatar-pauranik-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "vama",
+  "title": "श्री विष्णु वामन अवतार कथा",
+  "strip_header_lines": true
+ },
+ "varalakshmi-vrat-katha": {
+  "action": "import",
+  "deity": "Lakshmi",
+  "prefix": "vrlk",
+  "title": "वरलक्ष्मी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "varuthini-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "varu",
+  "title": "वरुथिनी एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "vat-savitri-vrat-katha": {
+  "action": "skip",
+  "reason": "कोई Savitri टाइल नहीं"
+ },
+ "vijaya-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "vije",
+  "title": "विजया एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "vijaya-parvati-vrat-katha": {
+  "action": "import",
+  "deity": "Parvati",
+  "prefix": "vjpv",
+  "title": "विजया पार्वती व्रत कथा",
+  "strip_header_lines": true
+ },
+ "yogini-ekadashi-vrat-katha": {
+  "action": "import",
+  "deity": "Narayana",
+  "prefix": "yogi",
+  "title": "योगिनी एकादशी व्रत कथा",
+  "strip_header_lines": true
+ },
+ "the-great-mystery-of-jagannath-mahaprabhu": {
+  "action": "import",
+  "deity": "Jagannath",
+  "prefix": "jgmry",
+  "title": "जगन्नाथ महाप्रभु का रहस्य",
+  "strip_header_lines": true
+ },
+ "indu-purnima": {
+  "action": "skip",
+  "reason": "उत्सव-माहात्म्य पृष्ठ; व्रत-देवता स्पष्ट नहीं"
+ },
+ "shri-satyanarayan-katha-chaturth-adhyay": {
+  "action": "skip",
+  "reason": "श्री सत्यनारायण कथा श्रृंखला में अध्याय-1 अनुपलब्ध (repo में अध्याय-1 पहले से); अपूर्ण बैच"
+ },
+ "shri-satyanarayan-katha-dwitiya-adhyay": {
+  "action": "skip",
+  "reason": "श्री सत्यनारायण कथा श्रृंखला में अध्याय-1 अनुपलब्ध (repo में अध्याय-1 पहले से); अपूर्ण बैच"
+ },
+ "shri-satyanarayan-katha-pancham-adhyay": {
+  "action": "skip",
+  "reason": "श्री सत्यनारायण कथा श्रृंखला में अध्याय-1 अनुपलब्ध (repo में अध्याय-1 पहले से); अपूर्ण बैच"
+ },
+ "shri-satyanarayan-katha-tritiya-adhyay": {
+  "action": "skip",
+  "reason": "श्री सत्यनारायण कथा श्रृंखला में अध्याय-1 अनुपलब्ध (repo में अध्याय-1 पहले से); अपूर्ण बैच"
+ }
+}

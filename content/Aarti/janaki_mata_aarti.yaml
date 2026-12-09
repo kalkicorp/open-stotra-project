@@ -1,0 +1,28 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/janaki-mata-aarti (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "janaki_mata_aarti_001"
+deity: "Sita"
+category: "Aarti"
+title: "जानकी माता आरती"
+author: "Traditional"
+tags: ["janaki mata aarti"]
+verses:
+  - vId: "jmk_v1"
+    label: "जानकी माता आरती"
+    text: "आरती कीजै श्रीजनक लली की।\nराममधुपमन कमल कली की॥"
+  - vId: "jmk_v2"
+    text: "आरती कीजै श्रीजनक लली की...॥"
+  - vId: "jmk_v3"
+    text: "रामचन्द्र, मुखचन्द्र चकोरी।\nअन्तर साँवर बाहर गोरी।\nसकल सुमन्गल सुफल फली की॥"
+  - vId: "jmk_v4"
+    text: "आरती कीजै श्रीजनक लली की...॥"
+  - vId: "jmk_v5"
+    text: "पिय दृगमृग जुग-वन्धन डोरी,\nपीय प्रेम रस-राशि किशोरी।\nपिय मन गति विश्राम थली की॥"
+  - vId: "jmk_v6"
+    text: "आरती कीजै श्रीजनक लली की...॥"
+  - vId: "jmk_v7"
+    text: "रूप-रास गुननिधि जग स्वामिनि,\nप्रेम प्रवीन राम अभिरामिनि।\nसरबस धन हरिचन्द अली की॥"
+  - vId: "jmk_r1"
+    label: "ध्रुव"
+    text: "आरती कीजै श्रीजनक लली की...॥"

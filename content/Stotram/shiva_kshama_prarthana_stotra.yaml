@@ -1,0 +1,26 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/shiv-kshama-prarthana-stotra (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "shiva_kshama_prarthana_stotra_001"
+deity: "Shiva"
+category: "Stotram"
+title: "शिव क्षमा प्रार्थना स्तोत्रम्"
+author: "Traditional"
+tags: ["shiv kshama prarthana stotra"]
+verses:
+  - vId: "skpa_v1"
+    text: "मृत्युञ्जय महारुद्र त्राहि मां शरणागतम्\nजन्म मृत्युजरारोगैः पीड़ितं कर्म बन्धनैः ॥१॥मन्त्रेणाक्षर हीनेन पुष्पेण विफलेन च\nपूजितोसि महादेव तत्सर्वं क्षम्यतां मम ॥२॥"
+  - vId: "skpa_v2"
+    text: "करचरण कृतं वाक्कायजं कर्मजं वा\nश्रवननयंजं वा मानसं वापराधम् ॥३॥"
+  - vId: "skpa_v3"
+    text: "विहितमविहितं वा सर्वमेतत क्षमस्व\nजय जय करुणाब्धे श्री महादेवशम्भो ॥४॥"
+  - vId: "skpa_v4"
+    text: "आवाहनं न जानामि न जानामि तवार्चनम्\nपूजां चैव न जानामि क्षमस्व महेश्वरः ॥५॥"
+  - vId: "skpa_v5"
+    text: "अन्यथा शरणं नास्ति, त्वमेव शरणं मम्।\nतस्मात्कारूणयभावेन रक्षस्व पार्वतीनाथः ॥६॥"
+  - vId: "skpa_v6"
+    text: "गतं पापं गतं दुःखं गतं दारिद्रयमेव च\nआगता सुख सम्पतिः पुण्याच्च तव दर्शनात् ॥७॥"
+  - vId: "skpa_v7"
+    text: "मन्त्रहीनं क्रियाहीनं भक्तिहीनं सुरेश्वर !\nयत्पूजितम् मया देव परिपूर्ण तदस्तु मे ॥८॥"
+  - vId: "skpa_v8"
+    text: "हरहर महादेव यदक्षरंपदं भ्रष्टं मात्राहीनं च यद्भवेत्।\nतत्सर्वं क्षम्यतां देव प्रसीद शिवशंकर ॥९॥"

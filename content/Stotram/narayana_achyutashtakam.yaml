@@ -1,0 +1,28 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/achyutashtakam-acyutam-keshavam-ramanarayanam (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "narayana_achyutashtakam_001"
+deity: "Narayana"
+category: "Stotram"
+title: "अच्युताष्टकम्"
+author: "Adi Shankaracharya"
+tags: ["achyutashtakam acyutam keshavam ramanarayanam"]
+verses:
+  - vId: "nacu_v1"
+    text: "अच्युतं केशवं रामनारायणं\nकृष्णदामोदरं वासुदेवं हरिम् ।\nश्रीधरं माधवं गोपिकावल्लभं\nजानकीनायकं रामचंद्रं भजे ॥1॥अच्युतं केशवं सत्यभामाधवं\nमाधवं श्रीधरं राधिकाराधितम् ।\nइन्दिरामन्दिरं चेतसा सुन्दरं\nदेवकीनन्दनं नन्दजं सन्दधे ॥२॥"
+  - vId: "nacu_v2"
+    text: "विष्णवे जिष्णवे शाङ्खिने चक्रिणे\nरुक्मिणिरागिणे जानकीजानये ।\nबल्लवीवल्लभायार्चितायात्मने\nकंसविध्वंसिने वंशिने ते नमः ॥३॥"
+  - vId: "nacu_v3"
+    text: "कृष्ण गोविन्द हे राम नारायण\nश्रीपते वासुदेवाजित श्रीनिधे ।\nअच्युतानन्त हे माधवाधोक्षज\nद्वारकानायक द्रौपदीरक्षक ॥४॥"
+  - vId: "nacu_v4"
+    text: "राक्षसक्षोभितः सीतया शोभितो\nदण्डकारण्यभूपुण्यताकारणः ।\nलक्ष्मणेनान्वितो वानरौः सेवितोऽगस्तसम्पूजितो\nराघव पातु माम् ॥५॥"
+  - vId: "nacu_v5"
+    text: "धेनुकारिष्टकानिष्टकृद्द्वेषिहा\nकेशिहा कंसहृद्वंशिकावादकः ।\nपूतनाकोपकःसूरजाखेलनो\nबालगोपालकः पातु मां सर्वदा ॥६॥"
+  - vId: "nacu_v6"
+    text: "विद्युदुद्योतवत्प्रस्फुरद्वाससं\nप्रावृडम्भोदवत्प्रोल्लसद्विग्रहम् ।\nवन्यया मालया शोभितोरःस्थलं\nलोहिताङ्घ्रिद्वयं वारिजाक्षं भजे ॥७॥"
+  - vId: "nacu_v7"
+    text: "कुञ्चितैः कुन्तलैर्भ्राजमानाननं\nरत्नमौलिं लसत्कुण्डलं गण्डयोः ।\nहारकेयूरकं कङ्कणप्रोज्ज्वलं\nकिङ्किणीमञ्जुलं श्यामलं तं भजे ॥८॥"
+  - vId: "nacu_v8"
+    text: "अच्युतस्याष्टकं यः पठेदिष्टदं\nप्रेमतः प्रत्यहं पूरुषः सस्पृहम् ।\nवृत्ततः सुन्दरं कर्तृविश्वम्भरस्तस्य\nवश्यो हरिर्जायते सत्वरम् ॥९॥"
+  - vId: "nacu_v9"
+    text: "श्री शङ्कराचार्य कृतं!"

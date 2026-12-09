@@ -1,0 +1,22 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/shri-shani-dev-aarti-keejai-narasinh-kunwar-ki (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "shani_narsinh_kunwar_aarti_001"
+deity: "Shani"
+category: "Aarti"
+title: "श्री शनि देव: आरती कीजै नरसिंह कुंवर की"
+author: "Traditional"
+tags: ["shri shani dev aarti keejai narasinh kunwar ki"]
+verses:
+  - vId: "snr_v1"
+    text: "आरती कीजै नरसिंह कुंवर की ।\nवेद विमल यश गाउँ मेरे प्रभुजी ॥पहली आरती प्रह्लाद उबारे ।\nहिरणाकुश नख उदर विदारे ॥"
+  - vId: "snr_v2"
+    text: "दुसरी आरती वामन सेवा ।\nबल के द्वारे पधारे हरि देवा ॥"
+  - vId: "snr_v3"
+    text: "तीसरी आरती ब्रह्म पधारे ।\nसहसबाहु के भुजा उखारे ॥"
+  - vId: "snr_v4"
+    text: "चौथी आरती असुर संहारे ।\nभक्त विभीषण लंक पधारे ॥"
+  - vId: "snr_v5"
+    text: "पाँचवीं आरती कंस पछारे ।\nगोपी ग्वाल सखा प्रतिपाले ॥"
+  - vId: "snr_v6"
+    text: "तुलसी को पत्र कंठ मणि हीरा ।\nहरषि-निरखि गावे दास कबीरा ॥"

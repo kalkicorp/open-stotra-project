@@ -1,0 +1,26 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/raghuvar-shri-ramchandra-ji (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "raghuvir_aarti_001"
+deity: "Rama"
+category: "Aarti"
+title: "आरती: रघुवर श्री रामचन्द्र जी।"
+author: "Traditional"
+tags: ["raghuvar shri ramchandra ji"]
+verses:
+  - vId: "rvg_v1"
+    text: "दशरथ तनय कौशल्या नन्दन,\nसुर मुनि रक्षक दैत्य निकन्दन॥"
+  - vId: "rvg_v2"
+    text: "अनुगत भक्त भक्त उर चन्दन,\nमर्यादा पुरुषोत्तम वर की॥"
+  - vId: "rvg_v3"
+    text: "निर्गुण सगुण अनूप रूप निधि,\nसकल लोक वन्दित विभिन्न विधि॥"
+  - vId: "rvg_v4"
+    text: "हरण शोक-भय दायक नव निधि,\nमाया रहित दिव्य नर वर की॥"
+  - vId: "rvg_v5"
+    text: "जानकी पति सुर अधिपति जगपति,\nअखिल लोक पालक त्रिलोक गति॥"
+  - vId: "rvg_v6"
+    text: "विश्व वन्द्य अवन्ह अमित गति,\nएक मात्र गति सचराचर की॥"
+  - vId: "rvg_v7"
+    text: "शरणागत वत्सल व्रतधारी,\nभक्त कल्प तरुवर असुरारी॥"
+  - vId: "rvg_v8"
+    text: "नाम लेत जग पावनकारी,\nवानर सखा दीन दुख हर की॥"

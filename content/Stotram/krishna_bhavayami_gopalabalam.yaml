@@ -1,0 +1,20 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/bhavayami-gopalabalam (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "krishna_bhavayami_gopalabalam_001"
+deity: "Krishna"
+category: "Stotram"
+title: "भावयामि गोपालबालम्"
+author: "Traditional"
+tags: ["bhavayami gopalabalam"]
+verses:
+  - vId: "kbgb_v1"
+    text: "भावयामि गोपालबालं मन-\nस्सेवितं तत्पदं चिन्तयेहं सदा ॥\nभावयामि गोपालबालं मन-\nस्सेवितं तत्पदं चिन्तयेहं सदा ॥कटि घटित मेखला खचितमणि घण्टिका-\nपटल निनदेन विभ्राजमानम् ।\nकुटिल पद घटित सङ्कुल शिञ्जितेनतं\nचटुल नटना समुज्ज्वल विलासम् ॥"
+  - vId: "kbgb_v2"
+    text: "भावयामि गोपालबालं मन-\nस्सेवितं तत्पदं चिन्तयेहं सदा ॥"
+  - vId: "kbgb_v3"
+    text: "निरतकर कलित नवनीतं ब्रह्मादि\nसुर निकर भावना शोभित पदम् ।\nतिरुवेङ्कटाचल स्थितम् अनुपमं हरिं\nपरम पुरुषं गोपालबालम् ॥"
+  - vId: "kbgb_v4"
+    text: "भावयामि गोपालबालं मन-\nस्सेवितं तत्पदं चिन्तयेहं सदा ॥"
+  - vId: "kbgb_v5"
+    text: "भावयामि गोपालबालं मन-\nस्सेवितं तत्पदं चिन्तयेहं सदा ॥\nभावयामि गोपालबालं मन-\nस्सेवितं तत्पदं चिन्तयेहं सदा ॥"

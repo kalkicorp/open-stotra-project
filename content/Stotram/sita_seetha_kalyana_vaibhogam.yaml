@@ -1,0 +1,22 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/seetha-kalyana-vaibhogame (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "sita_seetha_kalyana_vaibhogam_001"
+deity: "Sita"
+category: "Stotram"
+title: "सीता कल्याण वैभोगम्"
+author: "Thyagaraja"
+tags: ["seetha kalyana vaibhogame"]
+verses:
+  - vId: "skvb_v1"
+    text: "सीता कल्याण वैभोगमे\nराम कल्याण वैभोगमेपवनज स्तुति पात्र पावन चरित्र\nरवि सोम वर नेत्र रमणीय गात्र"
+  - vId: "skvb_v2"
+    text: "भक्त जन परिपाल भरित शर जाल\nभुक्ति मुक्तिद लील भू-देव पाल"
+  - vId: "skvb_v3"
+    text: "पाम(रा)सुर भीम परिपूर्ण काम\nश्याम जग(द)भिराम साकेत धाम"
+  - vId: "skvb_v4"
+    text: "सर्व लो(का)धार सम(रै)क वीर\nगर्व मानव दूर कन(का)ग धीर"
+  - vId: "skvb_v5"
+    text: "निग(मा)गम विहार निरुपम शरीर\nनग ध(रा)घ विदार नत लो(का)धार"
+  - vId: "skvb_v6"
+    text: "परमेश नुत गीत भव जलधि पोत\nतरणि कुल सञ्जात त्यागराज नुत"

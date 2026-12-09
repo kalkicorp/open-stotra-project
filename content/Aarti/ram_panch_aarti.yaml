@@ -1,0 +1,20 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/shri-ramchandra-ji-2 (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "ram_panch_aarti_001"
+deity: "Rama"
+category: "Aarti"
+title: "आरती: श्री रामचन्द्र जी।"
+author: "Traditional"
+tags: ["shri ramchandra ji 2"]
+verses:
+  - vId: "rpa_v1"
+    text: "पहली आरती पुष्पन की माला।\nकाली नाग नाथ लाये गोपाला॥"
+  - vId: "rpa_v2"
+    text: "दूसरी आरती देवकी नन्दन।\nभक्त उबारन कंस निकन्दन॥"
+  - vId: "rpa_v3"
+    text: "तीसरी आरती त्रिभुवन मोहे।\nरत्‍‌न सिंहासन सीता रामजी सोहे॥"
+  - vId: "rpa_v4"
+    text: "चौथी आरती चहुं युग पूजा।\nदेव निरंजन स्वामी और न दूजा॥"
+  - vId: "rpa_v5"
+    text: "पांचवीं आरती राम को भावे।\nरामजी का यश नामदेव जी गावें॥"

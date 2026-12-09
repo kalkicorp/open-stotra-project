@@ -1,0 +1,24 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/jagannath-pratah-smaran-stotram (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "jagannath_pratah_smaran_stotra_001"
+deity: "Jagannath"
+category: "Stotram"
+title: "जगन्नाथ प्रातः स्मरण स्तोत्रम्"
+author: "Traditional"
+tags: ["jagannath pratah smaran stotram"]
+verses:
+  - vId: "jpss_v1"
+    text: "नीलाम्बुद-श्यामल-कान्ति-कान्तं, नीलाम्बुधेर्नीलगिरौ बसन्तम् ।\nलीलामयं नील-सरोज नेत्रं, देवं जगन्नाथमहं स्मरामि ॥१॥संसार-धातारमनन्त-रूपं, वेदान्त-वेद्यं हृत-पाप-तापम् ।\nप्रातश्च सायं च तमेकनाथं, बन्दे जगन्नाथमनाथनाथम् ॥२॥"
+  - vId: "jpss_v2"
+    text: "दीनार्त्ति-नाशं करुणा-विलासं, सत्य-प्रकाशं हृदयैक-बासम् ।\nश्रीशं परेशं जगदीशमीशं, बन्दे जगन्नाथमनाथ-नाथम् ॥३॥"
+  - vId: "jpss_v3"
+    text: "हिरण्यपूर्वं कशिपुं निहन्तं, सत्ये धृतं येन नृसिंह-रूपम् ।\nतमेवमाद्यं पुरुषाग्रगण्यं, श्रीमज्जगन्नाथमहं प्रपद्ये ॥४॥"
+  - vId: "jpss_v4"
+    text: "त्रेतायुगे रावणमेव हन्तुं, रामस्वरूपं धृतवन्तमेकम् ।\nधर्मावतारं भुवनैकवन्दयं, देवं जगन्नाथमहं स्मरामि ॥५॥"
+  - vId: "jpss_v5"
+    text: "यो द्वापरे दैत्यविनाशनाय, दधौ सुरम्यं यदुनाथ-वेशम् ।\nतं राधिका-नाथमनाथ-नाथं, देवं जगन्नाथमहं भजामि ॥६॥\nBhakti Bharat Lyrics"
+  - vId: "jpss_v6"
+    text: "हन्तुं नराणामिह पाप-तापं, कलौ धृतं येन हरेः स्वरूपम् ।\nप्रातश्च सायं च तमेकनाथं, देवं जगन्नाथमहं स्मरामि ॥७॥"
+  - vId: "jpss_v7"
+    text: "हे देव-देव ! प्रभु विश्वनाथ ! श्रीमज्जगन्नाथ! जगद् वरेण्य ! ।\nमोहान्धकारैव विनाश-सूर्य्यं, प्रातस्त्वदीयं पद-पद्ममीड़े ॥८॥\nLyrics: Acharya Harekrishna Shatpathi"

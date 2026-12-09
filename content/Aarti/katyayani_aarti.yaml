@@ -1,0 +1,20 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/katyayani-aarti (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "katyayani_aarti_001"
+deity: "Durga"
+category: "Aarti"
+title: "आरती देवी कात्यायनी"
+author: "Traditional"
+tags: ["katyayani aarti"]
+verses:
+  - vId: "kya_v1"
+    text: "॥ आरती देवी कात्यायनी जी की ॥जय जय अम्बे जय कात्यायनी।जय जग माता जग की महारानी॥\nबैजनाथ स्थान तुम्हारा।वहावर दाती नाम पुकारा॥"
+  - vId: "kya_v2"
+    text: "कई नाम है कई धाम है।यह स्थान भी तो सुखधाम है॥\nहर मन्दिर में ज्योत तुम्हारी।कही योगेश्वरी महिमा न्यारी॥"
+  - vId: "kya_v3"
+    text: "हर जगह उत्सव होते रहते।हर मन्दिर में भगत है कहते॥\nकत्यानी रक्षक काया की।ग्रंथि काटे मोह माया की॥"
+  - vId: "kya_v4"
+    text: "भक्ति भारत झूठे मोह से छुडाने वाली।अपना नाम जपाने वाली॥\nबृहस्पतिवार को पूजा करिए।ध्यान कात्यानी का धरिये॥"
+  - vId: "kya_v5"
+    text: "हर संकट को दूर करेगी।भंडारे भरपूर करेगी॥\nजो भी माँ को भक्त पुकारे।कात्यायनी सब कष्ट निवारे॥"

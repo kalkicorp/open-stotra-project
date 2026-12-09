@@ -1,0 +1,24 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/jankinatha-ji-ki-aarti (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "jankinath_aarti_001"
+deity: "Rama"
+category: "Aarti"
+title: "श्री जानकीनाथ जी की आरती"
+author: "Traditional"
+tags: ["jankinatha ji ki aarti"]
+verses:
+  - vId: "jkn_v1"
+    text: "ॐ जय जानकीनाथा,\nजय श्री रघुनाथा ।\nदोउ कर जोरें बिनवौं,\nप्रभु! सुनिये बाता ॥ ॐ जय..॥तुम रघुनाथ हमारे,\nप्राण पिता माता ।\nतुम ही सज्जन-संगी,\nभक्ति मुक्ति दाता ॥ ॐ जय..॥"
+  - vId: "jkn_v2"
+    text: "लख चौरासी काटो,\nमेटो यम त्रासा ।\nनिशदिन प्रभु मोहि रखिये,\nअपने ही पासा ॥ ॐ जय..॥"
+  - vId: "jkn_v3"
+    text: "राम भरत लछिमन,\nसँग शत्रुहन भैया ।\nजगमग ज्योति विराजै,\nशोभा अति लहिया ॥ ॐ जय..॥"
+  - vId: "jkn_v4"
+    text: "हनुमत नाद बजावत,\nनेवर झमकाता ।\nस्वर्णथाल कर आरती,\nकरत कौशल्या माता ॥ ॐ जय..॥"
+  - vId: "jkn_v5"
+    text: "सुभग मुकुट सिर, धनु सर,\nकर शोभा भारी ।\nमनीराम दर्शन करि,\nपल-पल बलिहारी ॥ ॐ जय..॥"
+  - vId: "jkn_v6"
+    text: "जय जानकिनाथा,\nहो प्रभु जय श्री रघुनाथा ।\nहो प्रभु जय सीता माता,\nहो प्रभु जय लक्ष्मण भ्राता ॥ ॐ जय..॥"
+  - vId: "jkn_v7"
+    text: "हो प्रभु जय चारौं भ्राता,\nहो प्रभु जय हनुमत दासा ।\nदोउ कर जोड़े विनवौं,\nप्रभु मेरी सुनो बाता ॥ ॐ जय..॥"

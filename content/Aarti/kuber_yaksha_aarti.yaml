@@ -1,0 +1,31 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/shri-kuber-aarti (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "kuber_yaksha_aarti_001"
+deity: "Kuber"
+category: "Aarti"
+title: "आरती: भगवान श्री कुबेर जी"
+author: "Traditional"
+tags: ["shri kuber aarti"]
+verses:
+  - vId: "kuy_v1"
+    label: "ऊँ जै यक्ष कुबेर हरे..."
+    text: "शिव भक्तों में भक्त कुबेर बड़े,\nस्वामी भक्त कुबेर बड़े ।\nदैत्य दानव मानव से,\nकई-कई युद्ध लड़े ॥"
+  - vId: "kuy_v2"
+    label: "ऊँ जै यक्ष कुबेर हरे..."
+    text: "स्वर्ण सिंहासन बैठे,\nसिर पर छत्र फिरे,\nस्वामी सिर पर छत्र फिरे ।\nयोगिनी मंगल गावैं,\nसब जय जय कार करैं ॥"
+  - vId: "kuy_v3"
+    label: "ऊँ जै यक्ष कुबेर हरे..."
+    text: "गदा त्रिशूल हाथ में,\nशस्त्र बहुत धरे,\nस्वामी शस्त्र बहुत धरे ।\nदुख भय संकट मोचन,\nधनुष टंकार करें ॥"
+  - vId: "kuy_v4"
+    label: "ऊँ जै यक्ष कुबेर हरे..."
+    text: "भांति भांति के व्यंजन बहुत बने,\nस्वामी व्यंजन बहुत बने ।\nमोहन भोग लगावैं,\nसाथ में उड़द चने ॥"
+  - vId: "kuy_v5"
+    label: "ऊँ जै यक्ष कुबेर हरे..."
+    text: "बल बुद्धि विद्या दाता,\nहम तेरी शरण पड़े,\nस्वामी हम तेरी शरण पड़े ।\nअपने भक्त जनों के,\nसारे काम संवारे ॥"
+  - vId: "kuy_v6"
+    label: "ऊँ जै यक्ष कुबेर हरे..."
+    text: "मुकुट मणी की शोभा,\nमोतियन हार गले,\nस्वामी मोतियन हार गले ।\nअगर कपूर की बाती,\nघी की जोत जले ॥"
+  - vId: "kuy_v7"
+    label: "ऊँ जै यक्ष कुबेर हरे..."
+    text: "यक्ष कुबेर जी की आरती,\nजो कोई नर गावे,\nस्वामी जो कोई नर गावे ।\nकहत प्रेमपाल स्वामी,\nमनवांछित फल पावे ॥"

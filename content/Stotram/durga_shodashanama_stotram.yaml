@@ -1,0 +1,20 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/durga-shodashanamastotram (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "durga_shodashanama_stotram_001"
+deity: "Durga"
+category: "Stotram"
+title: "श्री दुर्गा षोडशनाम स्तोत्रम्"
+author: "Traditional"
+tags: ["durga shodashanamastotram"]
+verses:
+  - vId: "dsna_v1"
+    text: "॥ श्रीदुर्गा षोडशनामस्तोत्रम् ॥सर्वाख्यानं श्रुतंब्रह्मन्नतीव परमाद्भुतम्\nअधुना श्रोतुमिच्छामिदुर्गोपाख्यानमुत्तमम्॥1॥"
+  - vId: "dsna_v2"
+    text: "दुर्गा नारायणीशानाविष्णुमाया शिवा सती\nनित्या सत्या भगवतीशर्वाणी सर्वमङ्गला॥2॥"
+  - vId: "dsna_v3"
+    text: "अम्बिका वैष्णवी गौरीपार्वती च सनातनी\nनामानि कौथुमोक्तानिसर्वेषां शुभदानि च॥3॥"
+  - vId: "dsna_v4"
+    text: "अर्थं षोडशनाम्नां चसर्वेषामीप्सितं वरम्\nब्रूहि वेदविदां श्रेष्ठवेदोक्तं सर्वसम्मतम्॥4॥"
+  - vId: "dsna_v5"
+    text: "॥ इति श्रीब्रह्मवैवर्ते महापुराणे प्रकृतिखण्डे सप्तपञ्चाशत्तमोऽध्याये\nश्री दुर्गा षोडशनाम स्तोत्रं सम्पूर्णम् ॥"

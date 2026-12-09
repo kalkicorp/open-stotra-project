@@ -1,0 +1,21 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/shailaputri (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "shailaputri_aarti_001"
+deity: "Durga"
+category: "Aarti"
+title: "आरती देवी शैलपुत्री जी की"
+author: "Traditional"
+tags: ["shailaputri"]
+verses:
+  - vId: "shlp_v1"
+    label: "आरती देवी शैलपुत्री जी की"
+    text: "शैलपुत्री माँ बैल असवार। करें देवता जय जय कार॥\nशिव-शंकर की प्रिय भवानी। तेरी महिमा किसी ने न जानी॥"
+  - vId: "shlp_v2"
+    text: "पार्वती तू उमा कहलावें। जो तुझे सुमिरे सो सुख पावें॥\nरिद्धि सिद्धि परवान करें तू। दया करें धनवान करें तू॥"
+  - vId: "shlp_v3"
+    text: "सोमवार को शिव संग प्यारी। आरती जिसने तेरी उतारी॥\nउसकी सगरी आस पुजा दो। सगरे दुःख तकलीफ मिटा दो॥"
+  - vId: "shlp_v4"
+    text: "भक्ति भारत आरती घी का सुन्दर दीप जला के। गोला गरी का भोग लगा के॥\nश्रद्धा भाव से मन्त्र जपायें। प्रेम सहित फिर शीश झुकायें॥"
+  - vId: "shlp_v5"
+    text: "जय गिरराज किशोरी अम्बे। शिव मुख चन्द्र चकोरी अम्बे॥\nमनोकामना पूर्ण कर दो। चमन सदा सुख सम्पत्ति भर दो॥"

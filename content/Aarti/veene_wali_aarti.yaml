@@ -1,0 +1,16 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/saraswati-om-jai-veene-wali (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "veene_wali_aarti_001"
+deity: "Saraswati"
+category: "Aarti"
+title: "आरती सरस्वती जी: ओइम् जय वीणे वाली"
+author: "Traditional"
+tags: ["saraswati om jai veene wali"]
+verses:
+  - vId: "vwl_v1"
+    text: "ओइम् जय वीणे वाली,\nमैया जय वीणे वाली\nऋद्धि-सिद्धि की रहती,\nहाथ तेरे ताली\nऋषि मुनियों की बुद्धि को,\nशुद्ध तू ही करती\nस्वर्ण की भाँति शुद्ध,\nतू ही माँ करती॥ 1 ॥ज्ञान पिता को देती,\nगगन शब्द से तू\nविश्व को उत्पन्न करती,\nआदि शक्ति से तू॥ 2 ॥"
+  - vId: "vwl_v2"
+    text: "हंस-वाहिनी दीज,\nभिक्षा दर्शन की\nमेरे मन में केवल,\nइच्छा तेरे दर्शन की॥ 3 ॥"
+  - vId: "vwl_v3"
+    text: "ज्योति जगा कर नित्य,\nयह आरती जो गावे\nभवसागर के दुख में,\nगोता न कभी खावे॥ 4 ॥"

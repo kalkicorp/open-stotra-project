@@ -1,0 +1,28 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/guru-aarti-shri-nangli-niwasi-babaji (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "guru_aarti_001"
+deity: "Guru"
+category: "Aarti"
+title: "गुरुदेव आरती"
+author: "Traditional"
+tags: ["guru aarti shri nangli niwasi babaji"]
+verses:
+  - vId: "gud_v1"
+    text: "आरती श्री गुरुदेव जी की गाऊँ ।\nबार-बार चरणन सिर नाऊँ ॥त्रिभुवन महिमा गुरु जी की भारी ।\nब्रह्मा विष्णु जपे त्रिपुरारी ॥"
+  - vId: "gud_v2"
+    text: "राम कृष्ण भी बने पुजारी ।\nआशीर्वाद में गुरु जी को पाऊं ॥"
+  - vId: "gud_v3"
+    text: "भव निधि तारण हार खिवैया ।\nभक्तों के प्रभु पार लगैया ॥"
+  - vId: "gud_v4"
+    text: "भंवर बीच घूमे मेरी नैया ।\nबार बार प्रभु शीष नवाऊँ ॥"
+  - vId: "gud_v5"
+    text: "ज्ञान दृष्टि प्रभु मो को दीजै ।\nमाया जनित दुख हर लीजै ॥"
+  - vId: "gud_v6"
+    text: "ज्ञान भानु प्रकाश करीजै ।\nआवागमन को दुख नहीं पाऊं ॥"
+  - vId: "gud_v7"
+    text: "राम नाम प्रभु मोहि लखायो ।\nरूप चतुर्भुज हिय दर्शायो ॥"
+  - vId: "gud_v8"
+    text: "नाद बिंदु पुनि ज्योति लखायो ।\nअखंड ध्यान में गुरु जी को पाऊँ ॥"
+  - vId: "gud_v9"
+    text: "जय जयकार गुरु उपनायों ।\nभव मोचन गुरु नाम कहायो ॥\nश्री माताजी ने अमृत पायो ।"

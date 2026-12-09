@@ -1,0 +1,24 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/aarti-shri-yugal-kishoreki-keejai (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "yugal_kishor_aarti_001"
+deity: "Radha"
+category: "Aarti"
+title: "आरती युगलकिशोर की कीजै"
+author: "Traditional"
+tags: ["aarti shri yugal kishoreki keejai"]
+verses:
+  - vId: "ykk_v1"
+    text: "आरती युगलकिशोर की कीजै ।\nतन मन धन न्योछावर कीजै ॥गौरश्याम मुख निरखन लीजै ।\nहरि का रूप नयन भरि पीजै ॥"
+  - vId: "ykk_v2"
+    text: "रवि शशि कोटि बदन की शोभा ।\nताहि निरखि मेरो मन लोभा ॥"
+  - vId: "ykk_v3"
+    text: "ओढ़े नील पीत पट सारी ।\nकुंजबिहारी गिरिवरधारी ॥"
+  - vId: "ykk_v4"
+    text: "फूलन सेज फूल की माला ।\nरत्न सिंहासन बैठे नंदलाला ॥"
+  - vId: "ykk_v5"
+    text: "कंचन थार कपूर की बाती ।\nहरि आए निर्मल भई छाती ॥"
+  - vId: "ykk_v6"
+    text: "श्री पुरुषोत्तम गिरिवरधारी ।\nआरती करें सकल नर नारी ॥"
+  - vId: "ykk_v7"
+    text: "नंदनंदन बृजभान किशोरी ।\nपरमानंद स्वामी अविचल जोरी ॥"

@@ -1,0 +1,24 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/tulsi-stuti (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "tulsi_stuti_001"
+deity: "Tulsi"
+category: "Stotram"
+title: "श्री तुलसी स्तुति"
+author: "Traditional"
+tags: ["tulsi stuti"]
+verses:
+  - vId: "tstu_v1"
+    text: "तुलसि श्रीसखि शुभे पापहारिणि पुण्यदे ।\nनमस्ते नारदनुते नारायणमनःप्रिये ॥ १॥मनः प्रसादजननि सुखसौभाग्यदायिनि ।\nआधिव्याधिहरे देवि तुलसि त्वां नमाम्यहम् ॥ २॥"
+  - vId: "tstu_v2"
+    text: "यन्मूले सर्वतीर्थानि यन्मध्ये सर्वदेवताः ।\nयदग्रे सर्व वेदाश्च तुलसि त्वां नमाम्यहम् ॥ ३॥"
+  - vId: "tstu_v3"
+    text: "अमृतां सर्वकल्याणीं शोकसन्तापनाशिनीम् ।\nआधिव्याधिहरीं नॄणां तुलसि त्वां नम्राम्यहम् ॥ ४॥"
+  - vId: "tstu_v4"
+    text: "देवैस्त्चं निर्मिता पूर्वं अर्चितासि मुनीश्वरैः ।\nनमो नमस्ते तुलसि पापं हर हरिप्रिये ॥ ५॥"
+  - vId: "tstu_v5"
+    text: "सौभाग्यं सन्ततिं देवि धनं धान्यं च सर्वदा ।\nआरोग्यं शोकशमनं कुरु मे माधवप्रिये ॥ ६॥"
+  - vId: "tstu_v6"
+    text: "तुलसी पातु मां नित्यं सर्वापद्भयोऽपि सर्वदा ।\nकीर्तिताऽपि स्मृता वाऽपि पवित्रयति मानवम् ॥ ७॥"
+  - vId: "tstu_v7"
+    text: "या दृष्टा निखिलाघसङ्घशमनी स्पृष्टा वपुःपावनी\nरोगाणामभिवन्दिता निरसनी सिक्ताऽन्तकत्रासिनी ।\nप्रत्यासत्तिविधायिनी भगवतः कृष्णस्य संरोपिता\nन्यस्ता तच्चरणे विमुक्तिफलदा तस्यै तुलस्यै नमः ॥ ८॥"

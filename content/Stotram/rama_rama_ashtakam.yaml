@@ -1,0 +1,29 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/shri-ram-ashtakam-vyasrachit (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "rama_rama_ashtakam_001"
+deity: "Rama"
+category: "Stotram"
+title: "श्री रामाष्टकम्"
+author: "Traditional"
+tags: ["shri ram ashtakam vyasrachit"]
+verses:
+  - vId: "rras_v1"
+    label: "श्रीरामाष्टकम्"
+    text: "भजे विशेषसुन्दरं समस्तपापखण्डनम् ।\nस्वभक्तचित्तरञ्जनं सदैव राममद्वयम् ॥ १॥जटाकलापशोभितं समस्तपापनाशकम् ।\nस्वभक्तभीतिभङ्जनं भजेह राममद्वयम् ॥ २॥"
+  - vId: "rras_v2"
+    text: "निजस्वरूपबोधकं कृपाकरं भवापहम् ।\nसमं शिवं निरञ्जनं भजेह राममद्वयम् ॥ ३॥"
+  - vId: "rras_v3"
+    text: "सहप्रपञ्चकल्पितं ह्यनामरूपवास्तवम् ।\nनिराकृतिं निरामयं भजेह राममद्वयम् ॥ ४॥"
+  - vId: "rras_v4"
+    text: "निष्प्रपञ्चनिर्विकल्पनिर्मलं निरामयम्।\nचिदेकरूपसन्ततं भजेह राममद्वयम् ॥ ५॥"
+  - vId: "rras_v5"
+    text: "भवाब्धिपोतरूपकं ह्यशेषदेहकल्पितम् ।\nगुणाकरं कृपाकरं भजेह राममद्वयम् ॥ ६॥"
+  - vId: "rras_v6"
+    text: "महावाक्यबोधकैर्विराजमनवाक्पदैः ।\nपरब्रह्म व्यापकं भजेह राममद्वयम् ॥ ७॥"
+  - vId: "rras_v7"
+    text: "शिवप्रदं सुखप्रदं भवच्छिदं भ्रमापहम् ।\nविराजमानदैशिकं भजेह राममद्वयम् ॥ ८॥"
+  - vId: "rras_v8"
+    text: "रामाष्टकं पठति यः सुकरं सुपुण्यं\nव्यासेन भाषितमिदं श‍ृणुते मनुष्यः ।\nविद्यां श्रियं विपुलसौख्यमनन्तकीर्तिं\nसम्प्राप्य देहविलये लभते च मोक्षम् ॥ ९॥"
+  - vId: "rras_v9"
+    text: "॥ इति श्रीव्यासविरचितं रामाष्टकं सम्पूर्णम् ॥"

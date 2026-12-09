@@ -1,0 +1,22 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/gouri-nandan-ki-aarti (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "gauri_nandan_aarti_001"
+deity: "Ganesha"
+category: "Aarti"
+title: "श्री गौरीनंदन की आरती"
+author: "Traditional"
+tags: ["gouri nandan ki aarti"]
+verses:
+  - vId: "gnn_v1"
+    text: "ओम जय गौरी नन्दन, प्रभु जय गौरी नंदन\nगणपति विघ्न निकंदन, मंगल नि:स्पन्दन\nओम जय गौरी नन्दन प्रभु जय गौरी नंदनऋषि सिद्धियाँ जिनके, नित ही चवर करे\nकरिवर मुख सुखकारक, गणपति विध्न हरे\nओम जय गौरी नन्दन प्रभु जय गौरी नंदन"
+  - vId: "gnn_v2"
+    text: "देवगणो मे पहले तव पूजा होती\nतव मुख छवि भक्तो के दुख दारिद खोती\nओम जय गौरी नन्दन प्रभु जय गौरी नंदन"
+  - vId: "gnn_v3"
+    text: "गुड का भोग लगत है कर मोदक सोहे\nऋषि सीद्धि सह शोभित, त्रिभुवन मन मोहै\nओम जय गौरी नन्दन प्रभु जय गौरी नंदन"
+  - vId: "gnn_v4"
+    text: "लंबोदर भय हारी, भक्तो के त्राता\nमातु भक्त हो तुम्ही, वांछित फल दाता\nओम जय गौरी नन्दन प्रभु जय गौरी नंदन"
+  - vId: "gnn_v5"
+    text: "मूषक वाहन राजत कनक छत्रधारी\nओम जय गौरी नन्दन प्रभु जय गौरी नंदन\nविघ्नारन्येदवानल, शुभ मंगलकारी\nओम जय गौरी नन्दन प्रभु जय गौरी नंदन"
+  - vId: "gnn_v6"
+    text: "धरणीधर कृत आरती गणपति की गावे\nसुख सम्पत्ति युत होकर वह वांछित पावे\nओम जय गौरी नन्दन प्रभु जय गौरी नंदन"

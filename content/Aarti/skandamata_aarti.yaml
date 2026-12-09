@@ -1,0 +1,21 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/skandamata-aarti (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "skandamata_aarti_001"
+deity: "Durga"
+category: "Aarti"
+title: "स्कन्दमाता आरती"
+author: "Traditional"
+tags: ["skandamata aarti"]
+verses:
+  - vId: "ska_v1"
+    label: "आरती देवी स्कन्दमाता जी की"
+    text: "जय तेरी हो स्कन्द माता।पांचवां नाम तुम्हारा आता॥\nसबके मन की जानन हारी।जग जननी सबकी महतारी॥"
+  - vId: "ska_v2"
+    text: "तेरी जोत जलाता रहूं मैं।हरदम तुझे ध्याता रहूं मै॥\nकई नामों से तुझे पुकारा।मुझे एक है तेरा सहारा॥"
+  - vId: "ska_v3"
+    text: "भक्ति भारत आरती कही पहाड़ों पर है डेरा।कई शहरों में तेरा बसेरा॥\nहर मन्दिर में तेरे नजारे।गुण गाए तेरे भक्त प्यारे॥"
+  - vId: "ska_v4"
+    text: "भक्ति अपनी मुझे दिला दो।शक्ति मेरी बिगड़ी बना दो॥\nइन्द्र आदि देवता मिल सारे।करे पुकार तुम्हारे द्वारे॥"
+  - vId: "ska_v5"
+    text: "दुष्ट दैत्य जब चढ़ कर आए।तू ही खण्ड हाथ उठाए॥\nदासों को सदा बचाने आयी।भक्त की आस पुजाने आयी॥"

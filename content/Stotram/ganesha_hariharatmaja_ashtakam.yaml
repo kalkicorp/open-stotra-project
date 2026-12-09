@@ -1,0 +1,24 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/hariharathmaja-ashraya-ashtakam (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "ganesha_hariharatmaja_ashtakam_001"
+deity: "Ganesha"
+category: "Stotram"
+title: "हरिहरात्मजाश्रय अष्टकम्"
+author: "Traditional"
+tags: ["hariharathmaja ashraya ashtakam"]
+verses:
+  - vId: "ghaa_v1"
+    text: "गिरिचरं करुणामृत सागरं\nपरिचरं परमं मृगयापरम् ।\nसुरुचिरं सुचराचरगोचरं\nहरिहरात्मजमीश्वरमाश्रये ॥ १ ॥प्रणतसञ्चयचिन्तित कल्पकं\nप्रणतमादिगुरुं सुरशिल्पकम् ।\nप्रणवरञ्जित मञ्जुळतल्पकं\nहरिहरात्मजमीश्वरमाश्रये ॥ २ ॥"
+  - vId: "ghaa_v2"
+    text: "अरिसरोरुहशंखगदाधरं\nपरिघमुद्गरबाणधनुर्धरम् ।\nक्षुरिक तोमर शक्तिलसत्करं\nहरिहरात्मजमीश्वरमाश्रये ॥ ३ ॥"
+  - vId: "ghaa_v3"
+    text: "विमलमानस सारसभास्करं\nविपुलवेत्रधरं प्रयशस्करम् ।\nविमतखण्डन चण्डधनुष्करं\nहरिहरात्मजमीश्वरमाश्रये ॥ ४ ॥"
+  - vId: "ghaa_v4"
+    text: "सकललोक नमस्कृत पादुकं\nसकृदुपासक सज्जनमोदकम् ।\nसुकृतभक्तजनावन दीक्षकं\nहरिहरात्मजमीश्वरमाश्रये ॥ ५ ॥"
+  - vId: "ghaa_v5"
+    text: "शरणकीर्तन भक्तपरायणं\nचरणवारिधरात्मरसायनम् ।\nवरकरात्तविभूति विभूषणं\nहरिहरात्मजमीश्वरमाश्रये ॥ ६ ॥"
+  - vId: "ghaa_v6"
+    text: "मृगमदाङ्गित सत्तिलकोज्वलं\nमृगगणाकलितं मृगयाकुलम् ।\nमृगवरासनमद्भुत दर्शनं\nहरिहरात्मजमीश्वरमाश्रये ॥ ७ ॥"
+  - vId: "ghaa_v7"
+    text: "गुरुवरं करुणामृत लोचनं\nनिरुपमं निखिलामयमोचनम् ।\nपुरुसुखप्रदमात्मनिदर्शनं\nहरिहरात्मजमीश्वरमाश्रये ॥ ८ ॥"

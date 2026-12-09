@@ -1,0 +1,20 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/narasimha-aarti-iskcon (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "narasimha_aarti_001"
+deity: "Narasimha"
+category: "Aarti"
+title: "नृसिंह आरती: नमस्ते नरसिंहाय प्रह्लादाह्लाद-दायिने"
+author: "Traditional"
+tags: ["narasimha aarti iskcon"]
+verses:
+  - vId: "nas_v1"
+    text: "नमस्ते नरसिंहाय\nप्रह्लादाह्लाद-दायिनेहिरण्यकशिपोर्वक्षः-\nशिला-टङ्क-नखालये"
+  - vId: "nas_v2"
+    text: "इतो नृसिंहः परतो नृसिंहो\nयतो यतो यामि ततो नृसिंहः"
+  - vId: "nas_v3"
+    text: "बहिर्नृसिंहो हृदये नृसिंहो\nनृसिंहमादिं शरणं प्रपद्ये"
+  - vId: "nas_v4"
+    text: "तव करकमलवरे नखमद्भुत-शृङ्गं\nदलितहिरण्यकशिपुतनुभृङ्गम्\nकेशव धृतनरहरिरूप जय जगदीश हरे ।"
+  - vId: "nas_v5"
+    text: "* नृसिंह आरती की अंतिम तीन पंक्तियाँ श्री दशावतार स्तोत्र से उद्धृत की गईं हैं।"

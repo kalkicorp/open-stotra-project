@@ -1,0 +1,26 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/rama-nama-tarakam (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "rama_rama_nama_tarakam_001"
+deity: "Rama"
+category: "Stotram"
+title: "श्री राम नाम तारकम्"
+author: "Traditional"
+tags: ["rama nama tarakam"]
+verses:
+  - vId: "rrnt_v1"
+    text: "राम राम राम राम नाम तारकम्\nराम कृष्ण वासुदेव भक्ति मुक्ति दायकम्राम राम राम राम नाम तारकम्\nराम कृष्ण वासुदेव भक्ति मुक्ति दायकम्"
+  - vId: "rrnt_v2"
+    text: "जानकी मनोहरम सर्वलोक नायकम्\nजानकी मनोहरम सर्वलोक नायकम्\nजानकी मनोहरम सर्वलोक नायकम्"
+  - vId: "rrnt_v3"
+    text: "शङ्करादि सेव्यमान पुण्यनाम कीर्तनम्\nशङ्करादि सेव्यमान पुण्यनाम कीर्तनम्"
+  - vId: "rrnt_v4"
+    text: "राम राम राम राम नाम तारकम्\nराम कृष्ण वासुदेव भक्ति मुक्ति दायकम्"
+  - vId: "rrnt_v5"
+    text: "वीरशूर वन्दितं रावणादि नाशकम्\nवीरशूर वन्दितं रावणादि नाशकम्"
+  - vId: "rrnt_v6"
+    text: "आञ्जनेय जीवनाम राजमन्त्र रुपकम्\nआञ्जनेय जीवनाम राजमन्त्र रुपकम्"
+  - vId: "rrnt_v7"
+    text: "राम राम राम राम नाम तारकम्\nराम कृष्ण वासुदेव भक्ति मुक्ति दायकम्"
+  - vId: "rrnt_v8"
+    text: "मंत्र: श्री राम रामेति रामेति रमे रामे मनोरमे"

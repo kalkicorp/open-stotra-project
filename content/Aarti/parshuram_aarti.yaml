@@ -1,0 +1,24 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/parshuram-aarti (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "parshuram_aarti_001"
+deity: "Parashurama"
+category: "Aarti"
+title: "श्री परशुराम आरती"
+author: "Traditional"
+tags: ["parshuram aarti"]
+verses:
+  - vId: "pra_v1"
+    text: "ॐ जय परशुधारी,\nस्वामी जय परशुधारी ।\nसुर नर मुनिजन सेवत,\nश्रीपति अवतारी ॥\nॐ जय परशुधारी..॥जमदग्नी सुत नर-सिंह,\nमां रेणुका जाया ।\nमार्तण्ड भृगु वंशज,\nत्रिभुवन यश छाया ॥\nॐ जय परशुधारी..॥"
+  - vId: "pra_v2"
+    text: "कांधे सूत्र जनेऊ,\nगल रुद्राक्ष माला ।\nचरण खड़ाऊँ शोभे,\nतिलक त्रिपुण्ड भाला ॥\nॐ जय परशुधारी..॥"
+  - vId: "pra_v3"
+    text: "ताम्र श्याम घन केशा,\nशीश जटा बांधी।\nसुजन हेतु ऋतु मधुमय,\nदुष्ट दलन आंधी ॥\nॐ जय परशुधारी..॥"
+  - vId: "pra_v4"
+    text: "मुख रवि तेज विराजत,\nरक्त वर्ण नैना ।\nदीन-हीन गो विप्रन,\nरक्षक दिन रैना ॥\nॐ जय परशुधारी..॥"
+  - vId: "pra_v5"
+    text: "कर शोभित बर परशु,\nनिगमागम ज्ञाता ।\nकंध चाप-शर वैष्णव,\nब्राह्मण कुल त्राता ॥\nॐ जय परशुधारी..॥"
+  - vId: "pra_v6"
+    text: "माता पिता तुम स्वामी,\nमीत सखा मेरे ।\nमेरी बिरद संभारो,\nद्वार पड़ा मैं तेरे ॥\nॐ जय परशुधारी..॥"
+  - vId: "pra_v7"
+    text: "अजर-अमर श्री परशुराम की,\nआरती जो गावे ।\n'पूर्णेन्दु' शिव साखि,\nसुख सम्पति पावे ॥\nॐ जय परशुधारी..॥"

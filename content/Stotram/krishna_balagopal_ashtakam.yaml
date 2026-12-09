@@ -1,0 +1,26 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/balagopal-ashtakam (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "krishna_balagopal_ashtakam_001"
+deity: "Krishna"
+category: "Stotram"
+title: "बालगोपाल अष्टकम्"
+author: "Traditional"
+tags: ["balagopal ashtakam"]
+verses:
+  - vId: "kbga_v1"
+    text: "तीर पयोनिधि वृक्ष निवासं\nहास्य कटाक्षज वंशीनिनादं\nश्यामल सुन्दर नित्य विलासं\nतं प्रणमामि च वालगोपालं ॥१॥गोधन पालक गोपकुमारं\nचन्दन चर्चित कुंकुमहारं\nनीलकलेवर शोभितहारं\nतं प्रणमामि च वालगोपालं ॥२॥"
+  - vId: "kbga_v2"
+    text: "गोगिरिधारण मेदिनीत्राणं\nकाम्य मनोरथ सिद्धि प्रदानं\nश्री यदुनन्दन हरमे पापं\nतं प्रणमामि च वालगोपालं ॥३॥"
+  - vId: "kbga_v3"
+    text: "श्री मधुसूदन वाल्य चरित्रं\nकाम्य मनोहर वेणुविचित्रं\nयशोदानन्दन सुन्दर कृष्णं\nतं प्रणमामि च वालगोपालं ॥४॥"
+  - vId: "kbga_v4"
+    text: "केलि कुतुहलि छन्न विवादं\nकेशव यामिनि पतित निनादं\nमल्लनिपातित मुष्टिकघातं\nतं प्रणमामि च वालगोपालं ॥५॥"
+  - vId: "kbga_v5"
+    text: "कंस निषूदन केसिवनाशं\nताल फलेषु च धेनुकानाशं\nदेवकीनन्दन सुन्दरकृष्णं\nतं प्रणमामि च वालगोपालं ॥६॥"
+  - vId: "kbga_v6"
+    text: "उज्ज्वल पङ्कज वाहुमृणालं\nलक्ष्मी सरस्वती सेवित पादं\nश्री यदुनन्दन हरमे पापं\nतं प्रणमामि च वालगोपालं ॥७॥"
+  - vId: "kbga_v7"
+    text: "यादव माधव केशव सौरे\nश्रीधर सुन्दर कृष्ण मुरारे\nतारय तारय हरमे पापं\nतं प्रणमामि च वालगोपालं ॥८॥"
+  - vId: "kbga_v8"
+    text: "॥ इति श्री बालगोपालाष्टकम् सम्पूर्णम् ॥"
