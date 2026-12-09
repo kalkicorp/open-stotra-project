@@ -3,20 +3,20 @@
 # Classic five-Sloka + Hindi-verse aarti bearing Tulsi's signature
 # (verse 5: "इति वदति तुलसीदास"). Widely sung in Rama temples.
 #
-# STATUS: 🔶 DRAFT — NOT yet verified against a second source.
-#   Source: bhaktitak.com "श्री रामचन्द्र जी की आरती" (single lineage).
-#   Source page hard-wraps lines mid-verse; rejoined here (spacing-only
-#   fix, e.g. "कंज मुख / कर / कंज पद" → "कंज मुख कर कंज पद").
-#   ⚠ व2 "नोमि जनक सुतावरं" and the सोरठा closing "फरकन लगे" are kept
-#   as printed; both need second-source confirmation before promotion.
-#   SEARCHED 2026-07-18, no corroborating source found yet:
-#   github.com/chhandacharan34-glitch/Stotra-Verse.app carries a
-#   shri-ramchandra-kripalu.ts, but it is a DIFFERENT, Sanskritised
-#   5-sloka recension (अनुस्वार-युक्त, "नव नील नीरज", "जनक सुतावरम्") —
-#   corroborates that two lineages exist, not this text. sanatanbodh's
-#   /stotra/shri-ramchandra-kripalu/ matches only 27% of lines (its own
-#   recension difference). A true 2nd source for THIS singing text is
-#   still needed.
+# SOURCES (2):
+#   1. bhaktitak.com "श्री रामचन्द्र जी की आरती" (base text; page hard-wraps
+#      lines mid-verse, rejoined here — spacing-only fix).
+#   2. drikpanchang.com "श्री राम आरती" (2026-12) — same recension; promoted
+#      on product-owner approval ("as is").
+# VARIANTS vs source 2 (drikpanchang): शिर/सिर, कोशल/कौशल, चन्द/चन्द्र,
+#   नोमि/नौमि, राच्यो/राचेऊ, "सिय सहित हिय" / "सिय हित हिय", अनुस्वार/म्
+#   endings (सुन्दरं/सुन्दरम्). drikpanchang omits the closing सोरठा
+#   ("जानी गौरी अनुकूल… फरकन लगे") — kept here as printed in source 1 only.
+# NOT in this file: the sung refrain "श्री रामचन्द्र कृपालु भजु मन…" after
+#   each stanza is not repeated as separate ध्रुव verses (see AGENTS.md
+#   Aarti rule 1) — to be added if the app should mirror the sung form.
+# Other recensions exist (sanatanbodh 27% match; Stotra-Verse.app Sanskritised
+#   5-sloka text) — different traditions, not used.
 # =============================================================
 id: ram_kripal_bhajuman_aarti
 title: "श्री रामचन्द्र कृपालु भजु मन"
