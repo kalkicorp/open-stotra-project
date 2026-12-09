@@ -1,0 +1,26 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/kartikeya-ji-ki-aarti (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "kartikeya_aarti_001"
+deity: "Kartikeya"
+category: "Aarti"
+title: "कार्तिकेय आरती"
+author: "Traditional"
+tags: ["kartikeya ji ki aarti"]
+verses:
+  - vId: "kta_v1"
+    text: "जय जय आरती वेणु गोपाला\nवेणु गोपाला वेणु लोला\nपाप विदुरा नवनीत चोरा\nजय जय आरती वेंकटरमणा\nवेंकटरमणा संकटहरणा\nसीता राम राधे श्याम"
+  - vId: "kta_v2"
+    text: "जय जय आरती गौरी मनोहर\nगौरी मनोहर भवानी शंकर\nसदाशिव उमा महेश्वर"
+  - vId: "kta_v3"
+    text: "जय जय आरती राज राजेश्वरि\nराज राजेश्वरि त्रिपुरसुन्दरि"
+  - vId: "kta_v4"
+    text: "महा सरस्वती महा लक्ष्मी\nमहा काली महा लक्ष्मी"
+  - vId: "kta_v5"
+    text: "जय जय आरती आन्जनेय\nआन्जनेय हनुमन्ता"
+  - vId: "kta_v6"
+    text: "जय जय आरति दत्तात्रेय\nदत्तात्रेय त्रिमुर्ति अवतार"
+  - vId: "kta_v7"
+    text: "जय जय आरती सिद्धि विनायक\nसिद्धि विनायक श्री गणेश"
+  - vId: "kta_v8"
+    text: "जय जय आरती सुब्रह्मण्य\nसुब्रह्मण्य कार्तिकेय"

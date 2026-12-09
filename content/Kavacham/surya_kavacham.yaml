@@ -1,0 +1,27 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/surya-kavach (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "surya_kavacham_001"
+deity: "Surya"
+category: "Kavacham"
+title: "सूर्य कवच ( Surya Kavach)"
+author: "Traditional"
+tags: ["surya kavach"]
+verses:
+  - vId: "skv_v1"
+    text: "याज्ञवल्क्य उवाच:\nश्रुणुष्व मुनिशार्दूल सूर्यस्य कवचं शुभम् ।\nशरीरारोग्यदं दिव्यं सर्व सौभाग्यदायकम् ॥1॥"
+  - vId: "skv_v2"
+    text: "दैदिप्यमानं मुकुटं स्फ़ुरन्मकरकुण्डलम् ।\nध्यात्वा सहस्रकिरणं स्तोत्रमेतदुदीरयेत् ॥2॥"
+  - vId: "skv_v3"
+    text: "शिरो मे भास्करः पातु ललाटे मेSमितद्दुतिः ।\nनेत्रे दिनमणिः पातु श्रवणे वासरेश्वरः ॥3॥"
+  - vId: "skv_v4"
+    text: "घ्राणं धर्म धृणिः पातु वदनं वेदवाहनः।\nजिह्वां मे मानदः पातु कंठं मे सुरवंदितः ॥4॥"
+  - vId: "skv_v5"
+    text: "स्कंधौ प्रभाकरं पातु वक्षः पातु जनप्रियः ।\nपातु पादौ द्वादशात्मा सर्वागं सकलेश्वरः ॥5॥"
+  - vId: "skv_v6"
+    text: "सूर्यरक्षात्मकं स्तोत्रं लिखित्वा भूर्जपत्रके ।\nदधाति यः करे तस्य वशगाः सर्वसिद्धयः ॥6॥"
+  - vId: "skv_v7"
+    text: "सुस्नातो यो जपेत्सम्यक् योSधीते स्वस्थ मानसः ।\nस रोगमुक्तो दीर्घायुः सुखं पुष्टिं च विंदति ॥7॥"
+  - vId: "skv_v8"
+    label: "इति सूर्य कवच सम्पूर्णम्"
+    text: "आरोग्य एवम् विजय प्राप्त्यर्थ हेतु सूर्य भगवान का श्री सूर्य कवच।"

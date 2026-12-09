@@ -1,0 +1,18 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/maa-maha-kali (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "kali_aarti_001"
+deity: "Kali"
+category: "Aarti"
+title: "आरती: माँ महाकाली"
+author: "Traditional"
+tags: ["maa maha kali"]
+verses:
+  - vId: "kla_v1"
+    text: "जय काली माता, माँ जय महा काली माँ।\nरतबीजा वध कारिणी माता।\nसुरनर मुनि ध्याता, माँ जय महा काली माँ॥\nदक्ष यज्ञ विदवंस करनी माँ शुभ निशूंभ हरलि।\nमधु और कैितभा नासिनी माता।\nमहेशासुर मारदिनी, ओ माता जय महा काली माँ॥"
+  - vId: "kla_v2"
+    text: "हे हीमा गिरिकी नंदिनी प्रकृति रचा इत्ठि।\nकाल विनासिनी काली माता।\nसुरंजना सूख दात्री हे माता॥"
+  - vId: "kla_v3"
+    text: "अननधम वस्तराँ दायनी माता आदि शक्ति अंबे।\nकनकाना कना निवासिनी माता।\nभगवती जगदंबे, ओ माता जय महा काली माँ॥"
+  - vId: "kla_v4"
+    text: "दक्षिणा काली आध्या काली, काली नामा रूपा।\nतीनो लोक विचारिती माता धर्मा मोक्ष रूपा॥"

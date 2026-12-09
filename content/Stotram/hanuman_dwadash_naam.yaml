@@ -1,0 +1,21 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/hanuman-dwadash-naam-stotram (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "hanuman_dwadash_naam_001"
+deity: "Hanuman"
+category: "Stotram"
+title: "हनुमान द्वादश नाम स्तोत्रम"
+author: "Traditional"
+tags: ["hanuman dwadash naam stotram"]
+verses:
+  - vId: "hdn_v1"
+    label: "श्री हनुमानद्वादशनाम स्तोत्र"
+    text: "हनुमानञ्जनीसूनुर्वायुपुत्रो महाबल: ।\nरामेष्ट: फाल्गुनसख: पिङ्गाक्षोऽमितविक्रम: ॥"
+  - vId: "hdn_v2"
+    text: "उदधिक्रमणश्चैव सीताशोकविनाशन:।\nलक्ष्मणप्राणदाता च दशग्रीवस्य दर्पहा ॥"
+  - vId: "hdn_v3"
+    text: "एवं द्वादश नामानि कपीन्द्रस्य महात्मन: ।\nस्वापकाले प्रबोधे च यात्राकाले च य: पठेत् ॥"
+  - vId: "hdn_v4"
+    text: "तस्य सर्वभयं नास्ति रणे च विजयी भवेत्।\nराजद्वारे गह्वरे च भयं नास्ति कदाचन ॥"
+  - vId: "hdn_v5"
+    text: "हनुमानजी के 12 नाम:\n1- हनुमान\n2 - अंजनिपुत्र\n3 - वायुपुत्र\n4 - महाबल\n5 - रामेष्ट\n6 - फाल्गुनसखा\n7 - पिंगाक्ष\n8 - अमितविक्रम\n9 - उदधिक्रमण\n10 - सीताशोकविनाशन\n11 - लक्ष्मणप्राणदाता\n12 - दशग्रीवस्य दर्पहा"

@@ -1,0 +1,29 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/shri-sankat-nashan-ganesh-stotra (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "sankat_nashan_ganesh_stotra_001"
+deity: "Ganesha"
+category: "Stotram"
+title: "संकटनाशन गणेश स्तोत्र"
+author: "Traditional"
+tags: ["shri sankat nashan ganesh stotra"]
+verses:
+  - vId: "sng_v1"
+    label: "श्री गणेशायनमः"
+    text: "नारद उवाच -\nप्रणम्यं शिरसा देव गौरीपुत्रं विनायकम ।\nभक्तावासं: स्मरैनित्यंमायु:कामार्थसिद्धये ॥1॥"
+  - vId: "sng_v2"
+    text: "प्रथमं वक्रतुंडंच एकदंतं द्वितीयकम ।\nतृतीयं कृष्णं पिङा्क्षं गजवक्त्रं चतुर्थकम ॥2॥"
+  - vId: "sng_v3"
+    text: "लम्बोदरं पंचमं च षष्ठं विकटमेव च ।\nसप्तमं विघ्नराजेन्द्रं धूम्रवर्ण तथाष्टकम् ॥3॥"
+  - vId: "sng_v4"
+    text: "नवमं भालचन्द्रं च दशमं तु विनायकम ।\nएकादशं गणपतिं द्वादशं तु गजाननम ॥4॥"
+  - vId: "sng_v5"
+    text: "द्वादशैतानि नामानि त्रिसंध्य य: पठेन्नर: ।\nन च विघ्नभयं तस्य सर्वासिद्धिकरं प्रभो ॥5॥"
+  - vId: "sng_v6"
+    text: "विद्यार्थी लभते विद्यां धनार्थी लभते धनम् ।\nपुत्रार्थी लभते पुत्रान् मोक्षार्थी लभते गतिम् ॥6॥"
+  - vId: "sng_v7"
+    text: "जपेद्वगणपतिस्तोत्रं षड्भिर्मासै: फलं लभेत् ।\nसंवत्सरेण सिद्धिं च लभते नात्र संशय: ॥7॥"
+  - vId: "sng_v8"
+    text: "अष्टभ्यो ब्राह्मणेभ्यश्च लिखित्वां य: समर्पयेत ।\nतस्य विद्या भवेत्सर्वा गणेशस्य प्रसादत: ॥8॥"
+  - vId: "sng_v9"
+    text: "॥ इति श्रीनारदपुराणे संकष्टनाशनं गणेशस्तोत्रं सम्पूर्णम्‌ ॥"

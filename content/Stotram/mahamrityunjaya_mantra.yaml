@@ -1,0 +1,12 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/mahamrityunjay-mantra (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "mahamrityunjaya_mantra_001"
+deity: "Shiva"
+category: "Stotram"
+title: "महामृत्युंजय मंत्र"
+author: "Traditional"
+tags: ["mahamrityunjay mantra"]
+verses:
+  - vId: "mmj_v1"
+    text: "ॐ त्र्यम्बकं यजामहे\nसुगन्धिं पुष्टिवर्धनम् ।\nउर्वारुकमिव बन्धनान्\nमृत्योर्मुक्षीय मामृतात् ॥"

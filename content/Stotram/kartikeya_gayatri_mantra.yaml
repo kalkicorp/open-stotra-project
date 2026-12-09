@@ -1,0 +1,12 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/kartikeya-gayatri-mantra (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "kartikeya_gayatri_mantra_001"
+deity: "Kartikeya"
+category: "Stotram"
+title: "कार्तिकेय गायत्री मंत्र"
+author: "Traditional"
+tags: ["kartikeya gayatri mantra"]
+verses:
+  - vId: "kgm_v1"
+    text: "ॐ तत्पुरुषाय विद्महे\nमहा सेनाय धीमहि\nतन्नो स्कन्दः प्रचोदयात् ॥"

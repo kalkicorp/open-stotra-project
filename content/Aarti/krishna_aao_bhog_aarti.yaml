@@ -1,0 +1,28 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/watch-aao-bhog-lagao-mere-mohan-arti-lyrics (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "krishna_aao_bhog_aarti_001"
+deity: "Krishna"
+category: "Aarti"
+title: "आओ भोग लगाओ प्यारे मोहन (भोग आरती)"
+author: "Traditional"
+tags: ["watch aao bhog lagao mere mohan arti lyrics"]
+verses:
+  - vId: "kab_v1"
+    text: "आओ भोग लगाओ प्यारे मोहन…\nदुर्योधन को मेवा त्यागो,\nसाग विदुर घर खायो प्यारे मोहन,\nआओ भोग लगाओ प्यारे मोहन…\nभिलनी के बैर सुदामा के तंडुल\nरूचि रूचि भोग लगाओ प्यारे मोहन…\nआओ भोग लगाओ प्यारे मोहन…"
+  - vId: "kab_v2"
+    text: "वृदावन की कुञ्ज गली मे,\nआओं रास रचाओ मेरे मोहन,\nआओ भोग लगाओ प्यारे मोहन…"
+  - vId: "kab_v3"
+    text: "राधा और मीरा भी बोले,\nमन मंदिर में आओ मेरे मोहन,\nआओ भोग लगाओ प्यारे मोहन…"
+  - vId: "kab_v4"
+    text: "गिरी, छुआरा, किशमिश मेवा,\nमाखन मिश्री खाओ मेरे मोहन,\nआओ भोग लगाओ प्यारे मोहन…"
+  - vId: "kab_v5"
+    text: "सत युग त्रेता दवापर कलयुग,\nहर युग दरस दिखाओ मेरे मोहन,\nआओ भोग लगाओ प्यारे मोहन…"
+  - vId: "kab_v6"
+    text: "जो कोई तुम्हारा भोग लगावे\nसुख संपति घर आवे प्यारे मोहन,\nआओ भोग लगाओ प्यारे मोहन…"
+  - vId: "kab_v7"
+    text: "ऐसा भोग लगाओ प्यारे मोहन\nसब अमृत हो जाये प्यारे मोहन,\nआओ भोग लगाओ प्यारे मोहन…"
+  - vId: "kab_v8"
+    text: "जो कोई ऐसा भोग को खावे\nसो त्यारा हो जाये प्यारे मोहन,\nआओ भोग लगाओ प्यारे मोहन…"
+  - vId: "kab_v9"
+    text: "आओ भोग लगाओ प्यारे मोहन…"

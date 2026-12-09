@@ -1,0 +1,23 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/shri-shiv-panchakshar-stotram (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "shiv_panchakshar_stotram_001"
+deity: "Shiva"
+category: "Stotram"
+title: "शिव पंचाक्षर स्तोत्र मंत्र"
+author: "Traditional"
+tags: ["shri shiv panchakshar stotram"]
+verses:
+  - vId: "spk_v1"
+    label: "श्रीशिवपञ्चाक्षरस्तोत्रम्"
+    text: "नागेन्द्रहाराय त्रिलोचनाय,\nभस्माङ्गरागाय महेश्वराय ।\nनित्याय शुद्धाय दिगम्बराय,\nतस्मै न काराय नमः शिवाय ॥१॥"
+  - vId: "spk_v2"
+    text: "मन्दाकिनी सलिलचन्दन चर्चिताय,\nनन्दीश्वर प्रमथनाथ महेश्वराय ।\nमन्दारपुष्प बहुपुष्प सुपूजिताय,\nतस्मै म काराय नमः शिवाय ॥२॥"
+  - vId: "spk_v3"
+    text: "शिवाय गौरीवदनाब्जवृन्द,\nसूर्याय दक्षाध्वरनाशकाय ।\nश्रीनीलकण्ठाय वृषध्वजाय,\nतस्मै शि काराय नमः शिवाय ॥३॥"
+  - vId: "spk_v4"
+    text: "वसिष्ठकुम्भोद्भवगौतमार्य,\nमुनीन्द्रदेवार्चितशेखराय।\nचन्द्रार्क वैश्वानरलोचनाय,\nतस्मै व काराय नमः शिवाय ॥४॥"
+  - vId: "spk_v5"
+    text: "यक्षस्वरूपाय जटाधराय,\nपिनाकहस्ताय सनातनाय ।\nदिव्याय देवाय दिगम्बराय,\nतस्मै य काराय नमः शिवाय ॥५॥"
+  - vId: "spk_v6"
+    text: "पञ्चाक्षरमिदं पुण्यं यः पठेच्छिवसन्निधौ ।\nशिवलोकमवाप्नोति शिवेन सह मोदते ॥"

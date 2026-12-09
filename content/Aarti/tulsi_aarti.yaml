@@ -1,0 +1,24 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/tulsi-maharani-namo-namo (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "tulsi_aarti_001"
+deity: "Tulsi"
+category: "Aarti"
+title: "तुलसी आरती - महारानी नमो-नमो"
+author: "Traditional"
+tags: ["tulsi maharani namo namo"]
+verses:
+  - vId: "tua_v1"
+    text: "तुलसी महारानी नमो-नमो,\nहरि की पटरानी नमो-नमो ।"
+  - vId: "tua_v2"
+    text: "धन तुलसी पूरण तप कीनो,\nशालिग्राम बनी पटरानी ।\nजाके पत्र मंजरी कोमल,\nश्रीपति कमल चरण लपटानी ॥"
+  - vId: "tua_v3"
+    text: "तुलसी महारानी नमो-नमो,\nहरि की पटरानी नमो-नमो ।"
+  - vId: "tua_v4"
+    text: "धूप-दीप-नवैद्य आरती,\nपुष्पन की वर्षा बरसानी ।\nछप्पन भोग छत्तीसों व्यंजन,\nबिन तुलसी हरि एक ना मानी ॥"
+  - vId: "tua_v5"
+    text: "तुलसी महारानी नमो-नमो,\nहरि की पटरानी नमो-नमो ।"
+  - vId: "tua_v6"
+    text: "सभी सखी मैया तेरो यश गावें,\nभक्तिदान दीजै महारानी ।\nनमो-नमो तुलसी महारानी,\nतुलसी महारानी नमो-नमो ॥"
+  - vId: "tua_v7"
+    text: "तुलसी महारानी नमो-नमो,\nहरि की पटरानी नमो-नमो ।"

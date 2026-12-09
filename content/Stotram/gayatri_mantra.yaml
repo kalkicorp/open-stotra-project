@@ -1,0 +1,12 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/maa-gayatri (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "gayatri_mantra_001"
+deity: "Gayatri"
+category: "Stotram"
+title: "गायत्री मंत्र"
+author: "Traditional"
+tags: ["maa gayatri"]
+verses:
+  - vId: "gym_v1"
+    text: "ॐ भूर्भुवः स्वः\nतत्सवितुर्वरेण्यं\nभर्गो देवस्यः धीमहि\nधियो यो नः प्रचोदयात् ॥"

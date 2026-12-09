@@ -1,0 +1,26 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/madhurashtakam-adhram-madhuram-vadnam-madhuram (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "madhurashtakam_001"
+deity: "Krishna"
+category: "Stotram"
+title: "मधुराष्टकम्: अधरं मधुरं वदनं मधुरं"
+author: "Traditional"
+tags: ["madhurashtakam adhram madhuram vadnam madhuram"]
+verses:
+  - vId: "mdh_v1"
+    text: "अधरं मधुरं वदनं मधुरं नयनं मधुरं हसितं मधुरं ।\nहृदयं मधुरं गमनं मधुरं मधुराधिपते रखिलं मधुरं ॥१॥"
+  - vId: "mdh_v2"
+    text: "वचनं मधुरं चरितं मधुरं वसनं मधुरं वलितं मधुरं ।\nचलितं मधुरं भ्रमितं मधुरं मधुराधिपते रखिलं मधुरं ॥२॥"
+  - vId: "mdh_v3"
+    text: "वेणुर्मधुरो रेणुर्मधुरः पाणिर्मधुरः पादौ मधुरौ ।\nनृत्यं मधुरं सख्यं मधुरं मधुराधिपते रखिलं मधुरं ॥३॥"
+  - vId: "mdh_v4"
+    text: "गीतं मधुरं पीतं मधुरं भुक्तं मधुरं सुप्तं मधुरं ।\nरूपं मधुरं तिलकं मधुरं मधुराधिपते रखिलं मधुरं ॥४॥"
+  - vId: "mdh_v5"
+    text: "करणं मधुरं तरणं मधुरं हरणं मधुरं रमणं मधुरं ।\nवमितं मधुरं शमितं मधुरं मधुराधिपते रखिलं मधुरं ॥५॥"
+  - vId: "mdh_v6"
+    text: "गुञ्जा मधुरा माला मधुरा यमुना मधुरा वीची मधुरा ।\nसलिलं मधुरं कमलं मधुरं मधुराधिपते रखिलं मधुरं ॥६॥"
+  - vId: "mdh_v7"
+    text: "गोपी मधुरा लीला मधुरा युक्तं मधुरं मुक्तं मधुरं।\nदृष्टं मधुरं सृष्टं मधुरं मधुराधिपते रखिलं मधुरं ॥७॥"
+  - vId: "mdh_v8"
+    text: "गोपा मधुरा गावो मधुरा यष्टिर्मधुरा सृष्टिर्मधुरा ।\nदलितं मधुरं फलितं मधुरं मधुराधिपते रखिलं मधुरं ॥८॥"

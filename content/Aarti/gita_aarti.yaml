@@ -1,0 +1,24 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/aarti-shri-bhagwat-geeta (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "gita_aarti_001"
+deity: "Krishna"
+category: "Aarti"
+title: "भगवद्‍ गीता आरती"
+author: "Traditional"
+tags: ["aarti shri bhagwat geeta"]
+verses:
+  - vId: "gta_v1"
+    text: "जय भगवद् गीते,\nजय भगवद् गीते ।\nहरि-हिय-कमल-विहारिणि,\nसुन्दर सुपुनीते ॥\nकर्म-सुमर्म-प्रकाशिनि,\nकामासक्तिहरा ।\nतत्त्वज्ञान-विकाशिनि,\nविद्या ब्रह्म परा ॥\nजय भगवद् गीते...॥"
+  - vId: "gta_v2"
+    text: "निश्चल-भक्ति-विधायिनि,\nनिर्मल मलहारी ।\nशरण-सहस्य-प्रदायिनि,\nसब विधि सुखकारी ॥\nजय भगवद् गीते...॥"
+  - vId: "gta_v3"
+    text: "राग-द्वेष-विदारिणि,\nकारिणि मोद सदा ।\nभव-भय-हारिणि,\nतारिणि परमानन्दप्रदा ॥\nजय भगवद् गीते...॥"
+  - vId: "gta_v4"
+    text: "आसुर-भाव-विनाशिनि,\nनाशिनि तम रजनी ।\nदैवी सद् गुणदायिनि,\nहरि-रसिका सजनी ॥\nजय भगवद् गीते...॥"
+  - vId: "gta_v5"
+    text: "समता, त्याग सिखावनि,\nहरि-मुख की बानी ।\nसकल शास्त्र की स्वामिनी,\nश्रुतियों की रानी ॥\nजय भगवद् गीते...॥"
+  - vId: "gta_v6"
+    text: "दया-सुधा बरसावनि,\nमातु! कृपा कीजै ।\nहरिपद-प्रेम दान कर,\nअपनो कर लीजै ॥\nजय भगवद् गीते...॥"
+  - vId: "gta_v7"
+    text: "जय भगवद् गीते,\nजय भगवद् गीते ।\nहरि-हिय-कमल-विहारिणि,\nसुन्दर सुपुनीते ॥"

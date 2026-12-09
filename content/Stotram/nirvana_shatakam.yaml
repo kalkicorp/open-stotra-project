@@ -1,0 +1,24 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/nirvana-shatakam (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "nirvana_shatakam_001"
+deity: "Shiva"
+category: "Stotram"
+title: "निर्वाण षट्कम्"
+author: "Traditional"
+tags: ["nirvana shatakam"]
+verses:
+  - vId: "nsh_v1"
+    text: "मनो-बुद्धि-अहंकार चित्तादि नाहं\nन च श्रोत्र-जिह्वे न च घ्राण-नेत्रे ।\nन च व्योम-भूमी न तेजो न वायु\nचिदानंद-रूपं शिवो-हं शिवो-हं ॥ १॥"
+  - vId: "nsh_v2"
+    text: "न च प्राण-संज्ञो न वै पञ्च-वायु:\nन वा सप्त-धातुर्न वा पञ्च-कोष: ।\nन वाक्-पाणी-पादौ न चोपस्थ पायु:\nचिदानंद-रूपं शिवो-हं शिवो-हं ॥ २ ॥"
+  - vId: "nsh_v3"
+    text: "न मे द्वेष-रागौ न मे लोभ-मोहौ\nमदे नैव मे नैव मात्सर्य-भाव: ।\nन धर्मो न चार्थो न कामो न मोक्ष:\nचिदानंद-रूपं शिवो-हं शिवो-हं ॥ ३ ॥"
+  - vId: "nsh_v4"
+    text: "न पुण्यं न पापं न सौख्यं न दु:खं\nन मंत्रो न तीर्थं न वेदा न यज्ञा: ।\nअहं भोजनं नैव भोज्यं न भोक्ता\nचिदानंद-रूपं शिवो-हं शिवो-हं ॥ ४ ॥"
+  - vId: "nsh_v5"
+    text: "न मे मृत्यु न मे जातिभेद:\nपिता नैव मे नैव माता न जन्मो ।\nन बन्धुर्न मित्र: गुरुर्नैव शिष्य:\nचिदानंद-रूपं शिवो-हं शिवो-हं ॥ ५॥"
+  - vId: "nsh_v6"
+    text: "अहं निर्विकल्पो निराकार रूपो\nविभुत्त्वाच्च सर्वत्र सर्वेन्द्रियाणां ।\nसदा मे समत्त्वं न मुक्तिर्न बंध:\nचिदानंद रूपं शिवो-हं शिवो-हं॥ ६॥"
+  - vId: "nsh_v7"
+    text: "मंत्र का हिन्दी रूपांतरण भजन: ना मन हूँ ना बुद्धि ना चित अहंकार"

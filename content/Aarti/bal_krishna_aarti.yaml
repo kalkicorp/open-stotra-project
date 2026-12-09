@@ -1,0 +1,32 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/bal-krishna-ki-keejen (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "bal_krishna_aarti_001"
+deity: "Krishna"
+category: "Aarti"
+title: "आरती बाल कृष्ण की कीजै"
+author: "Traditional"
+tags: ["bal krishna ki keejen"]
+verses:
+  - vId: "bka_v1"
+    text: "आरती बाल कृष्ण की कीजै,\nअपना जन्म सफल कर लीजै ॥\nश्री यशोदा का परम दुलारा,\nबाबा के अँखियन का तारा ।\nगोपियन के प्राणन से प्यारा,\nइन पर प्राण न्योछावर कीजै ॥"
+  - vId: "bka_r1"
+    label: "ध्रुव"
+    text: "आरती बाल कृष्ण की कीजै॥"
+  - vId: "bka_v2"
+    text: "बलदाऊ के छोटे भैया,\nकनुआ कहि कहि बोले मैया ।\nपरम मुदित मन लेत बलैया,\nअपना सरबस इनको दीजै ॥"
+  - vId: "bka_r2"
+    label: "ध्रुव"
+    text: "आरती बाल कृष्ण की कीजै॥"
+  - vId: "bka_v3"
+    text: "श्री राधावर कृष्ण कन्हैया,\nब्रज जन को नवनीत खवैया ।\nदेखत ही मन लेत चुरैया,\nयह छवि नैनन में भरि लीजै ॥"
+  - vId: "bka_r3"
+    label: "ध्रुव"
+    text: "आरती बाल कृष्ण की कीजै॥"
+  - vId: "bka_v4"
+    text: "तोतली बोलन मधुर सुहावै,\nसखन संग खेलत सुख पावै ।\nसोई सुक्ति जो इनको ध्यावे,\nअब इनको अपना करि लीजै ॥"
+  - vId: "bka_r4"
+    label: "ध्रुव"
+    text: "आरती बाल कृष्ण की कीजै॥"
+  - vId: "bka_v5"
+    text: "आरती बाल कृष्ण की कीजै,\nअपना जन्म सफल कर लीजै ॥"

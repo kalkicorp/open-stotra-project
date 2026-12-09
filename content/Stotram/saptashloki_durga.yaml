@@ -1,0 +1,29 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/saptashloki-durga-stotra (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "saptashloki_durga_001"
+deity: "Durga"
+category: "Stotram"
+title: "सप्तश्लोकी दुर्गा स्तोत्रम्"
+author: "Traditional"
+tags: ["saptashloki durga stotra"]
+verses:
+  - vId: "ssd_v1"
+    label: "अथ सप्तश्लोकी दुर्गा"
+    text: "शिव उवाच:\nदेवि त्वं भक्तसुलभे सर्वकार्यविधायिनी ।\nकलौ हि कार्यसिद्ध्यर्थमुपायं ब्रूहि यत्नतः ॥"
+  - vId: "ssd_v2"
+    text: "देव्युवाच:\nशृणु देव प्रवक्ष्यामि कलौ सर्वेष्टसाधनम् ।\nमया तवैव स्नेहेनाप्यम्बास्तुतिः प्रकाश्यते ॥"
+  - vId: "ssd_v3"
+    text: "विनियोग:\nॐ ज्ञानिनामपि चेतांसि देवी भगवती हिसा ।\nबलादाकृष्य मोहाय महामाया प्रयच्छति ॥1॥"
+  - vId: "ssd_v4"
+    text: "दुर्गे स्मृता हरसि भीतिमशेषजन्तोः\nस्वस्थैः स्मृता मतिमतीव शुभां ददासि ।\nदारिद्र्‌यदुःखभयहारिणि त्वदन्या\nसर्वोपकारकरणाय सदार्द्रचित्ता ॥2॥"
+  - vId: "ssd_v5"
+    text: "सर्वमंगलमंगल्ये शिवे सर्वार्थसाधिके ।\nशरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तुते ॥3॥"
+  - vId: "ssd_v6"
+    text: "शरणागतदीनार्तपरित्राणपरायणे ।\nसर्वस्यार्तिहरे देवि नारायणि नमोऽस्तुते ॥4॥"
+  - vId: "ssd_v7"
+    text: "सर्वस्वरूपे सर्वेशे सर्वशक्तिसमन्विते ।\nभयेभ्यस्त्राहि नो देवि दुर्गे देवि नमोऽस्तुते ॥5॥"
+  - vId: "ssd_v8"
+    text: "रोगानशोषानपहंसि तुष्टा रूष्टा\nतु कामान्‌ सकलानभीष्टान्‌ ।\nत्वामाश्रितानां न विपन्नराणां\nत्वामाश्रिता ह्माश्रयतां प्रयान्ति ॥6॥"
+  - vId: "ssd_v9"
+    text: "सर्वाबाधाप्रशमनं त्रैलोक्यस्याखिलेश्र्वरि ।\nएवमेव त्वया कार्यमस्यद्वैरिविनाशनम्‌ ॥7॥"

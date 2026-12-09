@@ -1,0 +1,28 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/shri-gaumata-ji-ki-aarti (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "gaumata_aarti_001"
+deity: "Gau Mata"
+category: "Aarti"
+title: "गौमता आरती"
+author: "Traditional"
+tags: ["shri gaumata ji ki aarti"]
+verses:
+  - vId: "gma_v1"
+    text: "श्री गौमता जी की आरती\nआरती श्री गैय्या मैंय्या की,\nआरती हरनि विश्‍व धैय्या की ॥\nअर्थकाम सद्धर्म प्रदायिनि,\nअविचल अमल मुक्तिपददायिनि ।\nसुर मानव सौभाग्य विधायिनि,\nप्यारी पूज्य नंद छैय्या की ॥"
+  - vId: "gma_v2"
+    text: "आरती श्री गैय्या मैंय्या की,\nआरती हरनि विश्‍व धैय्या की ॥"
+  - vId: "gma_v3"
+    text: "अख़िल विश्‍व प्रतिपालिनी माता,\nमधुर अमिय दुग्धान्न प्रदाता ।\nरोग शोक संकट परित्राता,\nभवसागर हित दृढ़ नैय्या की ॥"
+  - vId: "gma_v4"
+    text: "आरती श्री गैय्या मैंय्या की,\nआरती हरनि विश्‍व धैय्या की ॥"
+  - vId: "gma_v5"
+    text: "आयु ओज आरोग्य विकाशिनि,\nदुख दैन्य दारिद्रय विनाशिनि ।\nसुष्मा सौख्य समृद्धि प्रकाशिनि,\nविमल विवेक बुद्धि दैय्या की ॥"
+  - vId: "gma_v6"
+    text: "आरती श्री गैय्या मैंय्या की,\nआरती हरनि विश्‍व धैय्या की ॥"
+  - vId: "gma_v7"
+    text: "सेवक जो चाहे दुखदाई,\nसम पय सुधा पियावति माई ।\nशत्रु मित्र सबको दुखदायी,\nस्नेह स्वभाव विश्‍व जैय्या की ॥"
+  - vId: "gma_v8"
+    text: "आरती श्री गैय्या मैंय्या की,\nआरती हरनि विश्‍व धैय्या की ॥"
+  - vId: "gma_v9"
+    text: "आरती श्री गैय्या मैंय्या की,\nआरती हरनि विश्‍व धैय्या की ॥"

@@ -1,0 +1,20 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/shri-ganesh-shendur-laal-chadhayo (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "ganesha_shendur_laal_aarti_001"
+deity: "Ganesha"
+category: "Aarti"
+title: "आरती: श्री गणेश - शेंदुर लाल चढ़ायो"
+author: "Traditional"
+tags: ["shri ganesh shendur laal chadhayo"]
+verses:
+  - vId: "gsl_v1"
+    text: "शेंदुर लाल चढ़ायो अच्छा गजमुखको ।\nदोंदिल लाल बिराजे सुत गौरिहरको ।\nहाथ लिए गुडलद्दु सांई सुरवरको ।\nमहिमा कहे न जाय लागत हूं पादको ॥\nजय देव जय देव..\nजय देव जय देव,\nजय जय श्री गणराज\nविद्या सुखदाता\nधन्य तुम्हारा दर्शन\nमेरा मन रमता,\nजय देव जय देव ॥"
+  - vId: "gsl_v2"
+    text: "अष्टौ सिद्धि दासी संकटको बैरि ।\nविघ्नविनाशन मंगल मूरत अधिकारी ।\nकोटीसूरजप्रकाश ऐबी छबि तेरी ।\nगंडस्थलमदमस्तक झूले शशिबिहारि ॥\nजय देव जय देव.."
+  - vId: "gsl_v3"
+    text: "जय देव जय देव,\nजय जय श्री गणराज\nविद्या सुखदाता\nधन्य तुम्हारा दर्शन\nमेरा मन रमता,\nजय देव जय देव ॥"
+  - vId: "gsl_v4"
+    text: "भावभगत से कोई शरणागत आवे ।\nसंतत संपत सबही भरपूर पावे ।\nऐसे तुम महाराज मोको अति भावे ।\nगोसावीनंदन निशिदिन गुन गावे ॥"
+  - vId: "gsl_v5"
+    text: "जय देव जय देव,\nजय जय श्री गणराज\nविद्या सुखदाता\nधन्य तुम्हारा दर्शन\nमेरा मन रमता,\nजय देव जय देव ॥"

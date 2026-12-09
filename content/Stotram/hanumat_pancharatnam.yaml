@@ -1,0 +1,24 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/shri-hanumat-pancharatnam (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "hanumat_pancharatnam_001"
+deity: "Hanuman"
+category: "Stotram"
+title: "श्रीहनुमत् पञ्चरत्नम्"
+author: "Traditional"
+tags: ["shri hanumat pancharatnam"]
+verses:
+  - vId: "hpr_v1"
+    text: "वीताखिल-विषयेच्छं जातानन्दाश्र पुलकमत्यच्छम् ।\nसीतापति दूताद्यं वातात्मजमद्य भावये हृद्यम् ॥१॥"
+  - vId: "hpr_v2"
+    text: "तरुणारुण मुख-कमलं करुणा-रसपूर-पूरितापाङ्गम् ।\nसञ्जीवनमाशासे मञ्जुल-महिमानमञ्जना-भाग्यम् ॥२॥"
+  - vId: "hpr_v3"
+    text: "शम्बरवैरि-शरातिगमम्बुजदल-विपुल-लोचनोदारम् ।\nकम्बुगलमनिलदिष्टम् बिम्ब-ज्वलितोष्ठमेकमवलम्बे ॥३॥"
+  - vId: "hpr_v4"
+    text: "दूरीकृत-सीतार्तिः प्रकटीकृत-रामवैभव-स्फूर्तिः ।\nदारित-दशमुख-कीर्तिः पुरतो मम भातु हनुमतो मूर्तिः ॥४॥"
+  - vId: "hpr_v5"
+    text: "वानर-निकराध्यक्षं दानवकुल-कुमुद-रविकर-सदृशम् ।\nदीन-जनावन-दीक्षं पवन तपः पाकपुञ्जमद्राक्षम् ॥५॥"
+  - vId: "hpr_v6"
+    text: "एतत्-एतत्पवन-सुतस्य स्तोत्रं\nयः पठति पञ्चरत्नाख्यम् ।\nचिरमिह-निखिलान् भोगान् भुङ्क्त्वा\nश्रीराम-भक्ति-भाग्-भवति ॥६॥"
+  - vId: "hpr_v7"
+    text: "इति श्रीमच्छंकर-भगवतः\nकृतौ हनुमत्-पञ्चरत्नं संपूर्णम् ॥"

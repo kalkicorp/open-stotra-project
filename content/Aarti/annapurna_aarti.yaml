@@ -1,0 +1,30 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/aarti/maa-annapurna (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "annapurna_aarti_001"
+deity: "Annapurna"
+category: "Aarti"
+title: "अन्नपूर्णा आरती"
+author: "Traditional"
+tags: ["maa annapurna"]
+verses:
+  - vId: "ana_v1"
+    text: "बारम्बार प्रणाम,\nमैया बारम्बार प्रणाम ।\nजो नहीं ध्यावे तुम्हें अम्बिके,\nकहां उसे विश्राम ।\nअन्नपूर्णा देवी नाम तिहारो,\nलेत होत सब काम ॥"
+  - vId: "ana_v2"
+    text: "बारम्बार प्रणाम,\nमैया बारम्बार प्रणाम ।"
+  - vId: "ana_v3"
+    text: "प्रलय युगान्तर और जन्मान्तर,\nकालान्तर तक नाम ।\nसुर सुरों की रचना करती,\nकहाँ कृष्ण कहाँ राम ॥"
+  - vId: "ana_v4"
+    text: "बारम्बार प्रणाम,\nमैया बारम्बार प्रणाम ।"
+  - vId: "ana_v5"
+    text: "चूमहि चरण चतुर चतुरानन,\nचारु चक्रधर श्याम ।\nचंद्रचूड़ चन्द्रानन चाकर,\nशोभा लखहि ललाम ॥"
+  - vId: "ana_v6"
+    text: "बारम्बार प्रणाम,\nमैया बारम्बार प्रणाम ।"
+  - vId: "ana_v7"
+    text: "देवि देव! दयनीय दशा में,\nदया-दया तब नाम ।\nत्राहि-त्राहि शरणागत वत्सल,\nशरण रूप तब धाम ॥"
+  - vId: "ana_v8"
+    text: "बारम्बार प्रणाम,\nमैया बारम्बार प्रणाम ।"
+  - vId: "ana_v9"
+    text: "श्रीं, ह्रीं श्रद्धा श्री ऐ विद्या,\nश्री क्लीं कमला काम ।\nकांति, भ्रांतिमयी, कांति शांतिमयी,\nवर दे तू निष्काम ॥"
+  - vId: "ana_v10"
+    text: "बारम्बार प्रणाम,\nमैया बारम्बार प्रणाम ।"

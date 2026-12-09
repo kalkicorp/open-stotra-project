@@ -1,0 +1,31 @@
+# STATUS: 🔶 SINGLE SOURCE — bhaktibharat.com/mantra/shri-ram-ashtakam (text adopted as published, 2026-12-09).
+# Added on product-owner approval with a single source; no second independent source verified yet.
+# Source-site spellings/punctuation kept as published. Needs a second-source check when available.
+id: "ram_ashtakam_001"
+deity: "Rama"
+category: "Stotram"
+title: "श्रीरामाष्टकम्"
+author: "Traditional"
+tags: ["shri ram ashtakam"]
+verses:
+  - vId: "rma_v1"
+    label: "श्रीरामाष्टकम्"
+    text: "कृतार्तदेववन्दनंदिनेशवंशनन्दनम् ।\nसुशोभिभालचन्दनंनमामि राममीश्वरम् ॥1॥"
+  - vId: "rma_v2"
+    text: "मुनीन्द्रयज्ञकारकंशिलाविपत्तिहारकम् ।\nमहाधनुर्विदारकंनमामि राममीश्वरम् ॥2॥"
+  - vId: "rma_v3"
+    text: "स्वतातवाक्यकारिणंतपोवने विहारिणम् ।\nकरे सुचापधारिणंनमामि राममीश्वरम् ॥3॥"
+  - vId: "rma_v4"
+    text: "कुरङ्गमुक्तसायकंजटायुमोक्षदायकम् ।\nप्रविद्धकीशनायकंनमामि राममीश्वरम् ॥4॥"
+  - vId: "rma_v5"
+    text: "प्लवङ्गसङ्गसम्मतिंनिबद्धनिम्नगापतिम् ।\nदशास्यवंशसङ्क्षतिंनमामि राममीश्वरम् ॥5॥"
+  - vId: "rma_v6"
+    text: "विदीनदेवहर्षणंकपीप्सितार्थवर्षणम् ।\nस्वबन्धुशोककर्षणंनमामि राममीश्वरम् ॥6॥"
+  - vId: "rma_v7"
+    text: "गतारिराज्यरक्षणंप्रजाजनार्तिभक्षणम् ।\nकृतास्तमोहलक्षणंनमामि राममीश्वरम् ॥7॥"
+  - vId: "rma_v8"
+    text: "हृताखिलाचलाभरंस्वधामनीतनागरम् ।\nजगत्तमोदिवाकरंनमामि राममीश्वरम् ॥8॥"
+  - vId: "rma_v9"
+    text: "इदं समाहितात्मनानरो रघूत्तमाष्टकम् ।\nपठन्निरन्तरं भयंभवोद्भवं न विन्दते ॥9॥"
+  - vId: "rma_v10"
+    text: "॥ इति श्रीपरमहंसस्वामिब्रह्मानन्दविरचितं श्रीरामाष्टकं सम्पूर्णम् ॥"
