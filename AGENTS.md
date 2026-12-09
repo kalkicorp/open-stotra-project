@@ -66,13 +66,11 @@ docs/          <- GitHub Pages site for the Manas app (not content)
    Longer liturgies (e.g. Aditya Hridayam, Kavachams, long stotrams) ship as excerpts of
    the most-read sections, clearly labelled, or as bundles with labelled parts.
 4. **Keep aarti structure intact.** See the Aarti rules below.
-5. **Hindi translations (`trans_hi`).** Optional in every category, but when a `verses[].trans_hi`
-   field is present it must be an accurate, non-empty Hindi translation — verified like the
-   verse text itself. Hindi only; no other translation languages. Omit the key entirely rather
-   than leaving it empty or guessing. The project (backend side) commits to providing
-   translations for the **Veda, Suktam, Kavacham and Stotram** categories — treat those as a
-   curation priority, not a validator-enforced rule. Keep translations faithful and readable:
-   prose Hindi, not literal word-gloss.
+5. **No `trans_hi` for now.** Hindi translations are paused: the shipped Manas app rejects unknown
+   verse fields and crashes on sync, and `main` must stay parseable by every released app version.
+   Do not add `verses[].trans_hi` (or any new key inside `content/`). The previous translations are
+   in git history (commits 47f6c85 and earlier). When resumed, they go in a sidecar outside
+   `content/` (e.g. `translations/hi/`), which old apps ignore.
 
 ### Aarti rules (apply to every `category: "Aarti"` file)
 

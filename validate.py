@@ -32,7 +32,7 @@ SINGLE_ALLOWED = set(SINGLE_REQUIRED) | {"tags"}
 BUNDLE_META_REQUIRED = ["id", "deity", "category", "title", "author", "parts"]
 BUNDLE_META_ALLOWED = set(BUNDLE_META_REQUIRED) | {"tags"}
 VERSE_REQUIRED = ["vId", "text"]
-VERSE_ALLOWED = set(VERSE_REQUIRED) | {"label", "trans_hi"}
+VERSE_ALLOWED = set(VERSE_REQUIRED) | {"label"}
 VID_PATTERN = re.compile(r"^[a-z0-9][a-z0-9_]*$")
 
 errors = []
@@ -86,10 +86,6 @@ def validate_verses(path, verses, owner):
         if "label" in v:
             if not isinstance(v["label"], str) or not v["label"].strip():
                 warn(where, "'label' present but empty — omit the key entirely instead")
-        # trans_hi is optional in every category, but when present it must be a
-        # non-empty string (never an empty/garbage value).
-        if "trans_hi" in v and (not isinstance(v["trans_hi"], str) or not v["trans_hi"].strip()):
-            err(where, "'trans_hi' present but empty — omit the key entirely if no translation")
         for key in v:
             if key not in VERSE_ALLOWED:
                 warn(where, f"unknown field '{key}' in verse (allowed: {sorted(VERSE_ALLOWED)})")
